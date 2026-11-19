@@ -9,19 +9,19 @@ const topics = [
   ['processing-speed.html', 'Learn about slow processing speed'],
 ];
 
-test('every page with the main nav links to Other Learning Differences', async ({ page }) => {
+test('every page with the main nav links to Other Differences', async ({ page }) => {
   for (const file of pages) {
     await page.goto(`/${file}`);
     const nav = page.locator('nav.topnav');
     if (!(await nav.count())) continue; // the simulations themselves have no nav
-    await expect(nav.getByRole('link', { name: 'Other Learning Differences' }), file)
+    await expect(nav.getByRole('link', { name: 'Other Differences' }), file)
       .toHaveAttribute('href', 'other-learning-differences.html');
   }
 });
 
 test('the hub links to each topic page with descriptive link text', async ({ page }) => {
   await page.goto('/other-learning-differences.html');
-  await expect(page.locator('nav.topnav a[aria-current="page"]')).toHaveText('Other Learning Differences');
+  await expect(page.locator('nav.topnav a[aria-current="page"]')).toHaveText('Other Differences');
   for (const [file, name] of topics) {
     const link = page.getByRole('link', { name: new RegExp(name) });
     await expect(link).toHaveAttribute('href', file);
@@ -42,13 +42,22 @@ for (const [file] of topics) {
   });
 }
 
-test('the DLD picture has a text alternative and a key in words', async ({ page }) => {
+test('the DLD pictures match the ASHA figures and have text alternatives', async ({ page }) => {
   await page.goto('/speech-language.html');
-  const grid = page.getByRole('img', { name: /100 squares/ });
-  await expect(grid).toBeVisible();
-  await expect(grid.locator('.dld-cell--typical')).toHaveCount(7);
-  await expect(grid.locator('.dld-cell--upper')).toHaveCount(9);
-  await expect(page.locator('.dld-figure figcaption')).toContainText('About 7 in every 100 students');
+  const young = page.getByRole('img', { name: /aged 4 to 6/ });
+  const ten = page.getByRole('img', { name: /aged 10/ });
+  await expect(young.locator('.dld-cell--filled')).toHaveCount(8);
+  await expect(ten.locator('.dld-cell--filled')).toHaveCount(6);
+  await expect(young.locator('.dld-cell')).toHaveCount(100);
+  await expect(page.locator('.dld-figure')).toContainText('7.58% to 8.5%');
+  await expect(page.locator('.dld-figure')).toContainText('6.4%');
+});
+
+test('the home page links to the three new pages with descriptive link text', async ({ page }) => {
+  await page.goto('/index.html');
+  for (const [file, name] of topics) {
+    await expect(page.getByRole('link', { name: new RegExp(name) })).toHaveAttribute('href', file);
+  }
 });
 
 for (const file of ['other-learning-differences.html', ...topics.map(([f]) => f)]) {

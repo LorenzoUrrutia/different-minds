@@ -143,7 +143,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     filterButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.condition === condition)));
 
-    const about = condition === 'all' ? '' : ` about ${CONDITIONS[condition]}`;
+    const about = condition === 'all' ? '' : condition === 'other' ? ' about other learning differences' : ` about ${CONDITIONS[condition]}`;
     status.textContent = shown
       ? `Showing ${shown} ${shown === 1 ? 'story' : 'stories'}${about}.`
       : `No stories${about} yet.`;

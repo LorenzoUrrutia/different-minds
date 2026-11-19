@@ -17,7 +17,8 @@
   ageOrRole    Age range or role, e.g. 'high school student', 'parent',
                'teacher', 'ages 13 to 15'.
   conditions   A list of one or more of: 'adhd', 'dyslexia', 'dyscalculia',
-               'other'. The filter buttons use these.
+               'other' (for any other learning difference). The filter buttons
+               use these.
   quote        A short pull quote, in the person's own words.
   fullStory    Optional. The full story. Leave out (or '') if there isn't one;
                the card then has no "Read more" button. Start a new paragraph

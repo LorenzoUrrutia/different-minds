@@ -78,6 +78,12 @@ test('a visitor filters stories by condition with the keyboard', async ({ page }
   await expect(cards(page)).toHaveCount(1);
   await expect(page.locator('#voices-status')).toHaveText('Showing 1 story about Dyscalculia.');
 
+  // "Other" shows stories tagged with any other learning difference.
+  await page.getByRole('button', { name: 'Other' }).click();
+  await expect(cards(page)).toHaveCount(1);
+  await expect(page.locator('#voices-status')).toHaveText('Showing 1 story about other learning differences.');
+  await expect(page).toHaveURL(/\?condition=other$/);
+
   await all.click();
   await expect(cards(page)).toHaveCount(4);
   await expect(page).toHaveURL(/real-voices\.html$/);

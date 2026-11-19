@@ -196,7 +196,6 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | ID | Fact | Source |
 | --- | --- | --- |
 | G6 | One of the main signs is messy handwriting. People with dysgraphia may struggle with forming letters, writing grammatically correct sentences, spacing letters, writing in a straight line, holding and controlling a writing tool, writing clearly enough to read it back later, and writing complete words without skipping letters. | [26] |
-| G7 | Other signs include frequent erasing, poor spelling, a cramped grip, and an unusual wrist, body or paper position while writing. | [31] ⚠ |
 | G8 | Early signs include being better at communicating through speech than through writing, and trouble with tasks that need thinking and writing at the same time, such as note-taking. | [32] ⚠ |
 
 #### Why it gets missed
@@ -219,7 +218,9 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | G14b | Parents can request an evaluation. | [32] ⚠ |
 | G15 | Early intervention is desirable, but it is never too late to improve a student's skills and provide accommodations. | [25] |
 
-Not confirmed (don't use): "multisensory handwriting techniques at home" (only in a link name, not the article text).
+Not confirmed (don't use):
+- "Multisensory handwriting techniques at home" (only in a link name, not the article text).
+- Frequent erasing, a cramped grip, and an unusual wrist, body or paper position (was G7). Only Undivided [31] said this; Lorenzo asked to replace it, and neither Understood [26] nor the KidsHealth factsheet [45] confirms these signs. Holding and controlling a writing tool is covered by G6, and spelling by G2.
 
 #### Myths to bust (suggested Myth/Fact cards)
 
@@ -253,10 +254,11 @@ Not confirmed (don't use): stuttering and voice problems as types of speech diso
 | --- | --- | --- |
 | L3 | DLD is the term used when a language disorder is a primary disability without a known medical cause, and it persists at school age and beyond. | [34] |
 | L4 | A spoken language disorder is a persistent difficulty in learning and using listening and speaking skills. | [34] |
-| L5 | DLD affects approximately 7% of students across primary and high school, and it could be as high as 16%. That means at least one student in a classroom, and frequently more. | [37] ⚠ |
-| L6 | DLD is often called an "invisible" disorder, because there are no visible traits that identify it. | [38] ⚠ |
+| L5 | Studies found DLD in 7.58% to 8.5% of 4- to 6-year-olds in the United Kingdom and China (Norbury et al., 2016; Wu et al., 2023), and in 6.4% of 10-year-olds in Australia (Calder et al., 2022). | [34] |
 
-For L5, the site may show "about 7%" as a picture (for example 2 marked figures out of 30), but label it as an illustration, not a number from the source.
+On the site, L5 is shown as two grids of 100 children (about 8 and about 6 filled in), rounded to the nearest whole child and labelled with the exact percentages.
+
+Pending: "DLD is often called an invisible disorder" (was L6, from Kutest Kids [38]). Lorenzo is checking whether McGregor 2020 [35] says this. Don't use it until then.
 
 #### Effects
 
@@ -265,7 +267,7 @@ For L5, the site may show "about 7%" as a picture (for example 2 marked figures 
 | L7 | In one study (Adlof et al., 2017), 54% of children with DLD also had dyslexia, and 71% of children with dyslexia had DLD. Rates vary across studies, but other researchers have found similar results. | [34] |
 | L8 | Language disorders may last across the life span, and their symptoms may change over time. | [34] |
 | L9 | Children with language disorders are at higher risk for depression and anxiety than the general population, and their behavior can be misperceived or blamed on the wrong cause. | [34] |
-| L10 | Children with DLD often struggle with reading academic materials, grasping complex subjects, and joining discussions on unfamiliar topics. | [38] ⚠ |
+| L10 | Children with a spoken language disorder often have difficulty learning to read and write. They may have poor comprehension of stories and informational texts, especially when they need to draw inferences. As curriculum demands increase in the teen years, they may have difficulty accessing the higher-level curriculum. | [34] |
 
 Once the page is live, L7 can also go with the overlap facts in [Shared facts](#shared-facts).
 
@@ -409,7 +411,7 @@ Dysgraphia
 28. Edutopia, What teachers should know about dysgraphia. ⚠ https://edutopia.org/article/what-teachers-should-know-about-dysgraphia
 29. PAR, Unlocking dysgraphia: a guide for parents and teachers, 2024. ⚠ https://www.parinc.com/learning-center/par-blog/detail/content-hub/2024/10/15/unlocking-dysgraphia--a-guide-for-parents-and-teachers
 30. Psychology Today, Dysgraphia. ⚠ https://www.psychologytoday.com/gb/conditions/dysgraphia
-31. Undivided, dysgraphia signs and causes. ⚠ https://undivided.io/resources/1611
+31. Undivided, dysgraphia signs and causes. ⚠ https://undivided.io/resources/1611 (Replaced; no longer cited.)
 32. The Churchill Center & School, What is Dysgraphia? ⚠ https://www.churchillstl.org/?p=303
 
 Speech and language disorders / DLD
@@ -418,8 +420,8 @@ Speech and language disorders / DLD
 34. ASHA Practice Portal, Spoken Language Disorders. https://asha.org/Practice-Portal/Clinical-Topics/Spoken-Language-Disorders
 35. McGregor, How We Fail Children With Developmental Language Disorder, Language, Speech, and Hearing Services in Schools, 2020. https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00003 (Could not be read: the publisher blocks automated access. ASHA [34] cites it only for an assumed 7.5% prevalence, and cites Adlof et al. 2017 for L7. Not cited yet.)
 36. Understood, What's the difference between a speech impairment and a language disorder? https://understood.org/articles/difference-between-speech-impairment-and-language-disorder
-37. The Education Hub, guide to DLD in schools. ⚠ https://theeducationhub.org.nz/?p=68963
-38. Kutest Kids, Statistics on Developmental Language Disorder. ⚠ https://www.kutestkids.com/blog/statistics-on-developmental-language-disorder
+37. The Education Hub, guide to DLD in schools. ⚠ https://theeducationhub.org.nz/?p=68963 (Replaced by ASHA [34]; no longer cited.)
+38. Kutest Kids, Statistics on Developmental Language Disorder. ⚠ https://www.kutestkids.com/blog/statistics-on-developmental-language-disorder (Replaced by ASHA [34]; no longer cited.)
 
 Slow processing speed
 
@@ -429,3 +431,7 @@ Slow processing speed
 42. Understood, The connection between slow processing speed and executive function. https://www.understood.org/en/articles/the-connection-between-slow-processing-speed-and-executive-function
 43. Understood, Slow processing speed fact sheet (PDF). https://cdn-assets.understood.org/p0qf7j048i0q/2JGYbBf6H1fiF1X45455tL/90e4ecf1edc0cd605137e7c37a4f7673/Slow_Processing_Speed_Fact_Sheet_Understood.pdf (2017)
 44. ParentMap, What Is Slow Processing Speed? (quotes psychologist Ellen Braaten). ⚠ https://www.parentmap.com/article/slow-processing-speed (The article text couldn't be read. Not cited.)
+
+Checked but not cited
+
+45. KidsHealth (Nemours), Dysgraphia Factsheet (for Schools), reviewed October 2024. https://kidshealth.org/NAPNAP/en/parents/dysgraphia-factsheet.html Its list of challenges is: writing neatly, holding a pencil or other small object, spelling, reading, and writing down their thoughts. It does not mention erasing, wrist or paper position, or a cramped grip.

@@ -2050,14 +2050,13 @@ body.sim-calm .interrupt-overlay { animation: none !important; }
 .dld-figure { margin: 0 0 1.5rem; max-width: 62ch; }
 .dld-grid { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 3px; max-width: 26rem; }
 .dld-cell { display: inline-block; aspect-ratio: 1; min-width: 0.6rem; border: 1.5px solid var(--text-secondary); border-radius: 2px; background: var(--bg-main); }
-.dld-cell--typical { background: var(--color-speech-language); border-color: var(--color-speech-language); }
-.dld-cell--upper {
-  border-color: var(--color-speech-language);
-  background: repeating-linear-gradient(45deg, var(--color-speech-language) 0 2px, var(--bg-main) 2px 5px);
-}
-.dld-figure figcaption { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.97rem; }
-.dld-key { display: inline-flex; align-items: center; gap: 0.5rem; }
-.dld-key .dld-cell { width: 1rem; }
+/* Filled vs. empty squares differ in fill, not only color. */
+.dld-cell--filled { background: var(--color-speech-language); border-color: var(--color-speech-language); }
+.dld-figure-row { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; }
+.dld-figure-item { flex: 1 1 14rem; max-width: 20rem; }
+.dld-figure-item .dld-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); max-width: 14rem; }
+.about-section .dld-figure-label { margin: 0.6rem 0 0; font-size: 0.97rem; line-height: 1.5; color: var(--text-primary); font-weight: 600; }
+.dld-figure figcaption { margin-top: 0.9rem; color: var(--text-secondary); font-size: 0.97rem; line-height: 1.6; }
 
 /* Long one-word titles ("Dysgraphia") break instead of pushing the page
    sideways on small phones with large text. */
