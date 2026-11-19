@@ -24,6 +24,9 @@
   --color-adhd: #087571;
   --color-dyslexia: #7c3aed;
   --color-dyscalculia: #9a5207;
+  --color-dysgraphia: #2B5DA8;
+  --color-speech-language: #A8325E;
+  --color-processing-speed: #4E6B1F;
 }
 
 /* =============================================
@@ -612,6 +615,10 @@ body.main-dyscalculia-page .adhd-card-header { background-color: var(--color-dys
 .page-hero--dyslexia    { background: var(--color-dyslexia); }
 .page-hero--dyscalculia { background: var(--color-dyscalculia); }
 .page-hero--simulations { background: #1C1714; }
+.page-hero--dysgraphia       { background: var(--color-dysgraphia); }
+.page-hero--speech-language  { background: var(--color-speech-language); }
+.page-hero--processing-speed { background: var(--color-processing-speed); }
+.page-hero--other           { background: #1C1714; }
 
 .page-hero-eyebrow {
   font-size: 0.78rem;
@@ -2026,3 +2033,47 @@ body.sim-calm .interrupt-overlay { animation: none !important; }
 
 /* "Hear from people with ..." link at the end of each simulation */
 .sim-voices-link { margin: 1rem 0 0; font-weight: 600; }
+
+/* =============================================
+   OTHER LEARNING DIFFERENCES (dysgraphia, speech-language, processing-speed)
+   ============================================= */
+.about-subheading { font-size: 1.15rem; line-height: 1.4; margin: 1.75rem 0 0.6rem; color: var(--text-primary); }
+.topic-list { margin: 0 0 1rem; padding-left: 1.25rem; max-width: 62ch; }
+.topic-list li { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-bottom: 0.35rem; }
+
+/* Topic cards with longer names grow instead of overflowing. */
+.about-topic-card { height: auto; min-height: 160px; gap: 1rem; }
+@media (max-width: 680px) { .about-topic-card { min-height: 120px; } }
+
+/* DLD prevalence picture: 100 squares = 100 students. Solid and striped
+   squares differ in pattern, not only color. */
+.dld-figure { margin: 0 0 1.5rem; max-width: 62ch; }
+.dld-grid { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 3px; max-width: 26rem; }
+.dld-cell { display: inline-block; aspect-ratio: 1; min-width: 0.6rem; border: 1.5px solid var(--text-secondary); border-radius: 2px; background: var(--bg-main); }
+.dld-cell--typical { background: var(--color-speech-language); border-color: var(--color-speech-language); }
+.dld-cell--upper {
+  border-color: var(--color-speech-language);
+  background: repeating-linear-gradient(45deg, var(--color-speech-language) 0 2px, var(--bg-main) 2px 5px);
+}
+.dld-figure figcaption { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.97rem; }
+.dld-key { display: inline-flex; align-items: center; gap: 0.5rem; }
+.dld-key .dld-cell { width: 1rem; }
+
+/* Long one-word titles ("Dysgraphia") break instead of pushing the page
+   sideways on small phones with large text. */
+.page-hero-title,
+.about-heading { overflow-wrap: anywhere; hyphens: auto; }
+
+/* Below 1280px the absolutely placed logo can cover the first nav links,
+   so it sits in the header row beside the nav instead. */
+@media (max-width: 1279px) {
+  .topbar .container { justify-content: flex-start; gap: 1rem; }
+  .site-logo { position: static; transform: none; flex-shrink: 0; }
+  .topnav { flex: 1; justify-content: center; gap: 0.25rem 0.5rem; }
+  .topnav a { padding: 0.5rem 0.75rem; }
+}
+@media (max-width: 600px) {
+  .site-logo-badge { width: 56px; height: 56px; font-size: 0.48rem; }
+  .site-logo-badge::before { inset: 5px; }
+  .topbar .container { padding: 0 1rem; }
+}

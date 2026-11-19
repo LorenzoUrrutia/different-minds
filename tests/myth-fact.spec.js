@@ -3,7 +3,7 @@
 const { test, expect } = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
 
-for (const file of ['adhd.html', 'dyslexia.html', 'dyscalculia.html']) {
+for (const file of ['adhd.html', 'dyslexia.html', 'dyscalculia.html', 'dysgraphia.html', 'speech-language.html', 'processing-speed.html']) {
   test.describe(`Myth/Fact quiz on ${file}`, () => {
     test('works with the keyboard and a screen reader', async ({ page }) => {
       await page.goto(`/${file}`);
