@@ -12,6 +12,7 @@ Accessibility is the product, not an extra. Every decision should make the site 
 - Key folders:
   - Root `*.html`: one file per page. Topic pages (`adhd.html`, `dyslexia.html`, `dyscalculia.html`), their subpages (`*-eval.html`, `adhd-*.html`, `dyslexia-spectrum.html`, `dyscalculia-symptoms.html`, `executive-function.html`), simulations (`simulations.html`, `sim-*.html`), and reflections (`reflection-*.html`).
   - `js/`: `site.js` (loaded on every page: injects the logo, smooth hash scrolling), `myth-fact.js` (the Myth/Fact quiz cards on the topic pages), `sim-safety.js` (warning, Esc pause menu, calmer mode shared by all simulations), `sim-*.js` (one per simulation), plus the ADHD sim's ambient audio file.
+  - Real Voices (`real-voices.html`): stories live in `js/voices-data.js` (instructions at the top of that file); `js/real-voices.js` builds the cards. Only stories with `consent: true` and a `consentDate` are shown.
   - `tests/`: Playwright end-to-end + axe accessibility tests.
   - The header nav is copy-pasted into every page; update all pages when changing it.
   - Brand colors live in `style.css` as `--color-adhd`, `--color-dyslexia`, `--color-dyscalculia` and are tuned to pass AA with white text. Use the variables, not hard-coded hex.

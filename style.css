@@ -1363,7 +1363,7 @@ body.sim-calm .interrupt-overlay { animation: none !important; }
   width: calc(100vw - 64px);
   max-width: 1200px;
   max-height: 92vh;
-  overflow: hidden;
+  overflow-y: auto; /* long reflections scroll instead of being cut off on small screens */
   background: rgba(255, 255, 255, 1);
   color: var(--text-primary);
   border: 1px solid rgba(15, 25, 40, 0.06);
@@ -1920,3 +1920,109 @@ body.sim-calm .interrupt-overlay { animation: none !important; }
 /* Link blue is under 4.5:1 on the tinted card backs, so citations there use the
    body text color; the underline still marks them as links. */
 .myth-fact-explanation .cite { color: var(--text-primary); border-bottom-color: currentColor; }
+
+/* =============================================
+   REAL VOICES (real-voices.html, js/real-voices.js)
+   ============================================= */
+.page-hero--voices { background: #1C1714; }
+
+.voices-filter-label { margin: 0 0 0.5rem; font-weight: 600; color: var(--text-primary); }
+.voices-filter-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.voices-filter {
+  appearance: none;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  border: 2px solid var(--text-primary);
+  background: var(--bg-main);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.voices-filter:hover { background: var(--bg-surface); }
+/* The chosen filter is filled in, not just a different color. */
+.voices-filter[aria-pressed="true"] { background: var(--text-primary); color: #ffffff; }
+.voices-filter:focus-visible,
+.voice-toggle:focus-visible,
+.voices-share-button:focus-visible { outline: 3px solid var(--nav-link-color); outline-offset: 3px; }
+
+.about-section > p.voices-status { margin: 1.25rem 0 1.5rem; color: var(--text-secondary); }
+
+.voices-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+.voices-grid-item[hidden] { display: none; }
+
+.voice-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 6px solid var(--text-secondary);
+  border-radius: 14px;
+  padding: 1.5rem;
+  overflow-wrap: break-word;
+}
+.voice-card--adhd        { border-top-color: var(--color-adhd); }
+.voice-card--dyslexia    { border-top-color: var(--color-dyslexia); }
+.voice-card--dyscalculia { border-top-color: var(--color-dyscalculia); }
+
+.voice-card h3.voice-person { font-size: 1.05rem; line-height: 1.4; margin: 0; }
+.voice-card .voice-role { font-weight: 400; color: var(--text-secondary); }
+
+.voice-quote { margin: 0; }
+.voice-card .voice-quote p { margin: 0; font-size: 1.2rem; font-weight: 700; line-height: 1.5; color: var(--text-primary); }
+
+.voice-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 0; }
+.voice-card .voice-tag {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0.15rem 0.7rem;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  color: var(--text-secondary);
+}
+.voice-card .voice-tag--adhd        { color: var(--color-adhd); }
+.voice-card .voice-tag--dyslexia    { color: var(--color-dyslexia); }
+.voice-card .voice-tag--dyscalculia { color: var(--color-dyscalculia); }
+
+.voice-card h4.voice-subheading { font-size: 1rem; line-height: 1.4; margin: 0.25rem 0 -0.4rem; }
+.voice-card p,
+.voice-card li { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--text-primary); }
+.voice-helps { margin: 0; padding-left: 1.25rem; }
+.voice-helps li + li { margin-top: 0.25rem; }
+
+.voice-toggle {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  border: 2px solid var(--nav-link-color);
+  background: var(--bg-main);
+  color: var(--nav-link-color);
+  cursor: pointer;
+}
+.voice-toggle:hover { background: var(--nav-link-hover-bg); }
+
+.voice-full-story { border-top: 1px solid var(--border-subtle); padding-top: 0.75rem; }
+.voice-full-story[hidden] { display: none; }
+.voice-full-story p + p { margin-top: 0.75rem; }
+
+.voices-share { max-width: 62ch; }
+.voices-share p { margin: 0 0 1rem; color: var(--text-primary); }
+.voices-share-button[aria-disabled="true"] { cursor: not-allowed; }
+.voices-share-button[aria-disabled="true"]:hover { transform: none; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); background: #fff; }
+
+/* "Hear from people with ..." link at the end of each simulation */
+.sim-voices-link { margin: 1rem 0 0; font-weight: 600; }
