@@ -1,6 +1,17 @@
 # Different Minds: Verified Fact Sheet
 
-Researched: November 10, 2026. Audience for the site: teachers, parents and classmates.
+Researched: November 10, 2026 (ADHD, dyslexia, dyscalculia). Other learning differences added November 18, 2026 and not yet verified. Audience for the site: teachers, parents and classmates.
+
+## Contents
+
+- [How to use this file](#how-to-use-this-file)
+- [Shared facts](#shared-facts)
+- [ADHD](#adhd)
+- [Dyslexia](#dyslexia)
+- [Dyscalculia](#dyscalculia)
+- [Other learning differences (not yet verified)](#other-learning-differences-not-yet-verified): [Dysgraphia](#dysgraphia), [Speech and language disorders](#speech-and-language-disorders), [Slow processing speed](#slow-processing-speed)
+- [Claims to avoid](#claims-to-avoid-not-supported-by-the-sources)
+- [Sources](#sources)
 
 ## How to use this file
 
@@ -8,6 +19,8 @@ Researched: November 10, 2026. Audience for the site: teachers, parents and clas
 - Rewrite in plain language for the audience, but don't change the numbers or what they mean.
 - Show each source as a numbered citation on the page, and list it on the Sources page.
 - Numbers describe groups, not individuals. Say "about," "roughly" or "an estimated" where the source does.
+- Facts in a section marked "not yet verified," or marked ⚠, can't go on the site until they are checked (see that section's checklist).
+- Don't use quotes from Voices interviews until the person approves them.
 - Re-check this file at least once a year; prevalence numbers and definitions change.
 
 ---
@@ -146,6 +159,189 @@ Don't give medical advice or name specific medications on the site. Point reader
 
 ---
 
+## Other learning differences (not yet verified)
+
+Added November 18, 2026. **Not ready for the site yet.** The sources were recorded by site name only, without links. Before using a fact from this part:
+
+1. Add the exact URL for its source in the [Sources](#sources) list. Several Understood.org and ASHA articles were probably used; give each article its own number.
+2. Check that the fact says what the source says.
+3. Facts marked ⚠ come from a source that isn't one of the preferred ones (the International Dyslexia Association, ASHA, Understood.org, or McGregor 2020). Confirm the source is trustworthy and not a commercial blog, or replace it with a preferred source.
+4. When a section is fully checked, remove "not yet verified" from this heading or move the section up beside the others.
+
+**These three are different kinds of things, and the pages should say so clearly:**
+
+- **Dysgraphia** is a learning disability.
+- **Developmental language disorder (DLD)** is a communication disorder.
+- **Slow processing speed** is a cognitive trait that usually comes with other diagnoses (see P2).
+
+Suggested navigation: an "Other learning differences" group.
+
+### Dysgraphia
+
+#### What it is
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G1 | Dysgraphia is a neurological learning disability that affects writing. It usually appears when children first learn to write. (The International Dyslexia Association's description, as summarized by PAR.) | [27] ⚠ |
+| G2 | Many experts describe it as trouble with transcription: handwriting, typing and spelling. Trouble expressing ideas in writing is a separate condition, written expression disorder. | none given ⚠ |
+| G3 | Dysgraphia is no longer an official diagnosis name in the DSM. It falls under "specific learning disorder" in the DSM, and under "specific learning disability" in IDEA, the federal special education law. | [25] |
+
+#### What it isn't
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G4 | Dysgraphia is not about intelligence. The challenges are often caused by trouble with motor skills, and those skills can improve with help. | [25] |
+| G5 | Dysgraphia is not dyslexia; they are distinct conditions, though they often occur together. Dysgraphia is specifically a problem with the physical act of writing, most often the motor skills and spatial processing involved. | [28] ⚠ |
+
+#### Signs
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G6 | Trouble forming letters, writing grammatically correct sentences, spacing letters, staying on a straight line, gripping and controlling a writing tool, producing legible writing, and writing whole words without skipping letters. | [25] |
+| G7 | Frequent erasing, poor spelling, a cramped grip, and an unusual wrist, body or paper position while writing. | [29] ⚠ |
+| G8 | Being better at communicating through speech than through writing, and trouble with tasks that need thinking and writing at the same time, such as note-taking. | [30] ⚠ |
+
+#### Why it gets missed
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G9 | Public schools generally do not identify dysgraphia. Poor writing is often mistakenly put down to laziness or lack of motivation. Gifted students with dysgraphia are described as especially under-diagnosed and underserved. | [31] ⚠ |
+| G10 | Dysgraphia often occurs along with ADHD, and with learning differences such as dyslexia, written expression disorder and expressive language disorder. | [25] |
+
+#### What helps
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G11 | Teachers: provide typed copies of class notes or lesson outlines and extra time to take notes and copy material, and allow an audio recorder or a laptop in class. | [35] ⚠ |
+| G12 | Teachers: use a scribe or speech-to-text so the student can dictate test answers and writing assignments. | [35] ⚠ |
+| G13 | Teachers: create an inclusive classroom where all students can use accommodations, not just the students who need them. | [35] ⚠ |
+| G14 | Parents: ask for an evaluation. Occupational and physical therapists usually evaluate the motor skills involved in writing, and for children this can be done free at school. Families can also use multisensory handwriting techniques at home. | [25] |
+| G15 | Early intervention is desirable, but it is never too late to work on these skills and provide accommodations. | [31] ⚠ |
+
+#### Myths to bust (suggested Myth/Fact cards)
+
+Write each card's answer from its related facts only. The dysgraphia interview (Voices) gives the human side of each one, once its quotes are approved.
+
+| Myth | Related facts |
+| --- | --- |
+| "It's just messy handwriting." | G1, G4 |
+| "They're lazy." | G9 |
+| "A laptop is an unfair advantage." | G11, G13 |
+| "If they can say it, they can write it." | G8 |
+
+#### Simulation idea (not a fact; needs Lorenzo's approval like any simulation)
+
+Answer an easy question by drawing letters with the mouse against a timer, then switch to the keyboard.
+
+### Speech and language disorders
+
+#### Speech vs. language (the key distinction)
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| L1 | Trouble understanding what others say is a receptive language disorder. Trouble sharing thoughts, ideas and feelings is an expressive language disorder. A person can have both. Trouble saying sounds, stuttering, or voice problems is a speech disorder. | [26] |
+| L2 | A child can pronounce words correctly and still have poor language: trouble putting words together to express thoughts, or trouble understanding what's being said. | [25] |
+
+#### Developmental language disorder (DLD)
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| L3 | DLD is the term used when the language disorder is a primary disability without a known medical cause, and it persists at school age and beyond. | [26] |
+| L4 | People with DLD have significant difficulty learning, understanding and using spoken language. | [26] |
+| L5 | DLD is common: about 7% of students across primary and high school, possibly as high as 16%. That's roughly two students in a class of 30. | [32] ⚠ |
+| L6 | DLD is often called invisible because there are no visible traits that identify it. | [33] ⚠ |
+
+For L5, use McGregor (2020) instead if it gives a prevalence figure. On the site, show "two in a class of 30" as a picture, not just a percentage.
+
+#### Effects
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| L7 | 54% of children with DLD also have dyslexia, and 71% of children with dyslexia have DLD. | [26] |
+| L8 | DLD can last across the lifespan, and its symptoms may change over time. | [26] |
+| L9 | People with DLD are at higher risk of depression and anxiety, and their behavior may be misread or blamed on the wrong cause. | [26] |
+| L10 | In school, students with DLD often struggle with reading academic materials, grasping complex subjects, and joining discussions on unfamiliar topics. | [33] ⚠ |
+
+Once verified, L7 belongs with the overlap facts in [Shared facts](#shared-facts) too.
+
+#### Getting support
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| L11 | Under IDEA, the category is "speech or language impairment." Students who don't qualify may be eligible under a Section 504 plan. | [26] |
+| L12 | Teenagers benefit from learning strategies and direct vocabulary instruction. | [26] |
+
+#### Myths to bust (suggested Myth/Fact cards)
+
+| Myth | Related facts |
+| --- | --- |
+| "Speech and language are the same thing." | L1, L2 |
+| "Kids grow out of it." | L8 |
+| "Quiet in class means they don't understand." | none yet; needs a fact before it can be a card |
+| "It only affects talking." (It also affects reading and writing.) | L7, L10 |
+
+#### Simulation ideas (not facts; need Lorenzo's approval)
+
+- A lecture where some words come through as unfamiliar or blurred, and the visitor answers comprehension questions.
+- Or the class discussion simulation under [Slow processing speed](#slow-processing-speed).
+
+### Slow processing speed
+
+#### What it is
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| P1 | Slow processing speed means a person needs a lot of time to take in, make sense of, and respond to information. The information can be visual (letters, numbers) or auditory (spoken language). | [25] |
+| P2 | It isn't usually a stand-alone diagnosis. Children with slow processing speed often have another primary diagnosis, such as ADHD, a learning disability or autism. | [34] ⚠ or [25]; check which source says this |
+| P3 | Even so, slow processing speed often poses the biggest challenge, according to child psychologist Ellen Braaten. | [34] ⚠ |
+| P4 | Slow processing speed alone may not be enough to qualify a student for an IEP, but they can still use classroom accommodations. | [25] or [34] ⚠; check which source says this |
+| P5 | Slow processing speed has nothing to do with how smart someone is. The pace at which they take in, respond to and use information may just be slower. | [25] |
+
+#### Signs
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| P6 | Feeling overwhelmed by too much information at once, needing more time to make decisions or answer questions, missing social cues, needing to reread information, trouble following directions and routines, and trouble finishing tasks on time. | [25] |
+| P7 | In conversation, people may stand silently for a few seconds before responding, or take a long time to explain something. | [25] |
+| P8 | In class, children often stop paying attention because they can't keep pace with the lesson. | [25] |
+
+#### Feelings and anxiety
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| P9 | People may feel blindsided when they suddenly can't keep up, and it can make them "freeze up" with anxiety. | [25] |
+| P10 | Many children with slow processing speed also have anxiety, but it's not clear which leads to the other. | [25] |
+| P11 | Slow processing speed is lifelong. It doesn't go away with age, but strategies and supports can help. | [25] |
+
+#### What helps
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| P12 | Teachers: allow extra time to answer questions in class, keep written directions simple and slow down spoken ones, give a checklist or rubric up front, and shorten repetitive tasks. | [25] |
+| P13 | Teachers: reduce handwriting, grade on mastery rather than amount of work, let the student email questions later if they're hard to form during class, and give extended time on tests. | [25] |
+| P14 | At home: timers help some children focus, but for many with slow processing speed they cause anxiety. Predictable routines and short, simple directions work better. | [25] |
+
+#### Myths to bust (suggested Myth/Fact cards)
+
+| Myth | Related facts |
+| --- | --- |
+| "Slow means not smart." | P5 |
+| "Extra time is an unfair advantage." | P4, P13 (extra time is a recommended accommodation). The processing-speed interview covers this directly, once its quotes are approved. |
+| "Just hurry up." | P1, P9 |
+| "Timers help everyone." | P14 |
+
+#### Simulation idea (not a fact; needs Lorenzo's approval)
+
+A class discussion where classmates answer before the visitor can form a thought, then a version with think time.
+
+### Notes for the build
+
+- **Placement:** these three aren't the same kind of thing (see the top of this part). The page template should say which kind each one is.
+- **Sources to cite:** the strongest are the IDA fact sheet, ASHA, Understood.org and McGregor (2020) for DLD. Avoid the commercial blogs that came up in search.
+- **Interview quotes:** keep both interviewees' actual quotes out of these pages until they approve them.
+
+---
+
 ## Claims to avoid (not supported by the sources)
 
 - Dyslexia means seeing letters backwards or letters moving on the page (see S1).
@@ -153,6 +349,7 @@ Don't give medical advice or name specific medications on the site. Point reader
 - A "dyslexic advantage" or ADHD "superpower" as a general rule. Some people have real strengths, but the research is mixed. Share individual stories from Voices instead.
 - Specific medication names or doses.
 - Any statistic without a source number from this file.
+- Slow processing speed as a diagnosis on its own (see P2).
 
 ---
 
@@ -185,3 +382,19 @@ Don't give medical advice or name specific medications on the site. Point reader
 22. Scientific American, Understanding Dyscalculia, Dyslexia's Numeric Counterpart, 2024. https://www.scientificamerican.com/article/understanding-dyscalculia-dyslexias-numeric-counterpart/
 23. Devine et al., Cognitive and Emotional Math Problems Largely Dissociate, Journal of Educational Psychology 110(3), 2018. https://core.ac.uk/download/146491371.pdf
 24. IES / What Works Clearinghouse, Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades, 2021. https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf
+
+### Sources for other learning differences (URLs still needed)
+
+25. Understood.org. URLs needed. Several articles were probably used (dysgraphia, speech vs. language, slow processing speed); give each its own number when the URLs are added.
+26. American Speech-Language-Hearing Association (ASHA). URLs needed. Probably several pages (speech and language disorders, DLD).
+27. PAR (parinc), summarizing the International Dyslexia Association's description of dysgraphia. URL needed. Better: cite the IDA's own dysgraphia fact sheet.
+28. Psychology Today. URL needed.
+29. Undivided. URL needed.
+30. churchillstl. Full name and URL needed.
+31. Wrightslaw. URL needed.
+32. The Education Hub (theeducationhub). URL needed.
+33. kutestkids. Full name and URL needed.
+34. ParentMap (quoting child psychologist Ellen Braaten). URL needed.
+35. "Classroom accommodations for dysgraphia," plus 2 more sources not named in the research notes. Titles and URLs needed.
+
+Still to find: McGregor (2020), recommended for DLD. Not linked to any fact yet.
