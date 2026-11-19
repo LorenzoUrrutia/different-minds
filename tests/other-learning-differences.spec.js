@@ -53,11 +53,19 @@ test('the DLD pictures match the ASHA figures and have text alternatives', async
   await expect(page.locator('.dld-figure')).toContainText('6.4%');
 });
 
-test('the home page links to the three new pages with descriptive link text', async ({ page }) => {
+test('the home page links to every topic with descriptive link text', async ({ page }) => {
   await page.goto('/index.html');
-  for (const [file, name] of topics) {
-    await expect(page.getByRole('link', { name: new RegExp(name) })).toHaveAttribute('href', file);
+  const cards = [
+    ['adhd.html', 'Learn about ADHD'],
+    ['dyslexia.html', 'Learn about dyslexia'],
+    ['dyscalculia.html', 'Learn about dyscalculia'],
+    ...topics,
+    ['simulations.html', 'Try the simulations'],
+  ];
+  for (const [file, name] of cards) {
+    await expect(page.locator(`.about-topic-card[href="${file}"]`)).toContainText(name);
   }
+  await expect(page.getByText(/click here/i)).toHaveCount(0);
 });
 
 for (const file of ['other-learning-differences.html', ...topics.map(([f]) => f)]) {

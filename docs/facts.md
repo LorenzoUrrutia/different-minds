@@ -258,7 +258,11 @@ Not confirmed (don't use): stuttering and voice problems as types of speech diso
 
 On the site, L5 is shown as two grids of 100 children (about 8 and about 6 filled in), rounded to the nearest whole child and labelled with the exact percentages.
 
-Pending: "DLD is often called an invisible disorder" (was L6, from Kutest Kids [38]). Lorenzo is checking whether McGregor 2020 [35] says this. Don't use it until then.
+| ID | Fact | Source |
+| --- | --- | --- |
+| L6 | McGregor (2020) points to the "hidden nature" of DLD as one reason children with it often don't get support. | [35] |
+
+L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Lorenzo checked the McGregor abstract in his browser on November 18, 2026: it lists "the hidden nature of DLD" as one reason children with DLD are underserved.
 
 #### Effects
 
@@ -418,7 +422,7 @@ Speech and language disorders / DLD
 
 33. ASHA, What Is Speech? What Is Language? https://www.asha.org/public/speech/development/speech-and-language/ (Now redirects to helpingyoucommunicate.org, run by the Communication Health Support Association with ASHA, which doesn't contain these facts. Not cited.)
 34. ASHA Practice Portal, Spoken Language Disorders. https://asha.org/Practice-Portal/Clinical-Topics/Spoken-Language-Disorders
-35. McGregor, How We Fail Children With Developmental Language Disorder, Language, Speech, and Hearing Services in Schools, 2020. https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00003 (Could not be read: the publisher blocks automated access. ASHA [34] cites it only for an assumed 7.5% prevalence, and cites Adlof et al. 2017 for L7. Not cited yet.)
+35. McGregor, How We Fail Children With Developmental Language Disorder, Language, Speech, and Hearing Services in Schools, 2020. https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00003 (The publisher blocks automated access; Lorenzo checked the abstract in his browser. Cited for L6.)
 36. Understood, What's the difference between a speech impairment and a language disorder? https://understood.org/articles/difference-between-speech-impairment-and-language-disorder
 37. The Education Hub, guide to DLD in schools. ⚠ https://theeducationhub.org.nz/?p=68963 (Replaced by ASHA [34]; no longer cited.)
 38. Kutest Kids, Statistics on Developmental Language Disorder. ⚠ https://www.kutestkids.com/blog/statistics-on-developmental-language-disorder (Replaced by ASHA [34]; no longer cited.)
