@@ -121,12 +121,15 @@ test('"Read more" expands the full story and is announced as expanded', async ({
   await expect(page.locator('.voice-card', { hasText: 'Quote B' }).getByRole('button')).toHaveCount(0);
 });
 
-test('the shipped data file has only obvious placeholders', async ({ page }) => {
+test('the shipped data file has only obvious placeholders, including one under Other', async ({ page }) => {
   await page.goto('/real-voices.html');
-  await expect(cards(page)).toHaveCount(3);
+  await expect(cards(page)).toHaveCount(4);
   for (const quote of await page.locator('.voice-quote').allTextContents()) {
     expect(quote.trim()).toMatch(/^\[Placeholder: .+\]$/);
   }
+  await page.getByRole('button', { name: 'Other' }).click();
+  await expect(cards(page)).toHaveCount(1);
+  await expect(cards(page).locator('.voice-quote')).toHaveText('[Placeholder: student quote about dysgraphia]');
 });
 
 for (const [file, condition, label] of [

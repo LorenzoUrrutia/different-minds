@@ -39,7 +39,7 @@
     - keep consent records (forms, emails, a parent's or guardian's
       permission for anyone under 18) somewhere private, not in this file.
 
-  The three entries below are placeholders. Replace or delete them before
+  The four entries below are placeholders. Replace or delete them before
   publishing; never replace them with made-up stories.
 */
 window.REAL_VOICES = [
@@ -84,6 +84,18 @@ window.REAL_VOICES = [
       '[Placeholder: an accommodation or strategy that helped]',
     ],
     strength: '[Placeholder: a strength this teacher wants people to know about]',
+    consent: true,
+    consentDate: '2026-11-18', // placeholder date
+  },
+  {
+    id: 'placeholder-other-dysgraphia-student',
+    name: '',
+    showName: 'none',
+    ageOrRole: 'student',
+    conditions: ['other'],
+    quote: '[Placeholder: student quote about dysgraphia]',
+    whatHelps: '[Placeholder: an accommodation or strategy that helped]',
+    strength: '[Placeholder: a strength this student wants people to know about]',
     consent: true,
     consentDate: '2026-11-18', // placeholder date
   },
