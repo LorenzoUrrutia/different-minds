@@ -228,7 +228,7 @@ Write each card's answer from its related facts only. The dysgraphia interview (
 
 | Myth | Related facts |
 | --- | --- |
-| "It's just messy handwriting." | G1, G2, G4 |
+| "It's just messy handwriting." | G1, G2, G4, G16, G18 |
 | "They're lazy." | G9 |
 | "A laptop is an unfair advantage." | G11, G13 |
 | "If they can say it, they can write it." | G8 |
@@ -236,6 +236,57 @@ Write each card's answer from its related facts only. The dysgraphia interview (
 #### Simulation idea (not a fact; needs Lorenzo's approval like any simulation)
 
 Answer an easy question by drawing letters with the mouse against a timer, then switch to the keyboard.
+
+### Dysgraphia causes and diagnosis (December 8, 2026, checked against sources)
+
+Researched December 8, 2026. Checked against sources [26], [46] and [47] on December 8, 2026.
+
+Scope warning: [46] is about written language disorders in general, and its facts are labeled with the condition they describe. Facts from [47] are about written expression disorder, not dysgraphia. Understood [26] says trouble expressing ideas in writing is not formally part of dysgraphia (see G2). Those facts are kept apart under "Related: written expression disorder" below. Don't mix them into the dysgraphia facts.
+
+#### Causes
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G16 | Writing uses more than one kind of motor skill. People use fine motor skills to hold a pencil or pen, and motor planning to form and space letters. Trouble with these motor skills directly affects transcription (handwriting, typing and spelling). | [26] |
+| G17 | Kids who have trouble with these motor skills may be diagnosed with developmental coordination disorder (DCD). Another term you may hear is dyspraxia. | [26] |
+| G18 | Handwriting is a written language skill as well as a motor skill. ASHA says developmental handwriting difficulties are associated with deficits in orthographic coding (McCloskey & Rapp, 2017). | [46] |
+| G20 | A written language disorder may occur together with other conditions. ASHA lists spoken language disorder, ADHD, emotional disability, intellectual disability, being deaf or hard of hearing, and autism spectrum disorder. | [46] |
+
+#### Diagnosis
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G21 | Dysgraphia often occurs along with ADHD and other learning differences, such as dyslexia, written expression disorder and expressive language disorder. Because of this, Understood says it's important for kids to have a full evaluation at school to see if something else is going on. These school evaluations are free. | [26] |
+| G26 | Speech-language pathologists have a direct role in diagnosing reading and writing disorders. A screening can show that someone may need a full assessment, but a screening does not give a diagnosis. | [46] |
+| G27 | If handwriting observed during a screening suggests possible motor or motor-programming problems, ASHA lists referral for assessment by a physical therapist and/or an occupational therapist as a screening outcome. | [46] |
+
+#### Related: written expression disorder
+
+These facts are about written expression disorder, not dysgraphia. On the site, keep them in their own clearly labeled part.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G19 | Written expression disorder (trouble expressing ideas in writing) is caused by differences in the brain. Many people who have it are also neurodivergent in other ways, for example they have dyslexia or ADHD. | [47] |
+| G22 | For written expression disorder, the formal diagnosis is "specific learning disorder with impairment in writing." The only way to know if someone has it is a full evaluation. | [47] |
+| G23 | Written expression evaluations can be done by school psychologists, clinical psychologists, speech-language pathologists or neuropsychologists. Evaluators use a series of tests to look at writing skills, and they also test for strengths and challenges in other areas. | [47] |
+| G24 | People can be tested for writing challenges at any age. The tests are different for kids and adults. Adults usually get tested privately, and private evaluations can be very costly. | [47] |
+| G25 | Parents can ask the school to evaluate their child for written expression challenges. | [47] |
+
+Gaps:
+- Genetics and family history: no source that could be read covers these for dysgraphia. ASHA [46] discusses genetics for reading disabilities only, so it can't be used here.
+- Acquired dysgraphia (from a stroke or brain injury, mostly in adults): only sources that couldn't be read cover it.
+- Specific test names, and ICD-11 or DSM-5-TR wording about dysgraphia itself: not found in any text that could be read. (Understood [26] only says dysgraphia is no longer an official DSM diagnosis; that is already G3. ASHA [46] doesn't name specific tests or mention the DSM or ICD in the parts checked.)
+- The IDA's current fact sheet (to replace the 2008 version [25]) couldn't be read. That open question is still open.
+- The unconfirmed G7 signs (erasing, grip, wrist or paper position) are still unconfirmed. Nothing read this time covers them.
+
+Myths:
+- "It's just messy handwriting.": G16 and G18 added to this card (Lorenzo, December 8, 2026).
+- "They're lazy.": G16 and G17 point to motor causes. They support the card only indirectly, so keep G9 as the main fact.
+- "You can tell from a handwriting sample.": no card (Lorenzo, December 8, 2026).
+
+Not used:
+- Understood [47] gives 8 to 15 percent for written expression disorder in its article text, but a blurb on the same page says "as many as 1 in 6." These two figures conflict, so neither is listed here.
+- G28 (writing disorder prevalence by age 19, Katusic et al. 2009, from [46]) was checked and confirmed, but Lorenzo decided on December 8, 2026 to leave out all prevalence numbers for this topic. Don't use it.
 
 ### Speech and language disorders
 
@@ -439,3 +490,17 @@ Slow processing speed
 Checked but not cited
 
 45. KidsHealth (Nemours), Dysgraphia Factsheet (for Schools), reviewed October 2024. https://kidshealth.org/NAPNAP/en/parents/dysgraphia-factsheet.html Its list of challenges is: writing neatly, holding a pencil or other small object, spelling, reading, and writing down their thoughts. It does not mention erasing, wrist or paper position, or a cramped grip.
+
+### Sources for dysgraphia causes and diagnosis
+
+Links added and articles read December 8, 2026.
+
+46. ASHA Practice Portal, Written Language Disorders (n.d.). https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/ (Fact-checked December 8, 2026: the passages for G18, G20, G26, G27 and G28 were found on the page, including the Roles and Responsibilities and Assessment > Screening sections, and McCloskey & Rapp 2017 and Katusic et al. 2009 are in the reference list. The rest of the Assessment section wasn't checked line by line.)
+47. Understood, What is written expression disorder? Gail Belsky, reviewed by Karen Wilson, PhD; updated January 12, 2024. https://www.understood.org/en/articles/what-is-written-expression-disorder
+
+Could not be read (not cited):
+- International Dyslexia Association, Understanding Dysgraphia. https://dyslexiaida.org/understanding-dysgraphia/ and https://dyslexiaida.org/understanding-dysgraphia-2/ (403)
+- IDA branch copies: https://pa.dyslexiaida.org/about-dyslexia/fact-sheets/understanding-dysgraphia/, https://socal.dyslexiaida.org/wp-content/uploads/sites/21/2023/02/Understanding-Dysgraphia.pdf, https://in.dyslexiaida.org/wp-content/uploads/sites/34/2016/10/Dysgraphia.pdf (403)
+- NINDS, Dysgraphia Information Page. https://www.ninds.nih.gov/Disorders/All-Disorders/Dysgraphia-Information-page (403)
+- StatPearls, Dysgraphia. https://www.ncbi.nlm.nih.gov/books/NBK559301/ (browser check page)
+- Developmental Dysgraphia in Child and Adolescent Psychiatric-Mental Health Nursing: An Integrative Review. https://pmc.ncbi.nlm.nih.gov/articles/PMC13379932/ (browser check page)
