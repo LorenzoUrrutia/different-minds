@@ -1,0 +1,53 @@
+---
+name: research-facts
+description: Use when Lorenzo asks to research a learning-difference topic, find sources, or add facts for the site. Finds sources, records facts in docs/facts.md as "not yet verified", then sends them to the fact-checker agent.
+argument-hint: [topic and sections, e.g. "dysgraphia causes and diagnosis"]
+---
+
+# Research facts
+
+Topic: $ARGUMENTS
+
+This skill only adds facts to docs/facts.md. It never edits site pages.
+
+## 1. Scope
+- Restate the topic and list the sections you'll research. If none are given,
+  use the sections of the existing topic pages: what it is, what it isn't,
+  types, causes, signs, evaluation, what helps (teachers, parents, students),
+  and myths.
+- Read docs/facts.md first. Don't add facts that are already there, and note
+  anything marked "Pending" or "Not confirmed" that this research could settle.
+
+## 2. Find sources
+- Search each section separately, not all at once.
+- Try preferred sources first: IDA, ASHA, Understood.org, NIH/NIDCD, CDC, and
+  peer-reviewed research.
+- Use another source only when no preferred source covers the fact. Mark it ⚠.
+- Never use commercial blogs, test publishers, therapy companies or
+  AI-generated summaries.
+
+## 3. Read before you record
+- Take facts only from article text you actually opened and read. Never from
+  search snippets, link titles or memory.
+- If a page can't be read (blocked, paywalled, 403), list it as "Could not be
+  read" in the sources and don't use it.
+- Keep each fact's scope exact: the age group, country, condition and wording
+  strength ("often" vs. "usually") the source uses. If a number comes from one
+  study, name the study.
+- Paraphrase. Quote only short phrases where the exact words matter.
+
+## 4. Record in docs/facts.md
+- Add a section titled "<Topic> (not yet verified)" in the same format as the
+  existing sections: a table with ID, Fact and Source columns.
+- Add each new source to the numbered source list with its URL and today's date.
+- After the facts, list:
+  - Gaps: sections with no facts found
+  - Myths: which myth cards these facts could support, and which they can't
+
+## 5. Verify
+- Hand the new section to the fact-checker agent. Don't verify your own facts.
+
+## 6. Report to Lorenzo
+- Facts confirmed, corrected and dropped (from the fact-checker's summary)
+- ⚠ sources used, and sources that couldn't be read
+- Gaps, and anything Lorenzo needs to decide
