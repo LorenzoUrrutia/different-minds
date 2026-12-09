@@ -1,0 +1,38 @@
+# Different Minds roadmap
+
+Work top to bottom, one item at a time. Mark items [x] when done, with the commit.
+
+## Phase 1: Faster, safer setup
+- [ ] Connectors: Claude in Chrome for sources that block automated access; install poppler for PDFs
+- [ ] Hooks and permissions: block push, delete and test-expectation changes without approval
+
+## Phase 2: Fact audit of every page
+For each page: list every factual claim, check whether it matches a checked fact in docs/facts.md, and plan research batches in docs/audit-plan.md. Nothing is removed until research is done.
+- [x] ADHD facts and pages (adhd, adhd-eval, adhd type pages, executive-function)
+- [ ] Dyslexia facts and pages (dyslexia, dyslexia-eval, dyslexia-spectrum)
+- [ ] Dyscalculia facts and pages (dyscalculia, dyscalculia-eval, dyscalculia-symptoms)
+- [ ] Shared facts
+- [ ] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences
+- [ ] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia
+- [ ] Reflection pages: reflection-adhd, reflection-dyslexia
+- [ ] Home page: index
+
+## Phase 3: Rebuild pages from checked facts
+- [ ] Design: choose a visual direction and write it into the design-review skill
+- [ ] Build the topic-page skill
+- [ ] Update pages from checked facts: ADHD first, check the result, fix the skill if needed, then the rest
+
+## Phase 4: Ship
+- [ ] ship-check skill: final review before every push
+- [ ] Push to GitHub
+
+## Phase 5: Keep it trustworthy
+- [ ] Monthly scheduled task that re-audits pages against docs/facts.md
+- [ ] Yearly re-check of all facts (facts.md rule)
+
+## Phase 6: New content
+- [ ] Causes and Diagnosis research: speech and language, processing speed
+- [ ] Real Voices: get Brooke's and Ezra's approval; build add-voice-story; add their stories
+- [ ] Class discussion simulation (processing speed, language), with an add-simulation skill
+- [ ] Dysgraphia handwriting simulation
+- [ ] Older simulation improvements: shared baseline and results flow, ADHD answer checking, dyslexia decoding mode, dyscalculia everyday tasks and reflection page, consistent intensity names, redesigned reflections
