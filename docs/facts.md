@@ -163,6 +163,43 @@ Gaps (claims on the pages that no source here supports):
 
 Myths: none of the four myth cards is in this batch. A41 and A43 bear on the adhd.html:147 card about girls being underdiagnosed; batch 4 should check that card against them.
 
+### ADHD myths (December 8, 2026, checked against sources)
+
+Researched December 8, 2026 for audit batch 4: the four uncited myth cards on adhd.html (lines 130, 147, 164, 181) and whether parenting causes ADHD (to sit next to A28).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A45 | People with ADHD usually have trouble focusing. But if they're very interested in something, they may focus on it intensely. This is called hyperfocus. Some kids with ADHD are easily distracted in class but can't pull themselves away from a game they're playing. | [58] |
+| A46 | Hyperfocus is not an official ADHD symptom, but Understood calls it "an incredibly common experience." ADHD makes it hard to direct your attention: it might be easy to tune in to something you're excited about, but it might feel impossible to focus during a work meeting, no matter how important it is. Once the brain finds something stimulating, it can be hard to shift gears and focus on something else. | [60] |
+| A47 | ADHD isn't a problem of motivation or laziness. Kids and adults who have it are often trying as hard as they can to pay attention. Their struggle with attention has nothing to do with attitude; it comes from differences in the way their brain functions and how it's structured. | [58] |
+| A48 | People with ADHD often struggle with the skills needed to get tasks done, and this is sometimes mistaken for laziness. Understood says "that's often not the case," and that for people with ADHD this "typically isn't laziness." Kids and adults with ADHD struggle with executive function, a set of mental skills that helps us organize, plan and stay focused on tasks we've started. Struggling with these skills makes it hard for people with ADHD to start and finish even small tasks. | [61] |
+| A49 | Boys are twice as likely as girls to be diagnosed with ADHD. That doesn't mean girls don't have it; they're more likely to be overlooked and remain undiagnosed. Girls tend to have less trouble with hyperactivity and impulse control than boys do, and they may seem more "daydreamy." | [58] |
+| A50 | Researchers believe that boys and girls have ADHD at similar rates. | [57] |
+| A51 | ADHD is caused by brain differences, not bad parenting. Some people see kids fidgeting, being impulsive or not listening and assume it's due to a lack of discipline. | [58] |
+| A52 | In an FAQ answer ("Is ADHD real?"), Understood says ADHD is "not caused by sugar or parenting styles or too much screen time." Separately, it lists "parental stress, particularly in mothers" among the outside ("environmental") factors that researchers are looking at as factors that might play a role. Understood says none of these factors are shown to cause ADHD, but they may increase the risk of having it. | [59] |
+| A53 | ADHD is a neurodevelopmental disorder, meaning it's a difference in how the brain develops and functions. Brain imaging studies have shown that the brain develops similarly in kids with and without ADHD, but at different rates. With ADHD, there's a delay in the development of certain areas of the brain that are involved in executive function (a set of mental skills that allow us to focus, plan, manage time and organize). | [59] |
+
+Notes from the fact-check:
+- A48: keep Understood's hedge ("often not the case", "typically isn't laziness"). Don't write that ADHD is never laziness.
+- A49: Understood gives "twice as likely" with no study or source. It doesn't say whether it means children or all ages, so don't add an age group.
+- A52: the sugar, parenting and screen time sentence is from the article's FAQ, not its main text. Parental stress is something researchers are looking at, not a proven cause. Don't use A52 to say parenting has nothing to do with ADHD risk.
+- A53: in [59] the "delay" sentence links to the NIMH ADHD page ([51]), not a study. The "brain imaging studies" sentence has no link.
+
+Existing facts that already support cards:
+- adhd.html:181 "Everyone has a little ADHD" (Myth): A38 (it is normal for children to have trouble focusing and behaving at one time or another, but children with ADHD do not just grow out of these behaviors), A7 (at least 6 months, before age 12, in two or more settings, clear evidence they interfere with functioning) and A6. No new source needed.
+- adhd.html:147 "Girls can have ADHD": A41 and A43 as well as A49 and A50.
+- adhd.html:164 "just lazy": A29 (neurodevelopmental) as well as A47, A48 and A53.
+
+Gaps (claims on the cards that no source here supports as worded):
+- adhd.html:130: "The core issue is regulating attention consistently across tasks." The sources say ADHD "makes it hard to direct your attention" (A46); "regulating" isn't their word. Use A45/A46 wording.
+- adhd.html:147: "often underdiagnosed" is close to A49 ("more likely to be overlooked and remain undiagnosed") but "often" is not the source's word. The reason given on the card ("less disruptive and therefore less visible") matches A43 only if the page keeps Understood's "studies show" framing.
+- adhd.html:181: "significantly impact daily functioning": A7 says symptoms "interfere with, or reduce the quality of" functioning; "significantly" isn't in the source.
+- Understood's "three to five years behind" figure for brain development (in [59]) was left out: Understood doesn't name or link the study it comes from.
+
+Parenting (for next to A28): A51 and A52 answer it. Both are Understood; [59] was modified April 14, 2026. The AAP's HealthyChildren page (8 ADHD Myths & Misconceptions, last updated October 22, 2018, excerpted from a 2011 book) also says ADHD "is not a result of poor discipline," and adds that "inconsistent limit-setting and other ineffective parenting practices can, however, worsen its expression." (Quotes, title and date checked against the page December 8, 2026.) It wasn't used: not a preferred source and not current.
+
+Myths: all four uncited cards now have facts that could support them, once their wording is adjusted (see Gaps).
+
 ---
 
 ## Dyslexia
@@ -629,6 +666,11 @@ Links added and articles read December 8, 2026.
 55. National Institute of Mental Health, Attention-Deficit/Hyperactivity Disorder: What You Need to Know. NIH Publication No. 24-MH-8300, revised 2024. https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know (Fact-checked December 8, 2026.)
 56. Understood, The differences between ADHD, ADD, and EDHD. Sukhman Rekhi, MA, reviewed by Andrew Kahn, PsyD; published June 10, 2026. https://www.understood.org/en/articles/differences-between-adhd-add-edhd (Fact-checked December 8, 2026. No modified date shown.)
 57. Understood, Inattentive ADHD in women. Courtney Ryan, reviewed by Kathleen Nadeau, PhD; published January 9, 2025, modified April 24, 2026. https://www.understood.org/en/articles/inattentive-adhd-women (Fact-checked December 8, 2026.)
+
+58. Understood, 8 common myths about ADHD. Amanda Morin, reviewed by Bob Cunningham, EdM; published August 5, 2019 (no newer date shown). https://www.understood.org/en/articles/common-myths-about-adhd (Fact-checked December 8, 2026.)
+59. Understood, What causes ADHD. Gail Belsky, reviewed by Andrew Kahn, PsyD; published September 24, 2024, modified April 14, 2026. https://www.understood.org/en/articles/what-causes-adhd (Fact-checked December 8, 2026.)
+60. Understood, Understanding ADHD and hyperfocus. Blair Sharp, reviewed by Ari Tuckman, PsyD, MBA; published January 15, 2025, modified April 24, 2026. https://www.understood.org/en/articles/adhd-hyperfocus (Fact-checked December 8, 2026.)
+61. Understood, ADHD and the myth of laziness. Tara Drinks, reviewed by Stephanie Moulton Sarkis, PhD, NCC, DCMHS, LMHC; published August 5, 2019 (no newer date shown). https://www.understood.org/en/articles/adhd-and-the-myth-of-laziness-what-you-need-to-know (Fact-checked December 8, 2026.)
 
 Could not be read (not cited):
 - Umbrella review of the global prevalence of ADHD in children and adolescents. https://pubmed.ncbi.nlm.nih.gov/37495084 (cookie gate, December 8, 2026)
