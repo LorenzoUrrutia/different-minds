@@ -196,9 +196,34 @@ Gaps (claims on the cards that no source here supports as worded):
 - adhd.html:181: "significantly impact daily functioning": A7 says symptoms "interfere with, or reduce the quality of" functioning; "significantly" isn't in the source.
 - Understood's "three to five years behind" figure for brain development (in [59]) was left out: Understood doesn't name or link the study it comes from.
 
-Parenting (for next to A28): A51 and A52 answer it. Both are Understood; [59] was modified April 14, 2026. The AAP's HealthyChildren page (8 ADHD Myths & Misconceptions, last updated October 22, 2018, excerpted from a 2011 book) also says ADHD "is not a result of poor discipline," and adds that "inconsistent limit-setting and other ineffective parenting practices can, however, worsen its expression." (Quotes, title and date checked against the page December 8, 2026.) It wasn't used: not a preferred source and not current.
+Parenting (for next to A28): A51 and A52 answer it. Both are Understood; [59] was modified April 14, 2026. The AAP's HealthyChildren page (8 ADHD Myths & Misconceptions, last updated October 22, 2018, excerpted from a 2011 book) also says ADHD "is not a result of poor discipline," and adds that "inconsistent limit-setting and other ineffective parenting practices can, however, worsen its expression." (Quotes, title and date checked against the page December 8, 2026.) It wasn't used: it's a parent-site excerpt from a 2011 book, last updated in 2018, not the AAP's peer-reviewed guideline. For a current answer see A55 and A56 below.
 
 Myths: all four uncited cards now have facts that could support them, once their wording is adjusted (see Gaps).
+
+Conflict: do boys and girls have ADHD at similar rates? (recorded December 8, 2026 at Lorenzo's request)
+- Understood [57] (A50): "Researchers believe that boys and girls have ADHD at similar rates." Understood [58] (A49) adds that girls are "more likely to be overlooked and remain undiagnosed."
+- AAP 2019 guideline supplement [8b], page 10 (A54): ADHD is diagnosed in boys about twice as often as in girls, and the primary reason "appears to simply be that the disorder is more common in boys than girls." Different expectations for boys and girls, or underdiagnosis in girls, are "unlikely to account for the large difference in diagnoses."
+- Both agree: boys are diagnosed about twice as often (A49, A54), and girls show less hyperactivity than boys (A49: girls "tend to have less trouble with hyperactivity and impulse control"; A54: girls are "less likely to exhibit hyperactivity symptoms"). Only the AAP adds that hyperactivity is the most easily observed symptom, particularly in younger patients, and that this "may account for a portion" of the diagnosis gap (A54). Understood says girls are more likely to be overlooked but doesn't tie that to hyperactivity in so many words (A49). Neither source gives a study for its view in these passages.
+- On the page: the "Girls can have ADHD" card relies on what both agree on, and presents the disagreement about the size of the gap with both sources named. Don't state either view as settled.
+
+
+### ADHD sex differences and parenting effects (December 8, 2026, checked against sources)
+
+Added December 8, 2026: the AAP side of the boys/girls conflict above, and Lorenzo's request for a current preferred source on whether parenting practices affect how ADHD shows up.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A54 | The AAP guideline supplement says ADHD is diagnosed in boys about twice as often as in girls. The primary reason "appears to simply be that the disorder is more common in boys than girls." Some have suggested the gap comes from different expectations for boys and girls or from underdiagnosis in girls, but the AAP says these reasons "are unlikely to account for the large difference in diagnoses." Girls are less likely to show hyperactivity symptoms, which are the most easily observed ADHD symptoms, particularly in younger patients, and this may account for a portion of the difference. So the AAP says it is important to fully consider the predominantly inattentive presentation when evaluating girls. | [8b] |
+| A55 | A 2020 review of how ADHD develops (Nigg, Sibley, Thapar and Karalunas) says that by preschool, parenting style "does not seem to cause ADHD"; instead, children's difficult behaviors draw negative exchanges from parents. In preschool, parenting interventions work mainly for disruptive, non-compliant and aggressive behavior, "but not in reducing symptoms of ADHD." From there, parenting is something that can be changed, and it "can shape trajectory and influence recovery." | [62] |
+| A56 | The CDC says behavior therapy is an effective treatment for ADHD that can improve a child's behavior, self-control and self-esteem. Parent training in behavior management is the recommended first choice of ADHD treatment for children under 6. It helps change problem behaviors by building parenting skills, improving the relationship between parents and their child with ADHD, and helping children manage their own behaviors. | [63] |
+
+Notes:
+- A55 and A56 answer the parenting question: by preschool, parenting style doesn't seem to cause ADHD, but parenting practices can affect behavior and the course of ADHD. A55 is the limit: in preschool, parenting interventions were effective mainly for disruptive behavior, not for ADHD symptoms. Don't write that parenting changes ADHD symptoms without that limit.
+- A55 scope: the source sentence is "Yet from there, parenting behavior becomes a modifiable factor that can shape trajectory and influence recovery." "From there" means from preschool on, so keep it; don't apply it to infancy (the review says parent-child processes in the first 12 to 24 months "are hardly studied") or to ADHD at every age. The review also says the parenting research "is largely confined to children aged 3–4 years or older."
+- A55 cites other studies: Modesto-Lowe et al. 2008 (parenting style and negative interchanges), Daley et al. 2018 (preschool parenting interventions), and Harold et al. 2013 and Hinshaw & Arnold 2015 (parenting shaping the course of ADHD). These were not opened.
+- A55: only the first part of the review (the early-life sections) was read word for word. Claims from the rest of the article haven't been checked.
+- A56 overlaps A14 (AAP: parent training and/or behavioral classroom interventions first for ages 4-5). A56 is the CDC's wording, covers "children under 6 years of age" and names parent training only. Don't merge them into one age range.
+- A56: the CDC doesn't say in its text who makes the "recommended first choice" recommendation (the AAP appears only in its source list), so don't attribute it to the AAP from this page. Use A14 for the AAP.
 
 ---
 
@@ -589,7 +614,7 @@ A class discussion where classmates answer before the visitor can form a thought
 6. Staley et al. (CDC), ADHD Diagnosis, Treatment, and Telehealth Use in Adults, MMWR 73(40), 2024. https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm
 7. APSARD summary of the CDC 2022 data. ⚠ https://apsard.org/cdc-releases-new-adhd-prevalence-paper/ (Returned 404 Not Found on December 8, 2026. No longer cited; A5 is supported by [5].)
 8. CDC, Clinical Care of ADHD in Children (DSM-5-TR criteria). Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/hcp/clinical-care/index.html
-8b. AAP 2019 ADHD guideline, supplemental information (DSM-5 criteria for ADHD), via CDC Stacks. https://stacks.cdc.gov/view/cdc/85858/cdc_85858_DS5.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A9 is from PDF page 8, section "III a. DSM-5 Criteria for ADHD".)
+8b. AAP 2019 ADHD guideline, supplemental information (DSM-5 criteria for ADHD), via CDC Stacks. https://stacks.cdc.gov/view/cdc/85858/cdc_85858_DS5.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A9 is from PDF page 8, section "III a. DSM-5 Criteria for ADHD". A54 is from PDF page 10, "Considerations About the Child or Adolescent's Sex".)
 9. International Dyslexia Association, Dyslexia Basics fact sheet. https://www.readingrockets.org/article/16282
 9b. American Academy of Pediatrics, Clinical Practice Guideline for ADHD, Pediatrics 144(4), 2019 (key action statements). https://eqipp.aap.org/courses/adhd/mn/clinical-guide/popups/key-action-statements
 10. Faraone & Larsson, Genetics of ADHD, Molecular Psychiatry 24, 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889
@@ -671,6 +696,9 @@ Links added and articles read December 8, 2026.
 59. Understood, What causes ADHD. Gail Belsky, reviewed by Andrew Kahn, PsyD; published September 24, 2024, modified April 14, 2026. https://www.understood.org/en/articles/what-causes-adhd (Fact-checked December 8, 2026.)
 60. Understood, Understanding ADHD and hyperfocus. Blair Sharp, reviewed by Ari Tuckman, PsyD, MBA; published January 15, 2025, modified April 24, 2026. https://www.understood.org/en/articles/adhd-hyperfocus (Fact-checked December 8, 2026.)
 61. Understood, ADHD and the myth of laziness. Tara Drinks, reviewed by Stephanie Moulton Sarkis, PhD, NCC, DCMHS, LMHC; published August 5, 2019 (no newer date shown). https://www.understood.org/en/articles/adhd-and-the-myth-of-laziness-what-you-need-to-know (Fact-checked December 8, 2026.)
+
+62. Nigg, Sibley, Thapar & Karalunas, Development of ADHD: Etiology, Heterogeneity, and Early Life Course, Annual Review of Developmental Psychology 2(1):559-583, 2020 (author manuscript on PMC). https://pmc.ncbi.nlm.nih.gov/articles/PMC8336725/ (Fact-checked December 8, 2026; only the first part of the article was read word for word.)
+63. CDC, Parent Training in Behavior Management. Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/treatment/behavior-therapy.html (Fact-checked December 8, 2026.)
 
 Could not be read (not cited):
 - Umbrella review of the global prevalence of ADHD in children and adolescents. https://pubmed.ncbi.nlm.nih.gov/37495084 (cookie gate, December 8, 2026)
