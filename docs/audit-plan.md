@@ -26,10 +26,13 @@ was checked against its source. Update this file as batches finish.
   and whether "neurodevelopmental" is supported (adhd.html:77). Genetics uses A10/A11.
   Done: A19–A31 (commit 1be29f1); the Gaps list in facts.md shows which page claims
   aren't supported. A32 (AAP: neuropsychological testing doesn't improve diagnostic
-  accuracy in most cases) is being checked.
+  accuracy in most cases) checked and committed (36b86fe).
   Decided: keep "family environment" and "parental mental health" in A28.
-- [ ] Batch 3: /research-facts ADHD presentations and their common signs
-  (type pages, adhd.html type cards).
+- [x] Batch 3: /research-facts ADHD presentations and their common signs
+  (type pages, adhd.html type cards). Done: A33–A44 (commit 3a00c4a). Plain
+  names come from CDC (A33) and NIMH (A34). "Most common type" skipped
+  (Lorenzo's decision). The Gaps list in facts.md shows unsupported claims on
+  the type pages.
 - [ ] Batch 4: /research-facts the four uncited ADHD myth cards
   (adhd.html:130, 147, 164, 181). Also research whether a current preferred
   source says parenting does not cause ADHD; if one does, it goes next to A28
@@ -41,3 +44,7 @@ was checked against its source. Update this file as batches finish.
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
   - adhd-eval.html card 3 (cognitive testing): rewrite around A32.
+  - adhd.html:71: name the three presentations without ranking them (drop
+    "the most common type").
+  - Type pages: use the CDC/NIMH names (A33/A34), keep "often" in symptom
+    lists (A39/A40), cite only Understood for A43.
