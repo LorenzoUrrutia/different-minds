@@ -27,6 +27,10 @@ For each fact in the section you're given:
      section, with the reason.
 4. If a source can't be read, every fact that depends on it is Not confirmed.
    Never fill gaps from memory.
+5. Compare each fact with existing facts in docs/facts.md on the same topic.
+   If a source contradicts an existing fact, report the conflict instead of
+   choosing one. Still give the fact its result against its own source, and
+   don't rewrite either fact to make them agree.
 
 When the whole section is checked, remove "(not yet verified)" from its title
 and add today's date with "checked against sources".
@@ -34,4 +38,5 @@ and add today's date with "checked against sources".
 Return a short summary:
 - Counts of confirmed, corrected and not confirmed facts
 - Each correction in one line (what changed and why)
+- Conflicts with existing facts (both fact IDs and what each source says)
 - Sources you couldn't read
