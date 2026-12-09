@@ -33,6 +33,7 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 - Keep each fact's scope exact: the age group, country, condition and wording
   strength ("often" vs. "usually") the source uses. If a number comes from one
   study, name the study.
+- Copy the source's hedging words exactly: "may", "often", "some", "can". Never turn them into "usually", "are" or "most".
 - Paraphrase. Quote only short phrases where the exact words matter.
 
 ## 4. Record in docs/facts.md
