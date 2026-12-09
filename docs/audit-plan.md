@@ -11,7 +11,10 @@ was checked against its source. Update this file as batches finish.
 ## ADHD
 - [x] A1–A18 checked against sources (commit ee7a83b). A9, A12, A17 and A18
   were left Not confirmed because their sources couldn't be read.
-- [ ] Batch 1: A9, A12, A17, A18, from pasted or local sources.
+- [x] Batch 1: A9, A12, A17, A18, from pasted or local sources (commit 97af5bc).
+  All four corrected. Open: A12 has no year until the paper's date line is
+  pasted; plain type names ("inattentive" etc.) need a source (batch 3);
+  how much of A9's detail goes on the page is decided when building it.
   - A9 from [8b], docs/sources/cdc_85858_DS5.pdf, page 8, "III a. DSM-5
     Criteria for ADHD" (lists four, including "other specified and unspecified ADHD").
   - A12 from [11], Kazda et al. 2021, text pasted by Lorenzo
