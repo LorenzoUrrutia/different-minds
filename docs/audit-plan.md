@@ -1,0 +1,33 @@
+# Fact audit plan
+
+Started December 8, 2026. Goal: every fact on the site is in docs/facts.md and
+was checked against its source. Update this file as batches finish.
+
+## Rules
+- Nothing is removed from the site until the research is done.
+- No page changes until all facts are final.
+- Source PDFs live in docs/sources/, which is kept out of git.
+
+## ADHD
+- [x] A1–A18 checked against sources (commit ee7a83b). A9, A12, A17 and A18
+  were left Not confirmed because their sources couldn't be read.
+- [ ] Batch 1: A9, A12, A17, A18, from pasted or local sources.
+  - A9 from [8b], docs/sources/cdc_85858_DS5.pdf, page 8, "III a. DSM-5
+    Criteria for ADHD" (lists four, including "other specified and unspecified ADHD").
+  - A12 from [11], Kazda et al. 2021, text pasted by Lorenzo
+    (https://pmc.ncbi.nlm.nih.gov/articles/PMC8042533). Not newsGP [11b].
+  - A17 and A18 from [13], the Harvard PDF in docs/sources/, page 2.
+- [ ] Batch 2: /research-facts ADHD diagnosis: whether there's a single test,
+  who's involved in an evaluation, and how long it takes (adhd-eval.html:38-63,
+  adhd.html:96). Also causes: whether the exact cause is not fully understood,
+  and whether "neurodevelopmental" is supported (adhd.html:77). Genetics uses A10/A11.
+- [ ] Batch 3: /research-facts ADHD presentations and their common signs
+  (type pages, adhd.html type cards).
+- [ ] Batch 4: /research-facts the four uncited ADHD myth cards
+  (adhd.html:130, 147, 164, 181).
+- [ ] Batch 5: /research-facts executive function definition and its link to
+  ADHD (executive-function.html:39, 55).
+
+## Then
+- [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
+- [ ] Build the topic-page skill and update the pages, ADHD first.
