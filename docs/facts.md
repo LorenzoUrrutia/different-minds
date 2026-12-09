@@ -58,9 +58,9 @@ Checked against sources December 8, 2026.
 | A6 | There are 9 inattention symptoms and 9 hyperactivity-impulsivity symptoms. A diagnosis needs 6 or more in one category for children up to age 16, or 5 or more for people 17 and older. | [8] |
 | A7 | Symptoms must have been present for at least 6 months, several must have been present before age 12, several must show up in two or more settings (such as home and school), and there must be clear evidence that they interfere with, or reduce the quality of, social, school or work functioning. Symptoms must also be "inappropriate for the person's developmental level" (more than expected for their age). | [8] |
 | A8 | For children and teens aged 4–18, the CDC tells clinicians to collect reports from parents or guardians, school staff and mental health workers, plus information from the child, use rating scales, and rule out other conditions that can cause similar symptoms. | [8] |
+| A9 | The AAP's 2019 guideline says the DSM-5 criteria define 4 dimensions of ADHD: ADHD/I (at least 6 of 9 inattention behaviors and fewer than 6 hyperactive-impulsive behaviors), ADHD/HI (at least 6 of 9 hyperactive-impulsive behaviors and fewer than 6 inattention behaviors), ADHD/C (at least 6 of 9 behaviors in both), and other specified and unspecified ADHD. The last category is for children who meet many of the criteria for ADHD, but not the full criteria, and who have significant impairment. | [8b] |
 
-Not confirmed (don't use):
-- A9 "The three presentations are mainly inattentive, mainly hyperactive-impulsive, and combined." Source [8b] is a PDF whose text couldn't be extracted (compressed binary only), and [8] doesn't describe presentations. Lorenzo to open [8b] and paste the passage.
+A9 comes from the AAP's 2019 summary of DSM-5, not DSM-5-TR. The AAP uses 6 behaviors for children; for adolescents 17 and older it requires 5 (see A6).
 
 ### Causes
 
@@ -73,12 +73,12 @@ Not confirmed (don't use):
 
 | ID | Fact | Source |
 | --- | --- | --- |
+| A12 | A review of 334 studies in children and adolescents found evidence of ADHD overdiagnosis and overtreatment. Only 5 of those studies looked at the benefits and harms of diagnosis for the additional, milder cases. Those 5 studies supported a hypothesis that, for young people with milder symptoms, the harms may outweigh the benefits. The authors say more research is needed on the long-term benefits and harms of diagnosing and treating ADHD in young people with milder symptoms. | [11] |
 | A13 | A review of 334 studies in children and adolescents concluded that ADHD is overdiagnosed. Not all experts agree: Dr James Best, who chairs an RACGP child and young people's health group, said ADHD "has been underdiagnosed previously, and possibly still is." One of the review's authors, Luise Kazda, said the study looked at overdiagnosis, not misdiagnosis or underdiagnosis, and called those "important complementary issues." | [11b] ⚠ |
 
-Not confirmed (don't use):
-- A12 "A 2021 review of 334 studies found evidence that ADHD is overdiagnosed and overtreated in children and adolescents, especially in milder cases, where the harms of a diagnosis may outweigh the benefits." Source [11] (ses.library.usyd.edu.au) returned 403 Forbidden. The newsGP article [11b] reports the review found "convincing evidence of ADHD overdiagnosis and overtreatment in children and adolescents," and quotes author Luise Kazda saying "more and more milder children" are being diagnosed and "on balance, these children are much more likely to be harmed by diagnosis and subsequent treatment than they are to benefit." It doesn't give the review's publication year. Lorenzo to choose: paste the text of [11] from a browser, or re-cite a reworded A12 to [11b].
+When using A12, keep its limit: the harms-versus-benefits point rests on only 5 studies and is a hypothesis, not a proven result.
 
-Suggested card (corrected): "ADHD is overdiagnosed." Answer: **It's debated.** A large review concluded ADHD is overdiagnosed in children and adolescents. Other experts disagree and say it may still be underdiagnosed. Cite A13 (and A12 once confirmed). The old card said both happen "in different groups"; no source says which groups. A5 is about treatment of children already diagnosed, so it isn't evidence of underdiagnosis.
+Suggested card (corrected): "ADHD is overdiagnosed." Answer: **It's debated.** A large review concluded ADHD is overdiagnosed in children and adolescents. Other experts disagree and say it may still be underdiagnosed. Cite A12 and A13. The old card said both happen "in different groups"; no source says which groups. A5 is about treatment of children already diagnosed, so it isn't evidence of underdiagnosis.
 
 ### What helps
 
@@ -92,9 +92,10 @@ Don't give medical advice or name specific medications on the site. Point reader
 
 ### Executive function (for the Executive Function page)
 
-Not confirmed (don't use):
-- A17 "Harvard's Center on the Developing Child describes three core executive function skills: working memory (holding information in mind and using it), inhibitory control (resisting impulses and distractions, pausing before acting) and cognitive flexibility (switching gears as demands change)." Source [13] is a PDF whose text couldn't be extracted (compressed binary and image data only). Lorenzo to open it and paste the passage.
-- A18 "The Center compares executive function to an air traffic control system that manages many planes at once." Same reason as A17.
+| ID | Fact | Source |
+| --- | --- | --- |
+| A17 | Harvard's Center on the Developing Child says there are three basic dimensions of executive function skills: working memory (the ability to hold information in mind and use it), inhibitory control (the ability to master thoughts and impulses so as to resist temptations, distractions and habits, and to pause and think before acting) and cognitive flexibility (the capacity to switch gears and adjust to changing demands, priorities or perspectives). | [13] ⚠ |
+| A18 | The Center compares executive function skills to an air traffic control system at a busy airport, which manages the arrivals and departures of many aircraft on multiple runways. In the same way, executive function skills allow us to retain and work with information in our brains, focus our attention, filter distractions and switch mental gears. | [13] ⚠ |
 
 ---
 
@@ -485,14 +486,14 @@ A class discussion where classmates answer before the visitor can form a thought
 6. Staley et al. (CDC), ADHD Diagnosis, Treatment, and Telehealth Use in Adults, MMWR 73(40), 2024. https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm
 7. APSARD summary of the CDC 2022 data. ⚠ https://apsard.org/cdc-releases-new-adhd-prevalence-paper/ (Returned 404 Not Found on December 8, 2026. No longer cited; A5 is supported by [5].)
 8. CDC, Clinical Care of ADHD in Children (DSM-5-TR criteria). https://www.cdc.gov/adhd/hcp/clinical-care/index.html
-8b. AAP 2019 ADHD guideline, supplemental information (DSM-5 presentations), via CDC Stacks. https://stacks.cdc.gov/view/cdc/85858/cdc_85858_DS5.pdf (December 8, 2026: the PDF downloaded but its text couldn't be extracted. A9 is Not confirmed until Lorenzo pastes the passage.)
+8b. AAP 2019 ADHD guideline, supplemental information (DSM-5 criteria for ADHD), via CDC Stacks. https://stacks.cdc.gov/view/cdc/85858/cdc_85858_DS5.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A9 is from PDF page 8, section "III a. DSM-5 Criteria for ADHD".)
 9. International Dyslexia Association, Dyslexia Basics fact sheet. https://www.readingrockets.org/article/16282
 9b. American Academy of Pediatrics, Clinical Practice Guideline for ADHD, Pediatrics 144(4), 2019 (key action statements). https://eqipp.aap.org/courses/adhd/mn/clinical-guide/popups/key-action-statements
 10. Faraone & Larsson, Genetics of ADHD, Molecular Psychiatry 24, 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889
-11. Kazda et al., Overdiagnosis of ADHD in Children and Adolescents, JAMA Network Open 4(4), 2021. https://ses.library.usyd.edu.au/handle/2123/24983 (Returned 403 Forbidden on December 8, 2026. A12 is Not confirmed until Lorenzo pastes the text.)
+11. Kazda et al., Overdiagnosis of ADHD in Children and Adolescents, JAMA Network Open 4(4), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8042533 (Text pasted by Lorenzo on December 8, 2026: Key Points, abstract Findings, and Conclusions and Relevance.)
 11b. Expert responses to Kazda et al., newsGP (RACGP), "Research finds ADHD is overdiagnosed, but experts remain unconvinced," Dr Evelyn Lewin, 15 April 2021. ⚠ https://www1.racgp.org.au/newsgp/clinical/research-finds-adhd-is-overdiagnosed-but-experts-r
 12. Understanding the Comorbidity Between Dyslexia and ADHD, Topics in Language Disorders 32(3). https://alliedhealth.ceconnection.com/files/UnderstandingtheComorbidityBetweenDyslexiaandAttentionDeficitHyperactivityDisorder-1352212337316.pdf
-13. Harvard Center on the Developing Child, Enhancing and Practicing Executive Function Skills. ⚠ https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf (December 8, 2026: the PDF downloaded but its text couldn't be extracted. A17 and A18 are Not confirmed until Lorenzo pastes the passages.)
+13. Harvard Center on the Developing Child, Enhancing and Practicing Executive Function Skills. ⚠ https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A17 and A18 are from PDF page 2, Introduction.)
 14. Yang et al., Prevalence of Developmental Dyslexia in Primary School Children, Brain Sciences 12(2), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8870220/
 15. Erbeli, Rice & Paracchini, Insights into Dyslexia Genetics Research, Brain Sciences 12(1), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8773624
 16. Gialluisi et al., Genome-wide association study reveals new insights into the heritability and genetic correlates of developmental dyslexia, Molecular Psychiatry, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8505236
