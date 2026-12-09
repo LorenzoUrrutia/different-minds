@@ -33,10 +33,11 @@ was checked against its source. Update this file as batches finish.
   names come from CDC (A33) and NIMH (A34). "Most common type" skipped
   (Lorenzo's decision). The Gaps list in facts.md shows unsupported claims on
   the type pages.
-- [ ] Batch 4: /research-facts the four uncited ADHD myth cards
+- [x] Batch 4: /research-facts the four uncited ADHD myth cards
   (adhd.html:130, 147, 164, 181). Also research whether a current preferred
   source says parenting does not cause ADHD; if one does, it goes next to A28
-  on the page.
+  on the page. Done: A45–A53 (commit de3bdf3); boys/girls conflict note and
+  A54–A56 (commit 902b9c1).
 - [ ] Batch 5: /research-facts executive function definition and its link to
   ADHD (executive-function.html:39, 55).
 
@@ -48,3 +49,14 @@ was checked against its source. Update this file as batches finish.
     "the most common type").
   - Type pages: use the CDC/NIMH names (A33/A34), keep "often" in symptom
     lists (A39/A40), cite only Understood for A43.
+  - adhd.html:147 "Girls can have ADHD": the shared point is that girls show
+    less hyperactivity (A49, A54). "Can be missed" is credited to each source
+    at its own strength: Understood says less disruptive inattentive kids are
+    more likely to go undiagnosed (A43); the AAP says less hyperactivity "may
+    account for a portion" of the gap (A54). Name both sources for the
+    disagreement on rates (A50 vs A54); don't present either as settled.
+  - Myth cards 130, 164, 181: reword per the batch 4 Gaps notes ("direct" not
+    "regulate" attention; no "significantly").
+  - Parenting line next to A28: parenting doesn't seem to cause ADHD but can
+    shape its course (A51, A55, A56); never "parenting plays no role", and
+    don't say it changes core symptoms.
