@@ -20,17 +20,24 @@ was checked against its source. Update this file as batches finish.
   - A12 from [11], Kazda et al. 2021, text pasted by Lorenzo
     (https://pmc.ncbi.nlm.nih.gov/articles/PMC8042533). Not newsGP [11b].
   - A17 and A18 from [13], the Harvard PDF in docs/sources/, page 2.
-- [ ] Batch 2: /research-facts ADHD diagnosis: whether there's a single test,
+- [x] Batch 2: /research-facts ADHD diagnosis: whether there's a single test,
   who's involved in an evaluation, and how long it takes (adhd-eval.html:38-63,
   adhd.html:96). Also causes: whether the exact cause is not fully understood,
   and whether "neurodevelopmental" is supported (adhd.html:77). Genetics uses A10/A11.
+  Done: A19–A31 (commit 1be29f1); the Gaps list in facts.md shows which page claims
+  aren't supported. A32 (AAP: neuropsychological testing doesn't improve diagnostic
+  accuracy in most cases) is being checked.
+  Decided: keep "family environment" and "parental mental health" in A28.
 - [ ] Batch 3: /research-facts ADHD presentations and their common signs
   (type pages, adhd.html type cards).
 - [ ] Batch 4: /research-facts the four uncited ADHD myth cards
-  (adhd.html:130, 147, 164, 181).
+  (adhd.html:130, 147, 164, 181). Also research whether a current preferred
+  source says parenting does not cause ADHD; if one does, it goes next to A28
+  on the page.
 - [ ] Batch 5: /research-facts executive function definition and its link to
   ADHD (executive-function.html:39, 55).
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
+  - adhd-eval.html card 3 (cognitive testing): rewrite around A32.
