@@ -97,6 +97,37 @@ Don't give medical advice or name specific medications on the site. Point reader
 | A17 | Harvard's Center on the Developing Child says there are three basic dimensions of executive function skills: working memory (the ability to hold information in mind and use it), inhibitory control (the ability to master thoughts and impulses so as to resist temptations, distractions and habits, and to pause and think before acting) and cognitive flexibility (the capacity to switch gears and adjust to changing demands, priorities or perspectives). | [13] ⚠ |
 | A18 | The Center compares executive function skills to an air traffic control system at a busy airport, which manages the arrivals and departures of many aircraft on multiple runways. In the same way, executive function skills allow us to retain and work with information in our brains, focus our attention, filter distractions and switch mental gears. | [13] ⚠ |
 
+### ADHD diagnosis and causes (December 8, 2026, checked against sources)
+
+Researched December 8, 2026 for audit batch 2 (adhd.html diagnosis and causes sections, adhd-eval.html). Genetics stays with A10/A11.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A19 | There is no single test to diagnose ADHD. Deciding if a child has ADHD is a process with several steps. | [49] |
+| A20 | An ADHD diagnosis can be made by a mental health professional, like a psychologist or psychiatrist, or by a primary care provider, like a pediatrician. | [49] |
+| A21 | One step is a medical exam, including hearing and vision tests, to rule out other problems with symptoms like ADHD. For children, the AAP recommends that healthcare providers ask parents, teachers and other adults who care for the child about the child's behavior in different settings. | [49] |
+| A22 | Many other problems, such as sleep disorders, anxiety, depression and certain types of learning disabilities, can also have symptoms similar to ADHD. The healthcare provider looks at whether the child has another condition that might explain the symptoms better, or that can often occur at the same time as ADHD. | [49] |
+| A23 | Parents with concerns can contact their school system for a free evaluation (children 3 years or older), or a local early intervention program for a free or low-cost evaluation (children under 3). A doctor's referral is not needed for early intervention. | [49] |
+| A24 | According to Understood, an ADHD evaluation for a child usually takes around three hours. That includes the initial visit, a follow-up and filling out paperwork, but not travel time. | [52] |
+| A25 | In a child's ADHD evaluation, Understood says the evaluator asks about the child's health history (the evaluator might also ask about things like developmental milestones and sleep patterns), uses rating scales (questionnaires) to collect information from parents and compares the results to other kids that age, and looks at report cards and standardized testing. Teachers may be asked to fill out a rating scale too. "There is no one test (medical or otherwise) that kids take for ADHD." | [52] |
+| A26 | Learning differences and mental health issues like anxiety and depression could exist on their own, or they may co-occur with ADHD. The evaluator may not be qualified to test for them; if so, families can ask for a referral to someone who is. | [52] |
+| A27 | The AAP guideline says that when a primary care clinician evaluates a child or adolescent for ADHD, the evaluation should include a process to at least screen for comorbid conditions (conditions that occur along with ADHD): emotional or behavioral conditions (for example, anxiety, depression, oppositional defiant disorder, conduct disorders and substance use), developmental conditions (for example, learning and language disorders and autism spectrum disorders) and physical conditions (for example, tics and sleep apnea). | [53] |
+| A28 | The causes of ADHD are unknown, but scientists have identified some possible risk factors. Genes play an important role in a person's risk of ADHD. Other possible risk factors the CDC lists: exposure to environmental risks (for example, lead) during pregnancy or at a young age; alcohol and tobacco use during pregnancy and other pregnancy-related factors; child health conditions, including head injuries; and parental mental health and family environment. | [50] |
+| A29 | ADHD is one of the most common neurodevelopmental disorders of childhood. The CDC defines neurodevelopmental as "having to do with the way the brain grows and develops." ADHD is usually first diagnosed in childhood and often lasts into adulthood. The NIMH also calls ADHD "a neurodevelopmental disorder." | [50], [51] |
+| A30 | Researchers are investigating possible causes of ADHD, including genes, hormones and other molecules, brain structure and activity, and exposures before birth and in early life. | [51] |
+| A31 | ADHD often co-occurs with other disorders and conditions, such as disruptive behavior, learning disorders, sleep problems, anxiety or depression, which can make the conditions harder to diagnose and treat. | [51] |
+
+Gaps (claims on the pages that no source here supports):
+- adhd-eval.html "multiple sessions totaling 3-6 hours": not found. Understood says "usually around three hours" (A24). CDC gives no length.
+- adhd-eval.html "neuropsychologist" as an evaluator: not found. CDC names psychologist, psychiatrist and pediatrician (A20).
+- adhd-eval.html card 3, cognitive testing of working memory, processing speed, attention and executive function: not found. The AAP guideline [53] does address it, in the discussion under KAS 2: "The use of neuropsychological testing has not been found to improve diagnostic accuracy in most cases, although it may have benefit in clarifying the child or adolescent's learning strengths and weaknesses." (Found in the full text on December 8, 2026; not yet a numbered fact.) This cuts against card 3 if card 3 presents cognitive testing as a standard part of diagnosing ADHD. Lorenzo needs to decide how to handle card 3.
+- adhd-eval.html card 4, other conditions "must be eliminated before a diagnosis is confirmed": not supported as worded. The sources say other conditions may explain the symptoms better or may occur along with ADHD (A22, A26, A27, A31), so they're checked for, not always eliminated.
+- adhd-eval.html card 5, "A short screening alone can lead to misdiagnosis": not found.
+- adhd.html:77 "primarily influenced by genetic and neurodevelopmental factors": not supported as worded. The CDC says the causes are unknown and genes play an important role (A28); A10 gives heritability. "Neurodevelopmental" describes the kind of disorder (A29), not a cause.
+- adhd.html:96 "patterns of behavior over time": covered by A7 (6 months, before age 12) and A19.
+
+Myths: none of the four uncited myth cards are in this batch. A28 lists "family environment" and "parental mental health" as possible risk factors; it does not say parenting causes ADHD, so don't use it for a parenting myth card without a source that addresses that directly.
+
 ---
 
 ## Dyslexia
@@ -552,6 +583,12 @@ Links added and articles read December 8, 2026.
 47. Understood, What is written expression disorder? Gail Belsky, reviewed by Karen Wilson, PhD; updated January 12, 2024. https://www.understood.org/en/articles/what-is-written-expression-disorder
 
 48. International Dyslexia Association, Understanding Dysgraphia (current web version; no date shown, references up to 2011). https://dyslexiaida.org/understanding-dysgraphia/ The site blocks automated access, so Lorenzo opened the page in his browser and pasted the text on December 8, 2026. Lorenzo confirmed this is the URL he copied. (Fact-checked December 8, 2026 against Lorenzo's paste only; the live page still returns 403 to automated access.)
+
+49. CDC, Diagnosing ADHD. Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/diagnosis/index.html (Fact-checked December 8, 2026.)
+50. CDC, ADHD in Children (About ADHD). Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/about/index.html (Fact-checked December 8, 2026.)
+51. National Institute of Mental Health, Attention-Deficit/Hyperactivity Disorder (ADHD). Last reviewed August 2026. https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd (Fact-checked December 8, 2026.)
+52. Understood, 8 things that go into an ADHD evaluation for a child. The Understood Team, reviewed by Thomas E. Brown, PhD; published August 5, 2019 (no newer date shown). https://www.understood.org/en/articles/what-goes-into-your-childs-adhd-evaluation (Fact-checked December 8, 2026.)
+53. Wolraich et al., Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents, Pediatrics 144(4), e20192528, October 2019 (the same AAP guideline as [9b], full text; the page says "This article has been corrected" and links to Pediatrics, February 28, 2020). https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/ (Fact-checked December 8, 2026. A27 comes from Table 1, KAS 3. The neuropsychological-testing sentence in the Gaps list comes from the KAS 2 discussion. Both are in the first 100,000 characters of the page, which were checked; the rest of this long article wasn't read.)
 
 Could not be read (not cited):
 - International Dyslexia Association, Understanding Dysgraphia. https://dyslexiaida.org/understanding-dysgraphia/ and https://dyslexiaida.org/understanding-dysgraphia-2/ (403 by automated access; the text was later pasted by Lorenzo, see [48])
