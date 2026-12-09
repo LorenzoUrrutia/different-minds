@@ -29,9 +29,7 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 ## 3. Read before you record
 - Take facts only from article text you actually opened and read. Never from
   search snippets, link titles or memory.
-- If a page can't be read (blocked, paywalled, 403), list it as "Could not be
-  read" in the sources and don't use it.
-- If a preferred source (IDA, ASHA, Understood) can't be read, ask Lorenzo to open it in his browser and paste the text, instead of skipping it.
+- If a page can't be read (blocked, paywalled, 403): for a preferred source (IDA, ASHA, Understood), first ask Lorenzo to open it in his browser and paste the text. If he can't, or for any other source, list it as "Could not be read" and don't use it.
 - Keep each fact's scope exact: the age group, country, condition and wording
   strength ("often" vs. "usually") the source uses. If a number comes from one
   study, name the study.
