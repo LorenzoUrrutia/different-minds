@@ -129,6 +129,40 @@ Gaps (claims on the pages that no source here supports):
 
 Myths: none of the four uncited myth cards are in this batch. A28 lists "family environment" and "parental mental health" as possible risk factors; it does not say parenting causes ADHD, so don't use it for a parenting myth card without a source that addresses that directly.
 
+### ADHD presentations and signs (December 8, 2026, checked against sources)
+
+Researched December 8, 2026 for audit batch 3 (adhd.html type cards, adhd-inattentive.html, adhd-hyperactive-impulsive.html, adhd-combined.html). A6 has the symptom counts and A9 the AAP's "dimensions"; this section adds the names and the symptom lists.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A33 | Based on the types of symptoms, three kinds (presentations) of ADHD can occur: Predominantly Inattentive Presentation, Predominantly Hyperactive-Impulsive Presentation and Combined Presentation (a combination of inattentive and hyperactive-impulsive symptoms). Because symptoms can change over time, the presentation may change over time as well. | [54] |
+| A34 | NIMH calls them three types of ADHD: inattentive (mostly symptoms of inattention but not hyperactivity or impulsivity), hyperactive-impulsive (mostly symptoms of hyperactivity and impulsivity but not inattention) and combined (symptoms of both). | [55] |
+| A35 | CDC describes the predominantly inattentive presentation this way: it is hard for the person to organize or finish a task, to pay attention to details, or to follow instructions or conversations, and the person is easily distracted or forgets details of daily routines. | [54] |
+| A36 | CDC describes the predominantly hyperactive-impulsive presentation this way: the person fidgets and talks a lot. It is hard to sit still for long (for example, for a meal or while doing homework). Smaller children may run, jump or climb constantly. The person feels restless and has trouble with impulsivity. Someone who is impulsive may interrupt others a lot, grab things from people, or speak at inappropriate times. It is hard for the person to wait their turn or listen to directions. A person with impulsiveness may have more accidents and injuries than others. | [54] |
+| A37 | CDC describes the combined presentation as one where symptoms of the two other types are "equally present in the person." | [54] |
+| A38 | The CDC says a child with ADHD might daydream a lot, forget or lose things a lot, squirm or fidget, talk too much, make careless mistakes or take unnecessary risks, have a hard time resisting temptation, have trouble taking turns, or have difficulty getting along with others. It is normal for children to have trouble focusing and behaving at one time or another, but children with ADHD do not just grow out of these behaviors. | [54] |
+| A39 | The 9 inattention symptoms in the DSM-5-TR criteria, as listed by the CDC. Each one happens "often": fails to give close attention to details or makes careless mistakes in schoolwork, at work or with other activities; has trouble holding attention on tasks or play activities; does not seem to listen when spoken to directly; does not follow through on instructions and fails to finish schoolwork, chores or workplace duties; has trouble organizing tasks and activities; avoids, dislikes or is reluctant to do tasks that need mental effort over a long time (such as schoolwork or homework); loses things needed for tasks and activities; is easily distracted; is forgetful in daily activities. | [8] |
+| A40 | The 9 hyperactivity-impulsivity symptoms in the DSM-5-TR criteria, as listed by the CDC. Each one happens "often": fidgets with or taps hands or feet, or squirms in seat; leaves seat when remaining seated is expected; runs about or climbs where it isn't appropriate (in teens or adults this may be limited to feeling restless); is unable to play or take part in leisure activities quietly; is "on the go," acting as if "driven by a motor"; talks excessively; blurts out an answer before a question has been completed; has trouble waiting their turn; interrupts or intrudes on others. | [8] |
+| A41 | Boys and men tend to display more hyperactive and impulsive symptoms, while girls and women are more likely to be diagnosed with inattentive ADHD. | [55] |
+| A42 | Children show hyperactivity and impulsivity as the most common symptoms. As academic and social demands increase, symptoms of inattention often become more prominent. Adolescents usually show less hyperactivity and may appear restless or fidgety. ADHD symptoms may change as a person gets older. | [55] |
+| A43 | In an article on inattentive ADHD in women, Understood says girls and women with ADHD are more likely to have the inattentive type. "They're less likely to be bouncing around and more likely to be zoning out." From the outside, inattentive ADHD symptoms may seem like carelessness, forgetfulness or being "spacey." Understood says studies show that kids with inattentive behavior (often girls) are less disruptive than kids with impulsive behavior (often boys), so their inattentive ADHD is more likely to go undiagnosed. For that last point the article links one study: Attoe & Climie, "Miss. Diagnosis: A Systematic Review of ADHD in Adult Women," Journal of Attention Disorders 27(7), 2023 (https://doi.org/10.1177/10870547231161533; title from the DOI record only, the study itself was not read). | [57] |
+| A44 | "ADD" is an outdated term. ADD was renamed ADHD in 1987, and ADD is no longer considered a medical diagnosis. Today, ADD is referred to as inattentive type ADHD. | [56] |
+
+Note on A44: Don't name a manual for 1987: the article's body gives 1987 with no manual named, while its FAQ says the renaming came "when the Diagnostic and Statistical Manual of Mental Disorders, Third Edition (DSM-III) was published." The body also says the term ADD was introduced in 1980, so the page is not consistent about which manual goes with which year.
+
+When using A43, the page cites only Understood [57]. Attoe & Climie 2023 is named because Understood links it, but nobody has read the study, so never cite it directly.
+
+Skipped (Lorenzo decided December 8, 2026):
+- Which presentation is most common (adhd.html:71 says combined). Not used. Understood [56] calls combined "the most common ADHD subtype" but cites nothing, and CDC and NIMH don't rank the presentations. Two peer-reviewed reviews couldn't be read (see Could not be read). The page should name the three presentations without ranking them.
+
+Gaps (claims on the pages that no source here supports):
+- adhd-inattentive.html description: "quiet" is not found ("spacey" is in A43); "need extra time to complete reading or written work" is not found.
+- "In school this can look like" lists: the items that match DSM symptoms are covered by A39/A40 (careless mistakes in schoolwork, not finishing schoolwork, leaving seat, blurting out answers, trouble waiting their turn). Not found: "frequently asking the teacher to repeat instructions", "switching tasks frequently", "missing instructions and needing repeated clarification", "struggling to wait in line". Leads not yet read: Understood's "ADHD in grade school: 4 signs you might see" and "What teachers see" articles.
+- adhd-combined.html: "People with this presentation may have difficulty focusing and also show high activity or impulsiveness" is covered by A33/A34/A37.
+- The type pages' "Common signs" lists paraphrase DSM items but drop "often". When the pages are updated, keep "often" (A39/A40), since every DSM symptom is about frequency.
+
+Myths: none of the four myth cards is in this batch. A41 and A43 bear on the adhd.html:147 card about girls being underdiagnosed; batch 4 should check that card against them.
+
 ---
 
 ## Dyslexia
@@ -517,7 +551,7 @@ A class discussion where classmates answer before the visitor can form a thought
 5. Danielson et al. (CDC), ADHD Prevalence Among U.S. Children and Adolescents in 2022, J Clin Child Adolesc Psychol, 2024. https://stacks.cdc.gov/view/cdc/160350
 6. Staley et al. (CDC), ADHD Diagnosis, Treatment, and Telehealth Use in Adults, MMWR 73(40), 2024. https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm
 7. APSARD summary of the CDC 2022 data. ⚠ https://apsard.org/cdc-releases-new-adhd-prevalence-paper/ (Returned 404 Not Found on December 8, 2026. No longer cited; A5 is supported by [5].)
-8. CDC, Clinical Care of ADHD in Children (DSM-5-TR criteria). https://www.cdc.gov/adhd/hcp/clinical-care/index.html
+8. CDC, Clinical Care of ADHD in Children (DSM-5-TR criteria). Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/hcp/clinical-care/index.html
 8b. AAP 2019 ADHD guideline, supplemental information (DSM-5 criteria for ADHD), via CDC Stacks. https://stacks.cdc.gov/view/cdc/85858/cdc_85858_DS5.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A9 is from PDF page 8, section "III a. DSM-5 Criteria for ADHD".)
 9. International Dyslexia Association, Dyslexia Basics fact sheet. https://www.readingrockets.org/article/16282
 9b. American Academy of Pediatrics, Clinical Practice Guideline for ADHD, Pediatrics 144(4), 2019 (key action statements). https://eqipp.aap.org/courses/adhd/mn/clinical-guide/popups/key-action-statements
@@ -591,7 +625,14 @@ Links added and articles read December 8, 2026.
 52. Understood, 8 things that go into an ADHD evaluation for a child. The Understood Team, reviewed by Thomas E. Brown, PhD; published August 5, 2019 (no newer date shown). https://www.understood.org/en/articles/what-goes-into-your-childs-adhd-evaluation (Fact-checked December 8, 2026.)
 53. Wolraich et al., Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents, Pediatrics 144(4), e20192528, October 2019 (the same AAP guideline as [9b], full text; the page says "This article has been corrected" and links to Pediatrics, February 28, 2020). https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/ (Fact-checked December 8, 2026. A27 comes from Table 1, KAS 3. A32 comes from the KAS 2 discussion, the sentence right after the DSM-5 criteria paragraph; that passage was checked word for word on December 8, 2026. Both are in the first 100,000 characters of the page, which were checked; the rest of this long article wasn't read.)
 
+54. CDC, Symptoms of ADHD. Published May 15, 2024; updated June 1, 2026; reviewed July 30, 2026. https://www.cdc.gov/adhd/signs-symptoms/index.html (Fact-checked December 8, 2026.)
+55. National Institute of Mental Health, Attention-Deficit/Hyperactivity Disorder: What You Need to Know. NIH Publication No. 24-MH-8300, revised 2024. https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know (Fact-checked December 8, 2026.)
+56. Understood, The differences between ADHD, ADD, and EDHD. Sukhman Rekhi, MA, reviewed by Andrew Kahn, PsyD; published June 10, 2026. https://www.understood.org/en/articles/differences-between-adhd-add-edhd (Fact-checked December 8, 2026. No modified date shown.)
+57. Understood, Inattentive ADHD in women. Courtney Ryan, reviewed by Kathleen Nadeau, PhD; published January 9, 2025, modified April 24, 2026. https://www.understood.org/en/articles/inattentive-adhd-women (Fact-checked December 8, 2026.)
+
 Could not be read (not cited):
+- Umbrella review of the global prevalence of ADHD in children and adolescents. https://pubmed.ncbi.nlm.nih.gov/37495084 (cookie gate, December 8, 2026)
+- Global prevalence of ADHD in children, systematic review and meta-analysis. https://pmc.ncbi.nlm.nih.gov/articles/PMC10120242/ (CAPTCHA page, December 8, 2026)
 - International Dyslexia Association, Understanding Dysgraphia. https://dyslexiaida.org/understanding-dysgraphia/ and https://dyslexiaida.org/understanding-dysgraphia-2/ (403 by automated access; the text was later pasted by Lorenzo, see [48])
 - IDA branch copies: https://pa.dyslexiaida.org/about-dyslexia/fact-sheets/understanding-dysgraphia/, https://socal.dyslexiaida.org/wp-content/uploads/sites/21/2023/02/Understanding-Dysgraphia.pdf, https://in.dyslexiaida.org/wp-content/uploads/sites/34/2016/10/Dysgraphia.pdf (403)
 - NINDS, Dysgraphia Information Page. https://www.ninds.nih.gov/Disorders/All-Disorders/Dysgraphia-Information-page (403)
