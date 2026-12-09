@@ -181,6 +181,7 @@ Researched December 8, 2026 for audit batch 4: the four uncited myth cards on ad
 
 Notes from the fact-check:
 - A48: keep Understood's hedge ("often not the case", "typically isn't laziness"). Don't write that ADHD is never laziness.
+- A48: its sentence "Kids and adults with ADHD struggle with executive function" implies all people with ADHD do. The page must not repeat that implication; research found executive function trouble in about 33%–50% of children with ADHD in earlier studies and 89% in one 2019 study (A62). Lorenzo decided December 9, 2026: use "many" (see the Executive function and ADHD conflict note).
 - A49: Understood gives "twice as likely" with no study or source. It doesn't say whether it means children or all ages, so don't add an age group.
 - A52: the sugar, parenting and screen time sentence is from the article's FAQ, not its main text. Parental stress is something researchers are looking at, not a proven cause. Don't use A52 to say parenting has nothing to do with ADHD risk.
 - A53: in [59] the "delay" sentence links to the NIMH ADHD page ([51]), not a study. The "brain imaging studies" sentence has no link.
@@ -224,6 +225,37 @@ Notes:
 - A55: only the first part of the review (the early-life sections) was read word for word. Claims from the rest of the article haven't been checked.
 - A56 overlaps A14 (AAP: parent training and/or behavioral classroom interventions first for ages 4-5). A56 is the CDC's wording, covers "children under 6 years of age" and names parent training only. Don't merge them into one age range.
 - A56: the CDC doesn't say in its text who makes the "recommended first choice" recommendation (the AAP appears only in its source list), so don't attribute it to the AAP from this page. Use A14 for the AAP.
+
+### Executive function and ADHD (December 8, 2026, checked against sources)
+
+Researched December 8, 2026 for audit batch 5 (executive-function.html:39 definition and components, executive-function.html:55 link to ADHD). Existing facts on this topic: A17, A18 (Harvard), A48 (Understood, laziness article), A53 (Understood, brain development).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A57 | Executive function is a set of mental skills that includes working memory, flexible thinking and self-control. We use these skills every day to learn, work and manage daily life. Trouble with executive function can make it hard to focus, follow directions and handle emotions, among other things. | [64] |
+| A58 | Understood says executive function is responsible for skills like paying attention; organizing, planning and prioritizing; starting tasks and staying focused on them to completion; understanding different points of view; regulating emotions; and self-monitoring (keeping track of what you're doing). | [64] |
+| A59 | Not all experts view executive function in the same way. Understood describes three areas: working memory (the ability to keep information in mind and then use it in some way), cognitive flexibility (the ability to think about something in more than one way, often called flexible thinking) and inhibitory control (the ability to ignore distractions and resist temptation, which includes self-control). | [65] |
+| A60 | Trouble with executive function isn't a diagnosis or a learning disability, and there's no diagnosis called executive function disorder. It's common in people with some forms of neurodivergence, and lots of people with learning challenges struggle with executive function too. | [64] |
+| A61 | Struggling with executive function does not mean someone is lazy or unintelligent. People who struggle with executive function are just as smart as other people, and they work just as hard. | [64] |
+| A62 | Most earlier estimates suggested that executive dysfunction is present in only about 33%–50% of children with ADHD (the authors cite Biederman et al. 2004 and Nigg et al. 2005). A 2019 study (Kofler et al.) of 136 children aged 8–13, 55 with ADHD and 81 without, used several tests per skill and accounted for unreliable tests. It found that 89% of the children with ADHD were impaired on at least one executive function: 62% in working memory, 27% in inhibitory control and 38% in set shifting. The authors say ADHD is marked by neurocognitive heterogeneity (it differs from child to child). | [66] |
+
+Conflict (for Lorenzo; don't use either side as settled): does everyone with ADHD have executive function trouble?
+- Decided by Lorenzo, December 9, 2026: go with the research. The page says "many people with ADHD", gives the earlier estimate (about a third to half) and says a 2019 study with newer tests found it in most of the children it looked at (A62). Never "everyone" or an unqualified "most".
+- Understood [64] says "Everyone with ADHD has trouble with it" (body text, Signs section) and "That's because ADHD is a problem with executive function" (body text; the words "ADHD is a problem with executive function" are a link). A related-article teaser on the same page, not the article's own text, says "Most people with ADHD struggle with executive function." It is on the sidebar card for "Trouble getting work done is real. Executive function challenges may be the culprit."
+- Kofler et al. 2019 [66] (A62): earlier estimates were about 33%–50%; with improved tests, 89% of children with ADHD in their study showed impairment on at least one executive function. Neither number is everyone.
+- The same question applies to A48 ([61]: "Kids and adults with ADHD struggle with executive function"), which has no "often" or "most". A48 was not changed.
+- A62 wording: the abstract says "most estimates suggesting" and the introduction says "Current estimates suggest" (as of 2018); "earlier" reflects the abstract's "relative to prior estimates." The introduction also gives a wider range: estimates for any executive dysfunction "range from 21% to 60%." The 89% is of the 55 children with ADHD, not all 136.
+- The Willcutt et al. 2005 meta-analysis (Validity of the executive function theory of ADHD) is the study usually cited on this question, but PubMed blocked automated access, so it hasn't been read.
+
+Gaps (claims on executive-function.html that no source here supports as worded):
+- Line 39, "make decisions": not found in the text of [64] or [65]. It appears only in a related-topics blurb on [65] about a different article.
+- Line 39, "essential for achieving goals, managing daily tasks, and interacting with others effectively": A57 ("learn, work, and manage daily life") and A58 ("understanding different points of view") are close; "essential" and "interacting with others effectively" aren't the sources' words.
+- Components: working memory, flexibility and impulse control (inhibitory control/self-control) are covered by A17 and A59; attention, planning and organization, and emotional regulation by A58; time management by A53 ([59] body text: "a set of mental skills that allow us to focus, plan, manage time, and organize"). [64]'s list of signs also includes "Have trouble managing their time" (not yet a numbered fact). Not found in [64] or [65]: the page's own descriptions "estimate how long tasks take" and "break down complex tasks into steps and arrange them in a logical order."
+- The page presents seven components as one list. The sources describe three core areas (A17, A59) plus related skills (A58), and say experts don't all agree (A59).
+- Line 55, "even when the person is motivated and capable": A61 says people who struggle with executive function are "just as smart" and "work just as hard"; A47 says kids and adults with ADHD are often trying as hard as they can. Use that wording.
+- Line 55, "People with ADHD often experience challenges with executive function": depends on the conflict above.
+
+Myths: A61 also supports the adhd.html "just lazy" card (with A47, A48).
 
 ---
 
@@ -700,7 +732,13 @@ Links added and articles read December 8, 2026.
 62. Nigg, Sibley, Thapar & Karalunas, Development of ADHD: Etiology, Heterogeneity, and Early Life Course, Annual Review of Developmental Psychology 2(1):559-583, 2020 (author manuscript on PMC). https://pmc.ncbi.nlm.nih.gov/articles/PMC8336725/ (Fact-checked December 8, 2026; only the first part of the article was read word for word.)
 63. CDC, Parent Training in Behavior Management. Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/treatment/behavior-therapy.html (Fact-checked December 8, 2026.)
 
+64. Understood, What is executive function? Gail Belsky, reviewed by Philip D. Zelazo, PhD; published August 5, 2019, modified March 12, 2026. https://www.understood.org/en/articles/what-is-executive-function (Fact-checked December 8, 2026.)
+65. Understood, The 3 areas of executive function. Gail Belsky, reviewed by Philip D. Zelazo, PhD; published October 23, 2019, modified March 12, 2026. https://www.understood.org/en/articles/types-of-executive-function-skills (Fact-checked December 8, 2026.)
+66. Kofler, Irwin, Soto, Groves, Harmon & Sarver, Executive Functioning Heterogeneity in Pediatric ADHD, Journal of Abnormal Child Psychology 47(2):273-286, 2019 (author manuscript on PMC). https://pmc.ncbi.nlm.nih.gov/articles/PMC6204311/ (Fact-checked December 8, 2026; only the first part of the article, including the abstract, was read word for word.)
+
 Could not be read (not cited):
+- Willcutt et al., Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review, 2005. https://pubmed.ncbi.nlm.nih.gov/15950006/ (cookie gate, December 8, 2026)
+- Understood, difference between executive functioning issues and ADHD. https://www.understood.org/en/learning-attention-issues/child-learning-disabilities/executive-functioning-issues/difference-between-executive-functioning-issues-and-adhd (404 Not Found, December 8, 2026; the page no longer exists at this address)
 - Umbrella review of the global prevalence of ADHD in children and adolescents. https://pubmed.ncbi.nlm.nih.gov/37495084 (cookie gate, December 8, 2026)
 - Global prevalence of ADHD in children, systematic review and meta-analysis. https://pmc.ncbi.nlm.nih.gov/articles/PMC10120242/ (CAPTCHA page, December 8, 2026)
 - International Dyslexia Association, Understanding Dysgraphia. https://dyslexiaida.org/understanding-dysgraphia/ and https://dyslexiaida.org/understanding-dysgraphia-2/ (403 by automated access; the text was later pasted by Lorenzo, see [48])
