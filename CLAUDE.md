@@ -83,6 +83,7 @@ something that didn't write them.
 
 ## Where things are
 - docs/facts.md: verified facts and numbered sources
+- docs/roadmap.md: the overall project roadmap; docs/audit-plan.md: the current fact audit
 - js/voices-data.js: Real Voices stories
 - style.css: shared styles and topic colors
 - tests/: Playwright tests (axe, citations, smoke, layout)
