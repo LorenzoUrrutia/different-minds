@@ -179,7 +179,7 @@ Navigation: one "Other learning differences" link to a short page listing the th
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| G1 | The International Dyslexia Association describes dysgraphia as a specific learning disability that affects how easily children acquire written language. | [25] |
+| G1 | Replaced by G29; don't use on the site (Lorenzo, December 8, 2026). Kept for history: The International Dyslexia Association describes dysgraphia as a specific learning disability that affects how easily children acquire written language. | [25] |
 | G1b | Dysgraphia is most often identified in early elementary school, when children first learn to write. | [30] ⚠ |
 | G2 | Many experts see dysgraphia as trouble with a set of skills called transcription: handwriting, typing and spelling. Trouble expressing thoughts in writing isn't formally part of dysgraphia, though experts disagree about this. | [26] |
 | G3 | Dysgraphia is no longer an official diagnosis in the DSM. It falls under "specific learning disorder" in the DSM, and under "specific learning disability" in IDEA, the federal special education law. | [26] |
@@ -202,10 +202,10 @@ Navigation: one "Other learning differences" link to a short page listing the th
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| G9 | In general, public schools do not identify dysgraphia. Poor writing is often wrongly put down to lack of motivation or laziness. Students who are both gifted and dysgraphic are especially under-diagnosed and underserved. | [25] |
+| G9 | In general, public schools do not identify dysgraphia. Poor writing is often wrongly put down to lack of motivation or laziness. Students who are both gifted and dysgraphic are especially under-diagnosed and underserved. | [48] |
 | G10 | Dysgraphia often occurs along with ADHD and learning differences such as dyslexia, written expression disorder and expressive language disorder. | [26] |
 
-[25] is the IDA fact sheet as revised in December 2008. Check whether the IDA has a newer version before the page goes live.
+[25] is the IDA fact sheet as revised in December 2008. A newer IDA version [48] was found on December 8, 2026 (see "Dysgraphia causes and diagnosis: IDA fact sheet" below). On Lorenzo's decision, G1 is replaced by G29, and G9 and G15 are now cited to [48].
 
 #### What helps
 
@@ -216,7 +216,7 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | G13 | Teachers: create an inclusive classroom that allows all students to use accommodations, not just the students who need them. | [28] ⚠ |
 | G14 | Occupational and physical therapists often do the evaluations that look at the motor skills involved in writing. For kids, this evaluation can happen at school for free. | [26] |
 | G14b | Parents can request an evaluation. | [32] ⚠ |
-| G15 | Early intervention is desirable, but it is never too late to improve a student's skills and provide accommodations. | [25] |
+| G15 | Early intervention is desirable, but it is never too late during the school age years to improve a student's skills and provide accommodations. | [48] |
 
 Not confirmed (don't use):
 - "Multisensory handwriting techniques at home" (only in a link name, not the article text).
@@ -228,10 +228,11 @@ Write each card's answer from its related facts only. The dysgraphia interview (
 
 | Myth | Related facts |
 | --- | --- |
-| "It's just messy handwriting." | G1, G2, G4, G16, G18 |
+| "It's just messy handwriting." | G29, G2, G4, G16, G18 |
 | "They're lazy." | G9 |
 | "A laptop is an unfair advantage." | G11, G13 |
 | "If they can say it, they can write it." | G8 |
+| "Dysgraphia means writing letters backwards." | G32 |
 
 #### Simulation idea (not a fact; needs Lorenzo's approval like any simulation)
 
@@ -276,7 +277,7 @@ Gaps:
 - Genetics and family history: no source that could be read covers these for dysgraphia. ASHA [46] discusses genetics for reading disabilities only, so it can't be used here.
 - Acquired dysgraphia (from a stroke or brain injury, mostly in adults): only sources that couldn't be read cover it.
 - Specific test names, and ICD-11 or DSM-5-TR wording about dysgraphia itself: not found in any text that could be read. (Understood [26] only says dysgraphia is no longer an official DSM diagnosis; that is already G3. ASHA [46] doesn't name specific tests or mention the DSM or ICD in the parts checked.)
-- The IDA's current fact sheet (to replace the 2008 version [25]) couldn't be read. That open question is still open.
+- The IDA's current fact sheet couldn't be read in this round. Lorenzo later pasted its text, and it is now [48] (see the next section).
 - The unconfirmed G7 signs (erasing, grip, wrist or paper position) are still unconfirmed. Nothing read this time covers them.
 
 Myths:
@@ -287,6 +288,52 @@ Myths:
 Not used:
 - Understood [47] gives 8 to 15 percent for written expression disorder in its article text, but a blurb on the same page says "as many as 1 in 6." These two figures conflict, so neither is listed here.
 - G28 (writing disorder prevalence by age 19, Katusic et al. 2009, from [46]) was checked and confirmed, but Lorenzo decided on December 8, 2026 to leave out all prevalence numbers for this topic. Don't use it.
+
+### Dysgraphia causes and diagnosis: IDA fact sheet (December 8, 2026, checked against sources)
+
+Researched December 8, 2026, from the current IDA "Understanding Dysgraphia" page [48]. The IDA site blocks automated access, so Lorenzo opened the page in his browser and pasted the text. Checked on December 8, 2026 against Lorenzo's paste of [48] and against [25] (read directly on Wrightslaw).
+
+Version check: [48] is newer than the December 2008 fact sheet [25]. [48] shows no date, but its references go up to 2011, and it thanks Beverly Wolf as well as Virginia Berninger. [25] has "Fact sheet revised December 2008", references up to 2008 or "in press", and thanks Berninger only. Its first section is also rewritten: [25] opens with "Dysgraphia is a specific learning disability that affects how easily children acquire written language and how well they use written language to express their thoughts", and calls dysgraphia "disabled handwriting and sometimes spelling". [48] drops the first sentence and says only "disabled handwriting". See "Decisions" below for what this means for G1, G9 and G15.
+
+#### Causes
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G29 | The IDA describes dysgraphia as impaired letter writing by hand ("disabled handwriting"). Impaired handwriting can get in the way of learning to spell words in writing and of writing speed. A child with dysgraphia may have impaired handwriting only, impaired spelling only (without reading problems), or both. | [48] |
+| G30 | Research so far shows that orthographic coding in working memory is related to handwriting and is often impaired in dysgraphia. Orthographic coding means holding a written word in working memory while its letters are analyzed, or building a lasting memory of written words linked to how they sound and what they mean. | [48] |
+| G31 | Children with dysgraphia do not have a primary developmental motor disorder, which is a different cause of poor handwriting. They may have trouble planning finger movements in sequence, such as touching the thumb to each finger of the same hand in turn without looking. They may have trouble with both orthographic coding and planning finger movements. | [48] |
+| G32 | Some children with dysgraphia reverse letters (flip which way a letter faces), turn them upside down, or write letters in the wrong order. These errors are symptoms of handwriting problems, not causes. The IDA says the automatic letter writing instruction it describes has been shown to reduce reversals. Reversals are less likely once remembering and writing letters has become automatic. | [48] |
+| G33 | Children with impaired handwriting may also have ADHD of any type. Dysgraphia may occur alone, with dyslexia, or with oral and written language learning disability (OWL LD, also called SLI). | [48] |
+
+#### Diagnosis
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G34 | The IDA says dysgraphia is a specific learning disability that can be diagnosed and treated. Children with dysgraphia usually have other problems too, such as difficulty with written expression. | [48] |
+| G35 | Without a diagnosis, children may not get early intervention or specialized teaching in all the skills that are interfering with their learning of written language. It also matters to find out whether a child with dysgraphia may also have dyslexia and need special help with reading, or OWL LD and need special help with spoken as well as written language. | [48] |
+| G36 | Many schools offer students with dysgraphia accommodations in testing and teaching. The IDA says these students also need ongoing, explicit teaching in handwriting, spelling and composition. | [48] |
+| G37 | Federal law names written expression as an area a learning disability can affect, but it doesn't clearly identify the handwriting and spelling problems behind dysgraphia. Some tests of written expression aren't scored for handwriting or spelling, which masks the nature of the disability in dysgraphia. A student's content or ideas may not be impaired. | [48] |
+| G38 | The IDA says teachers mistakenly assume that if a student is bright and can't write, it's because the student isn't trying. | [48] |
+| G39 | There are research-supported tools for assessing the handwriting problems in dysgraphia. The IDA says a thorough assessment of handwriting and related skills is important, to plan specialized teaching in all weak skills that may be interfering with the student's learning of written language. | [48] |
+
+Not used from [48]:
+- Stimulant medication for children with dysgraphia and ADHD (medication is on the "Claims to avoid" list).
+- The names of specific assessment tools. The editions [48] lists are from 2007, so they may be out of date. Ask Lorenzo before using them.
+- The handwriting and spelling teaching activities. They're about what helps, which is outside this topic. Research them separately if wanted.
+
+Gaps:
+- Genetics, family history and acquired dysgraphia: [48] doesn't cover them.
+
+Myths:
+- "It's just messy handwriting.": G29 (spelling too) and G37 (it can be hidden even when ideas are fine) could support this card.
+- "They're lazy.": G37 and G38 could support this card alongside G9.
+- "Dysgraphia means writing letters backwards.": approved by Lorenzo on December 8, 2026, using G32. Added to the dysgraphia myth table.
+
+Decisions (Lorenzo, December 8, 2026):
+- Motor skills: present both views and don't pick one. The page says experts describe the causes a little differently. The IDA points to memory for written letters (orthographic coding) and to planning finger movements (G30, G31). Understood describes it as trouble with motor skills (G4, G16, G17). Background from the check: G31 says children with dysgraphia don't have a primary developmental motor disorder. G4 says the challenges are often caused by trouble with motor skills. G16 says motor trouble directly affects transcription, and G17 says kids with that trouble may be diagnosed with DCD.
+- G1 is replaced by G29 on the page. G1 is kept in its table for history. [25]'s full sentence was "Dysgraphia is a specific learning disability that affects how easily children acquire written language and how well they use written language to express their thoughts."; G1 quoted only the first half.
+- G9 is now cited to [48]. The same passage is in both versions.
+- G15 is now cited to [48], with [48]'s limit "during the school age years". [25] had no age limit.
 
 ### Speech and language disorders
 
@@ -406,7 +453,7 @@ A class discussion where classmates answer before the visitor can form a thought
 ### Notes for the build
 
 - **Placement:** these three aren't the same kind of thing (see the top of this part). Each page should say which kind it is.
-- **Sources to cite:** the strongest are the IDA fact sheet [25], ASHA [34], Understood.org and McGregor (2020) [35]. Avoid commercial blogs.
+- **Sources to cite:** the strongest are the IDA fact sheet [48] (it replaces [25], the 2008 version), ASHA [34], Understood.org and McGregor (2020) [35]. Avoid commercial blogs.
 - **Interview quotes:** keep both interviewees' actual quotes out of these pages until they approve them.
 
 ---
@@ -498,8 +545,10 @@ Links added and articles read December 8, 2026.
 46. ASHA Practice Portal, Written Language Disorders (n.d.). https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/ (Fact-checked December 8, 2026: the passages for G18, G20, G26, G27 and G28 were found on the page, including the Roles and Responsibilities and Assessment > Screening sections, and McCloskey & Rapp 2017 and Katusic et al. 2009 are in the reference list. The rest of the Assessment section wasn't checked line by line.)
 47. Understood, What is written expression disorder? Gail Belsky, reviewed by Karen Wilson, PhD; updated January 12, 2024. https://www.understood.org/en/articles/what-is-written-expression-disorder
 
+48. International Dyslexia Association, Understanding Dysgraphia (current web version; no date shown, references up to 2011). https://dyslexiaida.org/understanding-dysgraphia/ The site blocks automated access, so Lorenzo opened the page in his browser and pasted the text on December 8, 2026. Lorenzo confirmed this is the URL he copied. (Fact-checked December 8, 2026 against Lorenzo's paste only; the live page still returns 403 to automated access.)
+
 Could not be read (not cited):
-- International Dyslexia Association, Understanding Dysgraphia. https://dyslexiaida.org/understanding-dysgraphia/ and https://dyslexiaida.org/understanding-dysgraphia-2/ (403)
+- International Dyslexia Association, Understanding Dysgraphia. https://dyslexiaida.org/understanding-dysgraphia/ and https://dyslexiaida.org/understanding-dysgraphia-2/ (403 by automated access; the text was later pasted by Lorenzo, see [48])
 - IDA branch copies: https://pa.dyslexiaida.org/about-dyslexia/fact-sheets/understanding-dysgraphia/, https://socal.dyslexiaida.org/wp-content/uploads/sites/21/2023/02/Understanding-Dysgraphia.pdf, https://in.dyslexiaida.org/wp-content/uploads/sites/34/2016/10/Dysgraphia.pdf (403)
 - NINDS, Dysgraphia Information Page. https://www.ninds.nih.gov/Disorders/All-Disorders/Dysgraphia-Information-page (403)
 - StatPearls, Dysgraphia. https://www.ncbi.nlm.nih.gov/books/NBK559301/ (browser check page)
