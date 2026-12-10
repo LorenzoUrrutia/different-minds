@@ -22,6 +22,7 @@ Researched: November 10, 2026 (ADHD, dyslexia, dyscalculia). Other learning diff
 - Facts listed as "Not confirmed" can't go on the site.
 - Don't use quotes from Voices interviews until the person approves them.
 - Re-check this file at least once a year; prevalence numbers and definitions change.
+- Saved copies in docs/sources/ are local only; the URL and date in each source entry are the record.
 
 ---
 
@@ -94,8 +95,8 @@ Don't give medical advice or name specific medications on the site. Point reader
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| A17 | Harvard's Center on the Developing Child says there are three basic dimensions of executive function skills: working memory (the ability to hold information in mind and use it), inhibitory control (the ability to master thoughts and impulses so as to resist temptations, distractions and habits, and to pause and think before acting) and cognitive flexibility (the capacity to switch gears and adjust to changing demands, priorities or perspectives). | [13] ⚠ |
-| A18 | The Center compares executive function skills to an air traffic control system at a busy airport, which manages the arrivals and departures of many aircraft on multiple runways. In the same way, executive function skills allow us to retain and work with information in our brains, focus our attention, filter distractions and switch mental gears. | [13] ⚠ |
+| A17 | Harvard's Center on the Developing Child says there are three basic dimensions of executive function skills: working memory (the ability to hold information in mind and use it), inhibitory control (the ability to master thoughts and impulses so as to resist temptations, distractions and habits, and to pause and think before acting) and cognitive flexibility (the capacity to switch gears and adjust to changing demands, priorities or perspectives). | [13] |
+| A18 | The Center compares executive function skills to an air traffic control system at a busy airport, which manages the arrivals and departures of many aircraft on multiple runways. In the same way, executive function skills allow us to retain and work with information in our brains, focus our attention, filter distractions and switch mental gears. | [13] |
 
 ### ADHD diagnosis and causes (December 8, 2026, checked against sources)
 
@@ -329,7 +330,7 @@ Myths: A61 also supports the adhd.html "just lazy" card (with A47, A48).
 
 Added November 18, 2026, and checked the same day against each source article. Every fact below was rewritten to match what its source actually says. Facts that could not be confirmed are listed under "Not confirmed" at the end of each section; don't use those.
 
-- ⚠ = the source isn't one of the preferred ones (the International Dyslexia Association, ASHA, Understood.org, McGregor 2020). The fact matches the source, but decide whether that source is good enough to cite on the site.
+- ⚠ = the source isn't one of the preferred sources (see CLAUDE.md). The fact matches the source, but decide whether that source is good enough to cite on the site.
 
 **These three are different kinds of things, and the pages should say so clearly:**
 
@@ -653,7 +654,7 @@ A class discussion where classmates answer before the visitor can form a thought
 11. Kazda et al., Overdiagnosis of ADHD in Children and Adolescents, JAMA Network Open 4(4), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8042533 (Text pasted by Lorenzo on December 8, 2026: Key Points, abstract Findings, and Conclusions and Relevance.)
 11b. Expert responses to Kazda et al., newsGP (RACGP), "Research finds ADHD is overdiagnosed, but experts remain unconvinced," Dr Evelyn Lewin, 15 April 2021. ⚠ https://www1.racgp.org.au/newsgp/clinical/research-finds-adhd-is-overdiagnosed-but-experts-r
 12. Understanding the Comorbidity Between Dyslexia and ADHD, Topics in Language Disorders 32(3). https://alliedhealth.ceconnection.com/files/UnderstandingtheComorbidityBetweenDyslexiaandAttentionDeficitHyperactivityDisorder-1352212337316.pdf
-13. Harvard Center on the Developing Child, Enhancing and Practicing Executive Function Skills. ⚠ https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A17 and A18 are from PDF page 2, Introduction.)
+13. Harvard Center on the Developing Child, Enhancing and Practicing Executive Function Skills. https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A17 and A18 are from PDF page 2, Introduction.)
 14. Yang et al., Prevalence of Developmental Dyslexia in Primary School Children, Brain Sciences 12(2), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8870220/
 15. Erbeli, Rice & Paracchini, Insights into Dyslexia Genetics Research, Brain Sciences 12(1), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8773624
 16. Gialluisi et al., Genome-wide association study reveals new insights into the heritability and genetic correlates of developmental dyslexia, Molecular Psychiatry, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8505236
@@ -668,7 +669,7 @@ A class discussion where classmates answer before the visitor can form a thought
 
 ### Sources for other learning differences
 
-Links added and articles read November 18, 2026. ⚠ = not one of the preferred sources (IDA, ASHA, Understood.org, McGregor 2020).
+Links added and articles read November 18, 2026. ⚠ = not one of the preferred sources (see CLAUDE.md).
 
 Dysgraphia
 
