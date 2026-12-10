@@ -43,6 +43,123 @@ was checked against its source. Update this file as batches finish.
   2026. Lorenzo chose the research wording over Understood's "everyone"
   (December 9); A48 has a note.
 
+## Dyslexia
+
+Planned December 9, 2026. Pages: dyslexia.html, dyslexia-eval.html,
+dyslexia-spectrum.html. The Dyslexia section of facts.md (D1–D16) was researched
+November 10, 2026 and has not been through the current fact-checker.
+
+### Facts and their sources
+| Facts | Source | Access |
+| --- | --- | --- |
+| D1, D2, D3, D4, D6, D9, D11, D16 | [1] IDA 2025 definition | dyslexiaida.org returns 403 to automated access (see [48]). Needs Claude in Chrome or a paste. |
+| D1, D7 | [1b] Annals of Dyslexia (Springer) | Publisher site; may block or be paywalled. |
+| D3, D7, D8 | [3] UFLI Myths and Facts | PDF. Use tools/pdf-to-text. |
+| D5, D6 | [14] Yang et al. 2022 (PMC) | PMC served CAPTCHA/browser-check pages for some articles on December 8. |
+| D10 | [15], [16] (PMC) | Same PMC risk. |
+| D8, D12, D14, D15 | [9] IDA Dyslexia Basics, copy on Reading Rockets | IDA text on a third-party host. Old-style URL; check it still resolves and which version it is. |
+| D15 | [20] IDA accommodations, copy on Reading Rockets | IDA text on a third-party host. |
+| D13 | [18] IES/WWC guide via edpreplab.org | Third-party host; the real guide is a PDF on ies.ed.gov. IES/WWC is not on the CLAUDE.md source list and isn't marked ⚠. |
+| D13 | [19] NWEA blog | Commercial testing company. Not on the source list and isn't marked ⚠. |
+
+Shared facts used by these pages: S1 [2] (vision card). [2] is a university
+repository page, probably with a PDF. S1 is re-checked in the Shared facts step
+of the roadmap unless Lorenzo moves it here.
+
+### Page claims
+Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
+some of it. Conflicts = a fact says something different. None = no fact.
+
+dyslexia.html
+- :28, :36 "lifelong" (D8 Matches). "reading-related disorder" (D1 Partly; IDA
+  says "specific learning disability"). "Primarily impacts phonological
+  processing" Conflicts with D4 (common but not universal), and the page's
+  definition of phonological processing (recognize words, decode, spell)
+  describes D1, not D4. "Language-based tasks" None.
+- :37 "affects 7% of the population worldwide": Conflicts with D5 (about 7% of
+  primary-school children; estimates vary). "Occurs because of disruptions in
+  the way the brain processes written and spoken language": None; D9 says
+  multifactorial.
+- :42 "no official subtypes": None. "exists on a spectrum": D2 Partly
+  (continuum of severity, not of kinds of challenge).
+- :45 symptoms: word recognition, spelling (D1 Matches); decoding (None);
+  "varies widely" (D2/D4 Partly).
+- :55 "neurodevelopmental disorder caused by differences in how the brain
+  develops": None for "neurodevelopmental"; D9 Partly (it also names genetic and
+  environmental influences).
+- :59 brain imaging, less activity in language areas: None.
+- :63 runs in families (D10 Matches). "Several genes that affect brain
+  development and language skills": None (D10 says many genes, each small).
+  "Highly heritable": Partly; D10 gives 40–70%, so "highly" needs a source or
+  should go.
+- :70 no single test, screenings flag risk, diagnosis by a gap between
+  listening comprehension and word reading/spelling: None. The gap rule may
+  sit badly with the 2025 definition (D3 dropped the IQ discrepancy); research
+  must check this.
+- :77 comprehensive evaluation by a specialist: None.
+- :85 vision card: S1 Matches for "not a vision problem". "Don't see letters
+  backwards" is in Claims to avoid but S1's wording doesn't say it directly.
+  "No more likely to have eye and vision problems": None (may be in [2]).
+- :102 IQ card: D3 Matches for "all levels". "No connection to intelligence"
+  is stronger than D3. "Many highly successful people, including scientists,
+  lawyers, and entrepreneurs": None, and close to the "dyslexic advantage"
+  item in Claims to avoid.
+- :119 English-only card: D6 and D1 Matches, cited [14] [1].
+- :136 "only reading" card: spelling (D1), spoken language (D4 Partly: weak
+  early oral language often comes first); writing, working memory,
+  organization: None.
+- :153 lifelong card: D8 Matches for "don't outgrow it". "Succeed academically
+  and professionally": Partly; D8 says many learn to read and write well.
+
+dyslexia-eval.html (no sources section)
+- :38 evaluation combines interviews, reading tasks and a written report: None.
+- :43, :48, :53 online meeting with a licensed therapist, an 8–10 page report,
+  a 30-minute follow-up: None. These read like one provider's process, not a
+  general description.
+
+dyslexia-spectrum.html (no sources section)
+- :38 more effort than expected for age and learning opportunities: D2 Partly.
+- :40–43 four profiles: phonological (D4 Partly), fluency (D1, D7 Partly),
+  spelling (D1) and written expression (None), word retrieval (None). Calling
+  them "profiles" is None and sits oddly with "no official subtypes".
+- :48–50 mild, moderate, severe: D2 Partly (severity is a continuum); the
+  three descriptions are None.
+- :55–62 eight signs in kids: all None (D4 covers sounds only in general).
+  Letter confusion ("d" and "b") needs care next to Claims to avoid.
+- :66–70 five signs in adults: all None.
+
+Not facts, for Phase 3: "Click here to learn more" link text (dyslexia.html:48,
+:75) breaks the link-text rule; dyslexia.html cites only one card; the page
+title says "Learning Simulation".
+
+### Batches
+Each batch goes through the fact-checker, and results go to Lorenzo before the
+next one starts. Nothing on the pages changes until all batches are done.
+- [ ] Batch 1: re-check D1–D4, D6, D7, D9, D11, D16 (IDA definition, [1], [1b],
+  [3]). Before checking: save a browser copy of [1] with Claude in Chrome, try
+  [1b] (browser copy if it blocks), convert [3] with tools/pdf-to-text.
+- [ ] Batch 2: re-check D5, D8, D10, D12–D15 ([3], [9], [14]–[16], [18]–[20]).
+  Before checking: Lorenzo decides on [18] and [19] (mark ⚠, replace with the
+  ies.ed.gov PDF, or replace with IDA/NIH). If PMC blocks, use browser copies.
+- [ ] Batch 3: /research-facts dyslexia diagnosis: single test or not,
+  screening vs. evaluation, who evaluates, what an evaluation includes, and
+  whether a listening-comprehension gap is how it's diagnosed under the 2025
+  definition (dyslexia.html:70, 77; dyslexia-eval.html:38–53). Lorenzo decides
+  first whether the eval page describes a general evaluation or a labeled
+  example of one service.
+- [ ] Batch 4: /research-facts what dyslexia is and causes: "neurodevelopmental",
+  brain imaging, genes and how heritable, the role of phonological processing,
+  whether there are subtypes (dyslexia.html:28, 36–37, 42, 55–63). Uses the
+  re-checked D4, D9, D10.
+- [ ] Batch 5: /research-facts signs and severity: kids' and adults' signs,
+  word retrieval, written expression, what mild/moderate/severe look like
+  (dyslexia-spectrum.html:38–70, dyslexia.html:45). IDA, Understood or NIH
+  (NICHD) preferred.
+- [ ] Batch 6: /research-facts the myth cards: eye and vision rates (card 1,
+  probably [2]), intelligence wording and the "successful people" line (card
+  2), writing, working memory and organization (card 4), outcomes in adulthood
+  (card 5) (dyslexia.html:85, 102, 136, 153).
+
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
