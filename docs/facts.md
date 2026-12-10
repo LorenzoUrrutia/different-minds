@@ -262,31 +262,40 @@ Myths: A61 also supports the adhd.html "just lazy" card (with A47, A48).
 
 ## Dyslexia
 
+D1–D4, D6, D7, D9, D11, D16 checked against sources December 9, 2026. The rest are not yet re-checked.
+
 ### What it is and how common
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| D1 | In October 2025, the International Dyslexia Association (IDA) updated its definition for the first time since 2002. It defines dyslexia as a specific learning disability with difficulties in word reading and/or spelling (accuracy, speed or both) that vary by writing system. | [1], [1b] |
+| D1 | In October 2025, the International Dyslexia Association (IDA) adopted a revised definition of dyslexia, replacing its 2002 definition. It defines dyslexia as a specific learning disability with difficulties in word reading and/or spelling (accuracy, speed or both) that vary by writing system. | [1], [1b] |
 | D2 | Under the 2025 definition, the difficulties fall on a continuum of severity and persist even with instruction that works for the person's peers. | [1] |
-| D3 | The 2025 definition removed the old link to IQ ("unexpected in relation to other cognitive abilities"). Dyslexia occurs at all levels of intelligence. | [1], [3] |
-| D4 | Difficulties with the sounds of language (phonological processing) and word parts (morphology) are common but not universal. Weak early oral language often comes before reading problems. | [1] |
+| D3 | The 2025 definition leaves out the 2002 definition's reference to "other cognitive abilities" (the 2002 wording said the difficulties are "often unexpected in relation to other cognitive abilities"). The IDA says that reference often led to unsupported use of IQ-discrepancy or cognitive profile analyses to identify dyslexia. Dyslexia occurs in people with high, average and low intelligence. | [1c], [1b], [3] |
+| D4 | Difficulties with the sounds of language (phonological processing) and with meaningful word parts (morphological processing) are common but not universal. Weak early oral language often foreshadows (comes before) reading and spelling problems. | [1], [1c] |
 | D5 | A 2022 meta-analysis estimated that about 7% of primary-school children worldwide have dyslexia (7.10%), with higher rates in boys (9.2%) than girls (4.7%). Estimates vary with how dyslexia is defined. | [14] |
-| D6 | Dyslexia rates were similar across writing systems, including alphabetic scripts and Chinese. Dyslexia is not an English-only condition. | [14], [1] |
-| D7 | How dyslexia shows up depends on the writing system. In more regular spelling systems (such as Italian or German), it often shows up more as slow reading than as inaccurate reading. | [1b], [3] |
+| D6 | A 2022 meta-analysis of primary-school children found no significant difference in dyslexia prevalence between alphabetic scripts (7.26%) and logographic scripts (6.97%), such as Chinese. Dyslexia occurs in all countries in the world with written language; it is not an English-only condition. | [14], [3] |
+| D7 | How dyslexia shows up depends on the writing system. In languages with more consistent links between letters and sounds (such as Finnish, Spanish or Italian), speed problems are more common than accuracy problems: it shows up more as slow reading than as inaccurate reading. | [1b], [1c], [3] |
 | D8 | Dyslexia is lifelong; children do not outgrow it. With proper help, many people with dyslexia learn to read and write well. | [3], [9] |
+
+Notes from the fact-check (December 9, 2026):
+- D1: no source says "the first time since 2002". The sources say the 2025 definition revises or builds on the 2002 definition ([1b]: "the rationale for revisions to the 2002 IDA definition"; [1c]: "It builds on IDA's 2002 working definition"). Adopted by the IDA Board October 22, 2025 ([1]).
+- D3: [1] is only the definition text and doesn't mention what was removed; the removal and the IQ-discrepancy point are in [1c] (and [1b], "What is not included in the 2025 definition"). The 2002 wording is quoted from UFLI [3]. The intelligence sentence is UFLI's Myth #3 answer, which gives no study for it (UFLI cites Tanaka et al. 2011 for the next sentence, that the brain basis of phonological difficulties is independent of IQ). Don't strengthen it to "all levels": [1c] says "a range of cognitive profiles", and [1b] says children with significantly low IQ who also have major challenges in adaptive functioning would not be identified as having dyslexia.
+- D4: the definitions of phonological processing (storage, retrieval and awareness of speech sounds) and morphemes (meaningful units that make up words) are from [1c]. The definition's own words are "early oral language weaknesses often foreshadow literacy challenges."
+- D6: the percentages are from the abstract of [14]; the "such as Chinese" example is from its introduction ("logographic scripts such as Chinese"), and its results don't name the languages of the logographic-script studies. The second sentence is UFLI's Myth #7 answer [3], which cites Pugh & Verhoeven (2018). [1] didn't support it and was removed. Only the first 100,000 characters of [14] were read (WebFetch, December 9, 2026).
+- D7: no source names German. [1b] names Finnish, Spanish and Italian (citing Seymour et al. 2003 and Ziegler & Goswami 2005); [3] names no languages (citing Ziegler & Goswami 2005); [1c] says "difficulties with speed are more prevalent than difficulties with accuracy." [1b] also notes exceptions (accuracy-disabled subgroups in Hebrew and Arabic), so don't say it is always slow reading.
 
 ### Causes
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| D9 | Causes are multifactorial: genetic, neurobiological and environmental influences interacting over development. | [1] |
+| D9 | Causes are multifactorial: genetic, neurobiological and environmental influences interacting over development. | [1], [1c] |
 | D10 | Dyslexia runs in families. Twin studies estimate heritability at about 40–70%, and many genes each contribute a small effect. | [15], [16] |
 
 ### Effects
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| D11 | The 2025 definition recognizes possible secondary effects on reading comprehension, academic achievement, psychological well-being (including anxiety, low self-esteem and depression) and employment. | [1] |
+| D11 | The 2025 definition says secondary consequences include reading comprehension problems, and less reading and writing experience that can hold back growth in language, knowledge, written expression and overall academic achievement. Psychological well-being and employment opportunities also may be affected. The IDA's explanation says the effects on well-being can include anxiety, low self-esteem and depression, and that the definition doesn't say everyone with dyslexia has or will have these consequences. | [1], [1c] |
 | D12 | Students with dyslexia often end up feeling "dumb" and less capable than they actually are. | [9] |
 
 ### What helps
@@ -296,7 +305,12 @@ Myths: A61 also supports the adhd.html "just lazy" card (with A47, A48).
 | D13 | The strongest evidence supports explicit, systematic teaching of letter-sound relationships (phonics), decoding and word recognition, plus practice reading connected text. This kind of teaching helps all readers, not just those with dyslexia. | [18], [19] |
 | D14 | Students with dyslexia often need a lot of structured practice with immediate, corrective feedback. | [9] |
 | D15 | Common accommodations include extra time, help with note-taking, modified assignments, audiobooks, text-to-speech and word-processing tools, and alternative ways to show learning. | [9], [20] |
-| D16 | Early identification and support are especially effective, but support helps at any age. | [1] |
+| D16 | Identification and targeted teaching are important at any age, and language and literacy support before and during the early years of school is particularly effective. | [1] |
+
+Notes from the fact-check (December 9, 2026):
+- D9: "multifactorial" is the word used in [1c] (and [1b]), not in the definition [1] itself, so [1c] was added.
+- D11: the anxiety, low self-esteem and depression list is in [1c], not the definition [1]. [1b] gives a similar list ("self-esteem, anxiety, depression") citing Arnold et al. 2005, Jorden & Dyer 2017, McArthur et al. 2020 and Morgan et al. 2012, and adds that some of these problems may come from co-occurring ADHD or DLD rather than from reading difficulties. Keep "may"; reading comprehension problems are stated without "may" in the definition.
+- D16: the source puts "particularly effective" on early support, not on early identification, and says identification and targeted instruction are "important" at any age, not that support "helps" at any age. Exact wording: "Although identification and targeted instruction are important at any age, language and literacy support before and during the early years of education is particularly effective."
 
 ---
 
@@ -639,10 +653,11 @@ A class discussion where classmates answer before the visitor can form a thought
 
 ## Sources
 
-1. International Dyslexia Association, 2025 Dyslexia Definition Project. https://dyslexiaida.org/2025-dyslexia-definition-project/
-1b. Introduction to the IDA 2025 definition, Annals of Dyslexia (2026). https://link.springer.com/article/10.1007/s11881-026-00363-4
+1. International Dyslexia Association, Definition of Dyslexia (adopted by the IDA Board of Directors October 22, 2025). https://dyslexiaida.org/definition-of-dyslexia/ (The old URL, https://dyslexiaida.org/2025-dyslexia-definition-project/, returned "Page Not Found" on December 9, 2026. The site blocks automated access; checked against a saved browser copy: docs/sources/IDA-definition-of-dyslexia.txt.)
+1b. Catts, Haynes & Joshi, Defining dyslexia: 2025 revision, Annals of Dyslexia 76:409–437, published April 29, 2026 (open access; a correction was published May 28, 2026). https://link.springer.com/article/10.1007/s11881-026-00363-4 (The site served a bot check to automated access on December 9, 2026; checked against a saved browser copy: docs/sources/Catts-2026-Defining-dyslexia-2025-revision.txt. The saved copy stops partway through "Implications for practice"; the rest of the article, including the reference list, was not saved or read.)
+1c. International Dyslexia Association, Explanation of IDA's 2025 Updated Definition of Dyslexia. https://dyslexiaida.org/explanation-2025-dyslexia-definition-explanation/ (Checked against a saved browser copy: docs/sources/IDA-2025-definition-explanation.txt, December 9, 2026.)
 2. American Academy of Pediatrics et al., Joint Statement: Learning Disabilities, Dyslexia, and Vision, Pediatrics 124(2), 2009. https://corescholar.libraries.wright.edu/pediatrics/149 (summary: https://www.readingrockets.org/topics/dyslexia/articles/learning-disabilities-dyslexia-and-vision)
-3. University of Florida Literacy Institute, Dyslexia: Myths and Facts. https://ufli.education.ufl.edu/wp-content/uploads/2022/03/Dyslexia-Myths-and-Facts.pdf
+3. University of Florida Literacy Institute, Dyslexia: Myths and Facts. https://ufli.education.ufl.edu/wp-content/uploads/2022/03/Dyslexia-Myths-and-Facts.pdf (Downloaded December 9, 2026; text read with tools/pdf-to-text from the local copy in docs/sources/ (not in git).)
 5. Danielson et al. (CDC), ADHD Prevalence Among U.S. Children and Adolescents in 2022, J Clin Child Adolesc Psychol, 2024. https://stacks.cdc.gov/view/cdc/160350
 6. Staley et al. (CDC), ADHD Diagnosis, Treatment, and Telehealth Use in Adults, MMWR 73(40), 2024. https://www.cdc.gov/mmwr/volumes/73/wr/mm7340a1.htm
 7. APSARD summary of the CDC 2022 data. ⚠ https://apsard.org/cdc-releases-new-adhd-prevalence-paper/ (Returned 404 Not Found on December 8, 2026. No longer cited; A5 is supported by [5].)
@@ -655,7 +670,7 @@ A class discussion where classmates answer before the visitor can form a thought
 11b. Expert responses to Kazda et al., newsGP (RACGP), "Research finds ADHD is overdiagnosed, but experts remain unconvinced," Dr Evelyn Lewin, 15 April 2021. ⚠ https://www1.racgp.org.au/newsgp/clinical/research-finds-adhd-is-overdiagnosed-but-experts-r
 12. Understanding the Comorbidity Between Dyslexia and ADHD, Topics in Language Disorders 32(3). https://alliedhealth.ceconnection.com/files/UnderstandingtheComorbidityBetweenDyslexiaandAttentionDeficitHyperactivityDisorder-1352212337316.pdf
 13. Harvard Center on the Developing Child, Enhancing and Practicing Executive Function Skills. https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf (Text read from the local copy in docs/sources/ (not in git) on December 8, 2026. A17 and A18 are from PDF page 2, Introduction.)
-14. Yang et al., Prevalence of Developmental Dyslexia in Primary School Children, Brain Sciences 12(2), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8870220/
+14. Yang et al., Prevalence of Developmental Dyslexia in Primary School Children, Brain Sciences 12(2), 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8870220/ (D6 fact-checked December 9, 2026 via WebFetch; only the first 100,000 of about 149,000 characters were read.)
 15. Erbeli, Rice & Paracchini, Insights into Dyslexia Genetics Research, Brain Sciences 12(1), 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8773624
 16. Gialluisi et al., Genome-wide association study reveals new insights into the heritability and genetic correlates of developmental dyslexia, Molecular Psychiatry, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8505236
 17. Dyscalculia, dyslexia and specific language impairment comorbidity review. https://pmc.ncbi.nlm.nih.gov/articles/PMC3796500

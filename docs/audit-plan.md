@@ -63,8 +63,8 @@ November 10, 2026 and has not been through the current fact-checker.
 | D13 | [19] NWEA blog | Commercial testing company. Not on the source list and isn't marked ⚠. |
 
 Shared facts used by these pages: S1 [2] (vision card). [2] is a university
-repository page, probably with a PDF. S1 is re-checked in the Shared facts step
-of the roadmap unless Lorenzo moves it here.
+repository page, probably with a PDF. Decided (Lorenzo, December 9): S1 is
+re-checked in the Shared facts step of the roadmap, not here.
 
 ### Page claims
 Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
@@ -135,18 +135,31 @@ title says "Learning Simulation".
 ### Batches
 Each batch goes through the fact-checker, and results go to Lorenzo before the
 next one starts. Nothing on the pages changes until all batches are done.
-- [ ] Batch 1: re-check D1–D4, D6, D7, D9, D11, D16 (IDA definition, [1], [1b],
-  [3]). Before checking: save a browser copy of [1] with Claude in Chrome, try
-  [1b] (browser copy if it blocks), convert [3] with tools/pdf-to-text.
+- [x] Batch 1: re-check D1–D4, D6, D7, D9, D11, D16 (IDA definition, [1], [1b],
+  [3]). Done December 9, 2026: D2 confirmed, the other eight corrected, none
+  dropped; Lorenzo approved the results. [1]'s old URL was dead; it now points
+  to dyslexiaida.org/definition-of-dyslexia/. New source [1c] (IDA's
+  explanation of the definition). Browser copies of [1], [1b], [1c] and the
+  UFLI text are in docs/sources/. Open: the [1b] copy stops partway through
+  "Implications for practice" (get the rest for batch 3); only the first
+  100,000 characters of [14] were read. For Shared facts: [1b] gives the
+  dyslexia–ADHD overlap as 20–40%, S2 says 25–40%.
+  For Phase 3: the IQ card's "no connection to intelligence" is stronger than
+  D3; [1c] supports working memory and speed of processing for the "only
+  reading" card.
 - [ ] Batch 2: re-check D5, D8, D10, D12–D15 ([3], [9], [14]–[16], [18]–[20]).
-  Before checking: Lorenzo decides on [18] and [19] (mark ⚠, replace with the
-  ies.ed.gov PDF, or replace with IDA/NIH). If PMC blocks, use browser copies.
+  If PMC blocks, use browser copies. Decided (Lorenzo, December 9): replace
+  [18] with the original What Works Clearinghouse guide on ies.ed.gov. Replace
+  [19] with a preferred source if one supports D13; if none does, D13 goes to
+  Not confirmed.
 - [ ] Batch 3: /research-facts dyslexia diagnosis: single test or not,
   screening vs. evaluation, who evaluates, what an evaluation includes, and
   whether a listening-comprehension gap is how it's diagnosed under the 2025
-  definition (dyslexia.html:70, 77; dyslexia-eval.html:38–53). Lorenzo decides
-  first whether the eval page describes a general evaluation or a labeled
-  example of one service.
+  definition (dyslexia.html:70, 77; dyslexia-eval.html:38–53). Decided
+  (Lorenzo, December 9): dyslexia-eval.html will describe a general dyslexia
+  evaluation from checked sources, not one provider's process, so research
+  what a general evaluation includes, who does it and what families get at
+  the end.
 - [ ] Batch 4: /research-facts what dyslexia is and causes: "neurodevelopmental",
   brain imaging, genes and how heritable, the role of phonological processing,
   whether there are subtypes (dyslexia.html:28, 36–37, 42, 55–63). Uses the
