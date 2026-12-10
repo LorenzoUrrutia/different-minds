@@ -33,7 +33,12 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
   Don't call a PDF tool directly. Before calling a quote verified, check by
   eye any run-together words the script lists on stderr (e.g.
   "basedonthepracticalexperience") against the PDF.
-- If a page can't be read (blocked, paywalled, 403): for a preferred source (IDA, ASHA, Understood), first ask Lorenzo to open it in his browser and paste the text. If he can't, or for any other source, list it as "Could not be read" and don't use it.
+- If a page can't be read (blocked, paywalled, 403), try these in order:
+  1. If WebFetch is blocked, open the page with the browser tools (@browser).
+     Follow the Browser rules in CLAUDE.md: read only, never log in.
+  2. If that fails too and it's a preferred source (IDA, ASHA, Understood),
+     ask Lorenzo to open it in his browser and paste the text.
+  3. Otherwise, list it as "Could not be read" and don't use it.
 - Keep each fact's scope exact: the age group, country, condition and wording
   strength ("often" vs. "usually") the source uses. If a number comes from one
   study, name the study.
