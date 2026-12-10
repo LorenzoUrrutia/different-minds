@@ -63,7 +63,7 @@ Git
 
 ## Definition of done
 A change is done only when:
-1. `npm test` passes in full.
+1. `npm test` passes in full. Judge npm test by its real exit code. Never pipe it through tail or head when checking pass/fail.
 2. For anything visual, you took screenshots (desktop and phone) and looked at them.
 3. You reported what changed, what you couldn't verify, and anything Lorenzo
    needs to decide.

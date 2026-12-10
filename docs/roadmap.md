@@ -30,6 +30,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 ## Phase 5: Keep it trustworthy
 - [ ] Monthly scheduled task that re-audits pages against docs/facts.md
 - [ ] Yearly re-check of all facts (facts.md rule)
+- [ ] Investigate slow test runs and the timing-based simulation tests that failed on a slow run (December 9, 2026).
 
 ## Phase 6: New content
 - [ ] Causes and Diagnosis research: speech and language, processing speed
