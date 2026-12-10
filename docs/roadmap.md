@@ -4,7 +4,7 @@ Work top to bottom, one item at a time. Mark items [x] when done, with the commi
 
 ## Phase 1: Faster, safer setup
 - [x] Connectors: Claude in Chrome for sources that block automated access (f5a0aa8, 6466307, 0742c0f, b47aad3; tested December 9, 2026 on the IDA dysgraphia page); ~~install poppler~~ PDFs done with pypdf via tools/pdf-to-text (c91ee91, 2b52aa6)
-- [ ] Hooks and permissions: block push, delete and test-expectation changes without approval
+- [x] Hooks and permissions: block push, delete and test-expectation changes without approval (08d7503, 198e77b; npm test hook tested December 9, 2026: exit 0 when tests pass, exit 2 when one fails)
 - [ ] Later: update macOS, then brew install poppler and switch tools/pdf-to-text to pdftotext.
 
 ## Phase 2: Fact audit of every page
