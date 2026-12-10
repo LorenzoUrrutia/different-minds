@@ -29,6 +29,10 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 ## 3. Read before you record
 - Take facts only from article text you actually opened and read. Never from
   search snippets, link titles or memory.
+- For PDFs, use tools/pdf-to-text (`tools/pdf-to-text path/to/file.pdf`).
+  Don't call a PDF tool directly. Before calling a quote verified, check by
+  eye any run-together words the script lists on stderr (e.g.
+  "basedonthepracticalexperience") against the PDF.
 - If a page can't be read (blocked, paywalled, 403): for a preferred source (IDA, ASHA, Understood), first ask Lorenzo to open it in his browser and paste the text. If he can't, or for any other source, list it as "Could not be read" and don't use it.
 - Keep each fact's scope exact: the age group, country, condition and wording
   strength ("often" vs. "usually") the source uses. If a number comes from one
@@ -46,6 +50,9 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 
 ## 5. Verify
 - Hand the new section to the fact-checker agent. Don't verify your own facts.
+- The fact-checker can't run scripts. For each PDF source, save the output of
+  tools/pdf-to-text (stdout and the stderr notes) to a file and give it the
+  path.
 
 ## 6. Report to Lorenzo
 - Facts confirmed, corrected and dropped (from the fact-checker's summary)

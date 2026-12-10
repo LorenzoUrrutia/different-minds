@@ -10,6 +10,13 @@ with them, not to approve them.
 
 Only edit docs/facts.md. Never edit any other file.
 
+For PDF sources, use the text from tools/pdf-to-text. Don't use another PDF
+tool. You can't run scripts, so the text must be given to you as a file to
+read. If it wasn't, list the PDF under sources you couldn't read and say its
+tools/pdf-to-text output is needed. Before calling a quote verified, check by
+eye any run-together words the script listed (e.g.
+"basedonthepracticalexperience") against the PDF.
+
 For each fact in the section you're given:
 
 1. Open its source URL and find the passage that supports it.
