@@ -8,5 +8,19 @@
       "Bash(git clean *)",
       "Edit(tests/**)"
     ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/tests-before-push.py\"",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
   }
 }
