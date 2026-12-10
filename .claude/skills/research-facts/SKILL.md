@@ -20,8 +20,7 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 
 ## 2. Find sources
 - Search each section separately, not all at once.
-- Try preferred sources first: IDA, ASHA, Understood.org, NIH/NIDCD, CDC, and
-  peer-reviewed research.
+- Try preferred sources (see CLAUDE.md) first.
 - Use another source only when no preferred source covers the fact. Mark it ⚠.
 - Never use commercial blogs, test publishers, therapy companies or
   AI-generated summaries.
@@ -36,7 +35,9 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 - If a page can't be read (blocked, paywalled, 403), try these in order:
   1. If WebFetch is blocked, open the page with the browser tools (@browser).
      Follow the Browser rules in CLAUDE.md: read only, never log in.
-  2. If that fails too and it's a preferred source (IDA, ASHA, Understood),
+     Save the page's text to docs/sources/ as a .txt file, with the URL and
+     today's date as the first lines.
+  2. If that fails too and it's one of the preferred sources (see CLAUDE.md),
      ask Lorenzo to open it in his browser and paste the text.
   3. Otherwise, list it as "Could not be read" and don't use it.
 - Keep each fact's scope exact: the age group, country, condition and wording
@@ -49,6 +50,8 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 - Add a section titled "<Topic> (not yet verified)" in the same format as the
   existing sections: a table with ID, Fact and Source columns.
 - Add each new source to the numbered source list with its URL and today's date.
+  If it was read through the browser, add "(Checked against a saved browser
+  copy: docs/sources/<file>.txt.)"
 - After the facts, list:
   - Gaps: sections with no facts found
   - Myths: which myth cards these facts could support, and which they can't
@@ -58,6 +61,9 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 - The fact-checker can't run scripts. For each PDF source, save the output of
   tools/pdf-to-text (stdout and the stderr notes) to a file and give it the
   path.
+- For each source read through the browser, give it the path of the saved copy
+  in docs/sources/ and say to check against that file, since it probably
+  can't open the page either.
 
 ## 6. Report to Lorenzo
 - Facts confirmed, corrected and dropped (from the fact-checker's summary)
