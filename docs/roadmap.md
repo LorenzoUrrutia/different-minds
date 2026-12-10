@@ -3,8 +3,9 @@
 Work top to bottom, one item at a time. Mark items [x] when done, with the commit.
 
 ## Phase 1: Faster, safer setup
-- [ ] Connectors: Claude in Chrome for sources that block automated access; install poppler for PDFs
+- [ ] Connectors: Claude in Chrome for sources that block automated access; ~~install poppler~~ PDFs done with pypdf via tools/pdf-to-text
 - [ ] Hooks and permissions: block push, delete and test-expectation changes without approval
+- [ ] Later: update macOS, then brew install poppler and switch tools/pdf-to-text to pdftotext.
 
 ## Phase 2: Fact audit of every page
 For each page: list every factual claim, check whether it matches a checked fact in docs/facts.md, and plan research batches in docs/audit-plan.md. Nothing is removed until research is done.
