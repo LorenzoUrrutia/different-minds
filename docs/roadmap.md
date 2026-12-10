@@ -3,7 +3,7 @@
 Work top to bottom, one item at a time. Mark items [x] when done, with the commit.
 
 ## Phase 1: Faster, safer setup
-- [ ] Connectors: Claude in Chrome for sources that block automated access; ~~install poppler~~ PDFs done with pypdf via tools/pdf-to-text
+- [ ] Connectors: Claude in Chrome for sources that block automated access; ~~install poppler~~ PDFs done with pypdf via tools/pdf-to-text (c91ee91)
 - [ ] Hooks and permissions: block push, delete and test-expectation changes without approval
 - [ ] Later: update macOS, then brew install poppler and switch tools/pdf-to-text to pdftotext.
 
