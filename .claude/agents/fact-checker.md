@@ -17,6 +17,9 @@ tools/pdf-to-text output is needed. Before calling a quote verified, check by
 eye any run-together words the script listed (e.g.
 "basedonthepracticalexperience") against the PDF.
 
+If you're given a saved browser copy (a .txt file in docs/sources/), check
+against that file the same way as a PDF text file.
+
 For each fact in the section you're given:
 
 1. Open its source URL and find the passage that supports it.
