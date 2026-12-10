@@ -1,0 +1,61 @@
+#!/usr/bin/env -S python3 -I
+"""Print the text of a PDF, for checking facts against source documents.
+
+Usage: tools/pdf-to-text path/to/file.pdf
+
+This is the one place the project chooses its PDF tool. To switch tools
+(for example to poppler's pdftotext), change only this script.
+
+Current tool: pypdf, plain extraction mode (layout mode mixes up two-column
+pages). Text is NFKC-normalized so ligatures like "ﬁ" become "fi" and quotes
+can be matched. Each page starts with a "--- page N ---" line.
+
+Notes go to stderr: pages with no text (possibly scanned images) and words
+that look run together. Check those spots against the PDF by eye before
+calling a quote verified.
+"""
+import logging
+import re
+import sys
+import unicodedata
+
+logging.disable(logging.WARNING)  # pypdf font warnings don't affect the text
+
+try:
+    from pypdf import PdfReader
+except ImportError:
+    sys.exit("pdf-to-text: pypdf is not installed (python3 -m pip install pypdf)")
+
+
+def main():
+    if len(sys.argv) != 2:
+        sys.exit("usage: tools/pdf-to-text path/to/file.pdf")
+    path = sys.argv[1]
+    try:
+        reader = PdfReader(path)
+    except Exception as e:
+        sys.exit(f"pdf-to-text: can't read {path}: {e}")
+
+    empty_pages = []
+    glued = []
+    for number, page in enumerate(reader.pages, start=1):
+        text = unicodedata.normalize("NFKC", page.extract_text() or "")
+        if not text.strip():
+            empty_pages.append(number)
+        for word in re.findall(r"\b[a-z]{20,}\b", text):
+            glued.append((number, word))
+        print(f"--- page {number} ---")
+        print(text)
+
+    if empty_pages:
+        print(f"pdf-to-text: no text on pages {empty_pages} (scanned images?)",
+              file=sys.stderr)
+    if glued:
+        print(f"pdf-to-text: {len(glued)} possibly run-together words; "
+              "check these against the PDF by eye:", file=sys.stderr)
+        for number, word in glued:
+            print(f"  page {number}: {word}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
