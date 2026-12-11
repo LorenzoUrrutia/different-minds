@@ -211,6 +211,145 @@ next one starts. Nothing on the pages changes until all batches are done.
   and the 2011 AAP technical report were retired in October 2025: S1 is
   Pending (see Shared facts). Card decisions are in Then.
 
+## Dyscalculia
+
+Planned December 10, 2026. Pages: dyscalculia.html, dyscalculia-eval.html,
+dyscalculia-symptoms.html. The Dyscalculia section of facts.md (C1–C7) has not
+been through the current fact-checker. None of the three pages cites a
+source, so every claim below is uncited on the page.
+
+### Facts and their sources
+Access was checked December 10, 2026 with a plain request (no workaround).
+| Facts | Source | Access |
+| --- | --- | --- |
+| C1, C2, C3 | [21] Haberstroh & Schulte-Körne 2019 (PMC) | PMC returned a reCAPTCHA "Checking your browser" page. Needs Claude in Chrome. |
+| C2, C4 | [22] Scientific American, 2024 (Jaimie Seaton, March 29, 2024) | Loads without a bot check. A magazine: not on the CLAUDE.md source list and not marked ⚠. C4 rests on it alone. |
+| C5 | [23] Devine et al. 2018 via core.ac.uk | PDF. core.ac.uk returned 403. Needs Claude in Chrome, the publisher's page or a paste. |
+| C6, C7 | [24] IES/WWC math practice guide, 2021 | PDF; downloads without a bot check. Use tools/pdf-to-text. IES is a preferred source (CLAUDE.md, December 10, 2026); no ⚠. |
+
+Shared fact used by these pages: S3 [17] (dyslexia and dyscalculia often
+occur together; supports "one, both, or neither" on myth card 4). [17] has
+no authors, title or year in its entry, and PMC returned a reCAPTCHA page.
+Decided (Lorenzo, December 10, 2026): S3 is re-checked in the Shared facts
+step, like S1 and S2, and the [17] entry is fixed there.
+
+### Page claims
+Key: Matches = a checked fact says it once C1–C7 pass. Partly = a fact covers
+some of it. Conflicts = a fact says something different. None = no fact.
+
+dyscalculia.html
+- :26 eyebrow "Learning Disability" and :28, :36 "learning disorder": None
+  (no fact names the category; [75] covers DSM-5's SLD with a math
+  specifier, a possible start).
+- :28, :36 impairs number sense and quantity understanding: C1 Partly
+  ("processing numbers and quantities", "basic number sense"). "Primarily"
+  and "ability to perform and reason about mathematical operations": None.
+- :37 "3 to 7 percent of the population worldwide": C2 Partly (C2 says
+  children, adolescents and adults, and that estimates vary with the
+  criteria; "worldwide" is None). "Typically identified in early elementary
+  school, when formal math instruction begins": None (C1 says it often
+  starts in the preschool years, which is onset, not identification).
+  "More apparent as math demands increase": None.
+- :41–42 "Dyscalculia Profiles", "exists on a spectrum", "different levels
+  and types": None.
+- :45 weak number sense (C1 Partly); estimating quantities, basic arithmetic
+  facts, multi-step calculations, "varies by individual": None.
+- :55 exact cause not fully understood; neurological and genetic factors:
+  None.
+- :59 brain areas for number processing may function differently: None.
+- :63 runs in families, genetic component: None.
+- :70 teachers and parents often notice first; screeners flag risk; a
+  comprehensive evaluation is needed for a formal diagnosis: None.
+- :71 "The two main criteria are persistent difficulty mastering number
+  sense and difficulty with mathematical reasoning": None, and Conflicts
+  with C4 (no agreed-on diagnostic criteria among researchers). Research
+  must find where a criteria list comes from (DSM-5 via [75] or the
+  original) and how to say both.
+- :78 comprehensive evaluation by a specialist confirms the diagnosis and
+  guides support: None.
+- :86 card 1 (math anxiety): C5 Matches "different problems". "Many people
+  feel anxious about math even when they don't have dyscalculia" and "may or
+  may not create some anxiety": C5 Partly (one UK study; the page must name
+  it or stay at its strength).
+- :103 card 2 (can learn math): C6, C7 Partly (visual representations help
+  connect numbers to quantities); "can learn math", extra time and
+  calculator use: None.
+- :120 card 3 (not trying hard enough): "many kids are trying as hard as
+  they can" and "related to differences in the brain that kids can't
+  control": None.
+- :137 card 4 (dyslexia with numbers): "two distinct conditions": None
+  (C3 shows one difference; S3 supports "one, both"). "Dyslexia affects
+  phonological processing" Conflicts with D4 (common but not universal),
+  the same problem as dyslexia.html:36. "Dyscalculia specifically affects
+  ... mathematical reasoning": C1 Partly.
+- :154 card 5 (low IQ): C1 Partly ("isn't explained by low intelligence").
+  "No link between dyscalculia and IQ" is stronger than C1. "Typically have
+  average to above-average intelligence": None, and the dyslexia research
+  found the 2025 IDA definition moved away from that framing (D3), so it
+  needs care. "May excel in language, creativity, or the arts": None, and
+  close to the "dyslexic advantage" item in Claims to avoid.
+
+dyscalculia-eval.html (no sources section)
+- :38 an evaluation looks at number sense, math reasoning and related
+  skills; the report explains the cause and what support will help: None.
+- :43 intake interview (math history, development, classroom performance):
+  None.
+- :48 standardized testing: number-sense tasks, arithmetic fluency,
+  problem-solving, plus attention, working memory and language: None.
+- :53 written report confirms or rules out dyscalculia and recommends
+  supports: None. Unlike dyslexia-eval.html, this reads as a general
+  process, not one provider's.
+
+dyscalculia-symptoms.html (no sources section)
+- :39 affects quantities, math facts and number tasks: C1 Partly. "Signs
+  look different at different ages": None. "Usually reflect difficulty
+  making numbers feel stable and meaningful": None.
+- :43–48 "What dyscalculia affects": number sense (C1 Partly); visual
+  processing, short-term memory, language processing, long-term memory,
+  calculation: None. The visual processing item ("the ability of your eyes
+  to take in the whole equation") needs care next to the vision items in
+  Claims to avoid. The list reads as a model of the steps in a calculation;
+  research must find whether a source presents it that way.
+- :52 symptoms depend on which parts a person struggles with and their age:
+  None.
+- :56–61 six signs in young children: all None (C1 Partly for connecting a
+  number to a quantity).
+- :66–72 seven signs in school-age children: all None.
+- :77–83 seven signs in teenagers and adults: all None.
+
+Not facts, for Phase 3: "Click here to learn more" link text
+(dyscalculia.html:48, :76) breaks the link-text rule; none of the three
+pages cites a source; dyscalculia.html's title says "Learning Simulation";
+the "Dyscalculia Profiles" heading has the same problem as the dyslexia
+profile cards.
+
+### Batches
+Each batch goes through the fact-checker, and results go to Lorenzo before
+the next one starts. Nothing on the pages changes until all batches are done.
+- [ ] Batch 1: re-check C1–C3 against [21] (Claude in Chrome; save a copy
+  to docs/sources/). Decided (Lorenzo, December 10, 2026): replace [22]
+  (Scientific American) with a preferred source for C2 and C4; if none
+  supports C4, it goes to Not confirmed. For C4, check what the DSM says
+  about specific learning disorder with impairment in mathematics.
+- [ ] Batch 2: re-check C5 against [23] (browser or publisher copy; check
+  whether "need different help" is in the source) and C6–C7 against [24]
+  (tools/pdf-to-text). [24] needs no ⚠ (IES added to CLAUDE.md, be13154).
+- [ ] Batch 3: /research-facts what dyscalculia is, its causes and how
+  common it is (dyscalculia.html:26–63): the category name (SLD with
+  impairment in mathematics), what it affects, when it's usually noticed,
+  brain and genetic findings, whether it runs in families, and "spectrum".
+- [ ] Batch 4: /research-facts evaluation and diagnosis
+  (dyscalculia.html:70–78, dyscalculia-eval.html): who notices first,
+  screening vs evaluation, what an evaluation includes, and the criteria
+  claim at :71 against C4.
+- [ ] Batch 5: /research-facts signs by age and the "what it affects" list
+  (dyscalculia-symptoms.html, dyscalculia.html:45). Likely the largest
+  batch; may split into young children and older students.
+- [ ] Batch 6: /research-facts the myth cards (dyscalculia.html:86–154):
+  trying hard, IQ and intelligence, how it differs from dyslexia, whether
+  students can learn math and which supports help (extra time, calculators).
+  Uses C1, C3, C5–C7 and S3.
+
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
