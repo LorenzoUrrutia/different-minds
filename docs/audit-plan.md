@@ -175,10 +175,18 @@ next one starts. Nothing on the pages changes until all batches are done.
   diagnosed (see Then). Decided: the 2025 definition is the standard, so
   [72]'s "principal cause" and [73]'s "neurobiological disorder" are not used
   (CLAUDE.md rule, commit 221b923). ASHA Leader article skipped (bot check).
-- [ ] Batch 4: /research-facts what dyslexia is and causes: "neurodevelopmental",
+- [x] Batch 4: /research-facts what dyslexia is and causes: "neurodevelopmental",
   brain imaging, genes and how heritable, the role of phonological processing,
   whether there are subtypes (dyslexia.html:28, 36–37, 42, 55–63). Uses the
   re-checked D4, D9, D10.
+  Done December 10, 2026: D44–D52, approved by Lorenzo. 3 confirmed,
+  6 corrected, none dropped. New sources [75] IDA (Tannock, DSM-5), [76]
+  NICHD, [77] Paulesu 2014, [78] Al Dahhan 2020 (gaps only). Decided:
+  "neurodevelopmental" credited to the IDA; NICHD's "not a type of
+  intellectual or developmental disorder" and "normal intelligence" lines are
+  not used. Unsupported page wording ("primarily", "disruptions", "spectrum",
+  "language skills", "less activity" for individuals) is listed in the D44–D52
+  Gaps notes.
 - [ ] Batch 5: /research-facts signs and severity: kids' and adults' signs,
   word retrieval, written expression, what mild/moderate/severe look like
   (dyslexia-spectrum.html:38–70, dyslexia.html:45). IDA, Understood or NIH
@@ -222,3 +230,8 @@ next one starts. Nothing on the pages changes until all batches are done.
     reading and spelling" isn't supported as the way dyslexia is diagnosed
     (batch 3 Gaps); D41 supports it only as a common pattern and a reason to
     evaluate.
+  - dyslexia.html:28–63 (what it is and causes): rewrite from D44–D52 and the
+    batch 4 Gaps notes. "Neurodevelopmental" credited to the IDA; brain
+    imaging only as group findings (D46); the 175-gene figure credited to
+    Catts et al., not Dobrynin et al. (D47); "highly heritable" only with the
+    40–70% range (D10); no "primarily", "disruptions" or "spectrum".
