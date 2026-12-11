@@ -147,11 +147,18 @@ next one starts. Nothing on the pages changes until all batches are done.
   For Phase 3: the IQ card's "no connection to intelligence" is stronger than
   D3; [1c] supports working memory and speed of processing for the "only
   reading" card.
-- [ ] Batch 2: re-check D5, D8, D10, D12–D15 ([3], [9], [14]–[16], [18]–[20]).
-  If PMC blocks, use browser copies. Decided (Lorenzo, December 9): replace
-  [18] with the original What Works Clearinghouse guide on ies.ed.gov. Replace
-  [19] with a preferred source if one supports D13; if none does, D13 goes to
-  Not confirmed.
+- [x] Batch 2: re-check D5, D8, D10, D12–D15 ([3], [9], [14]–[16], [18]–[20]).
+  Done December 10, 2026: D5, D8, D12 confirmed; D10, D13, D14, D15
+  corrected; none dropped; Lorenzo approved the results. [18] is now the
+  original WWC guide on ies.ed.gov (⚠, Lorenzo's choice); [19] NWEA replaced
+  by [67], IDA's Effective Reading Instruction fact sheet. [20] dropped from
+  D15 to match D14 (it's about learning problems in general). PMC copies were
+  saved through the browser; the research-facts skill now forbids working
+  around bot checks with curl (commit 0c58a9f).
+  For Phase 3: never "strongest evidence" for connected-text reading (D13);
+  IDA's "all readers" claim only attributed ("The International Dyslexia
+  Association says..."). Roadmap Phase 6 has an item to look for independent
+  research on it.
 - [ ] Batch 3: /research-facts dyslexia diagnosis: single test or not,
   screening vs. evaluation, who evaluates, what an evaluation includes, and
   whether a listening-comprehension gap is how it's diagnosed under the 2025

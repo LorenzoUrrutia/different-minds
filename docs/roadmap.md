@@ -37,4 +37,5 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Real Voices: get Brooke's and Ezra's approval; build add-voice-story; add their stories
 - [ ] Class discussion simulation (processing speed, language), with an add-simulation skill
 - [ ] Dysgraphia handwriting simulation
+- [ ] Look for independent research (not advocacy) on whether structured literacy helps all readers.
 - [ ] Older simulation improvements: shared baseline and results flow, ADHD answer checking, dyslexia decoding mode, dyscalculia everyday tasks and reflection page, consistent intensity names, redesigned reflections
