@@ -425,7 +425,7 @@ Access checked December 11, 2026 with a plain request (no workaround).
 ### Batches
 Each batch goes through the fact-checker, and results go to Lorenzo before
 the next one starts. Nothing on the pages changes.
-- [ ] Batch S1: vision. /research-facts a current AAO or AAPOS source on
+- [x] Batch S1: vision. /research-facts a current AAO or AAPOS source on
   whether vision problems cause dyslexia and whether vision therapy or
   colored lenses are recommended; rewrite S1 from it, or leave S1 Pending
   if none is found. Also find plain-language definitions of "refractive
@@ -506,6 +506,19 @@ the next one starts. Nothing on the pages changes.
       glosses before the page uses them. Don't use Understood's "no more likely to have eye and vision
       problems" (D63) or HealthyChildren's "reverses or inverts" line. Don't
       cite S1/[2] until the Shared facts step finds a current source.
+      Shared facts batch S1 (Lorenzo, December 11, 2026): rely on D63
+      (vision problems don't cause dyslexia) plus S1 (AAPOS [96]); don't
+      use the AAO's copy of the retired 2009 statement. Don't use the words
+      "binocular" and "oculomotor"; say "how the two eyes work together"
+      (S9) and "how the eyes move" (S8), and describe D66's eye findings
+      only in these general terms. Don't say people with dyslexia have no
+      eye differences (S1 is about eye disease in learning disabilities;
+      D66 found differences in how the eyes work together and move). Say
+      there is no scientific evidence that vision training improves school
+      performance (S1's wording and hedge; it doesn't name reading), not
+      that eye exercises are useless (MedlinePlus [98] lists eye muscle
+      exercises as a treatment for eye movement disorders). Explain
+      "refractive error" with S6.
     - Card 2 (intelligence): intelligence "bears little relationship" to
       dyslexia (D67); dyslexia occurs in people with "high, average and low
       intelligence" (D3's wording, not "all IQ levels"); drop "has no
