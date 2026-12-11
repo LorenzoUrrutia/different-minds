@@ -187,10 +187,13 @@ next one starts. Nothing on the pages changes until all batches are done.
   not used. Unsupported page wording ("primarily", "disruptions", "spectrum",
   "language skills", "less activity" for individuals) is listed in the D44–D52
   Gaps notes.
-- [ ] Batch 5: /research-facts signs and severity: kids' and adults' signs,
+- [x] Batch 5: /research-facts signs and severity: kids' and adults' signs,
   word retrieval, written expression, what mild/moderate/severe look like
   (dyslexia-spectrum.html:38–70, dyslexia.html:45). IDA, Understood or NIH
   (NICHD) preferred.
+  Done December 10, 2026: D53–D62, approved by Lorenzo. 3 confirmed,
+  7 corrected, none dropped. New sources [79]–[81] Understood. No source
+  supports mild/moderate/severe levels or profile types (see Then).
 - [ ] Batch 6: /research-facts the myth cards: eye and vision rates (card 1,
   probably [2]), intelligence wording and the "successful people" line (card
   2), writing, working memory and organization (card 4), outcomes in adulthood
@@ -235,3 +238,12 @@ next one starts. Nothing on the pages changes until all batches are done.
     imaging only as group findings (D46); the 175-gene figure credited to
     Catts et al., not Dobrynin et al. (D47); "highly heritable" only with the
     40–70% range (D10); no "primarily", "disruptions" or "spectrum".
+  - dyslexia-spectrum.html (Lorenzo, December 10, 2026): drop the
+    mild/moderate/severe levels and the four profile types. Turn the profile
+    cards into "common signs" without suggesting a person fits one type, and
+    frame the page around the continuum: people with more and less severe
+    word-reading problems "differ by degree" (D2, D62). Signs lists from
+    D53–D61 at each source's strength and age group; drop the items the
+    batch 5 Gaps list as unsupported.
+  - All dyslexia pages: never present b/d confusion (or any letter
+    confusion) as reading backwards (D55; Lorenzo, December 10, 2026).
