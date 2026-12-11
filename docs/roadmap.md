@@ -10,7 +10,7 @@ Work top to bottom, one item at a time. Mark items [x] when done, with the commi
 ## Phase 2: Fact audit of every page
 For each page: list every factual claim, check whether it matches a checked fact in docs/facts.md, and plan research batches in docs/audit-plan.md. Nothing is removed until research is done.
 - [x] ADHD facts and pages (adhd, adhd-eval, adhd type pages, executive-function)
-- [ ] Dyslexia facts and pages (dyslexia, dyslexia-eval, dyslexia-spectrum)
+- [x] Dyslexia facts and pages (dyslexia, dyslexia-eval, dyslexia-spectrum)
 - [ ] Dyscalculia facts and pages (dyscalculia, dyscalculia-eval, dyscalculia-symptoms)
 - [ ] Shared facts
 - [ ] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences
