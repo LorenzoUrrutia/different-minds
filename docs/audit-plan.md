@@ -395,6 +395,58 @@ the next one starts. Nothing on the pages changes until all batches are done.
   corrected; none dropped); Lorenzo approved. New source [95] (Ansari,
   Understood). Co-occurrence figures moved to the Shared facts step.
 
+## Shared facts
+
+Planned December 11, 2026. Facts S1–S5 (docs/facts.md, "Shared facts"),
+plus the open questions the dyslexia and dyscalculia audits sent here. On
+the pages today, only dyslexia.html:85 (vision myth card) uses a shared
+fact (S1). S2–S5 don't appear on any page; they are re-checked so they're
+ready when Phase 3 needs them.
+
+### Facts and their sources
+Access checked December 11, 2026 with a plain request (no workaround).
+| Fact | Source | Access |
+| --- | --- | --- |
+| S1 vision (Pending) | [2] AAP 2009, retired October 2025 ([86]) | Needs a new source: AAO or AAPOS (preferred), and the National Eye Institute (NIH) for plain-language eye terms. aao.org and aapos.org home pages load; the article pages are untested. |
+| S2 ADHD and dyslexia, 25–40% | [12] Topics in Language Disorders 32(3), PDF on ceconnection.com | PDF downloads. The entry has no authors or year. [1b] (Catts et al. 2026, checked) says "20–40%". |
+| S3 dyslexia and dyscalculia, 17–60% | [17] PMC3796500 | PMC served a reCAPTCHA page; needs Claude in Chrome. The entry has no authors, title or year. Other figures, already checked: [21] about 30–40% (33.78% in eTable 3); [95] "some researchers believe" about 2 in 3 (literacy, not dyslexia); [90] 6% with a dyslexia diagnosis. |
+| S4 ADHD, 78% have another condition | [5] Danielson et al. (CDC), 2024, CDC Stacks | Page loads; the article is likely a PDF. |
+| S5 IDEA, Section 504, ADA | [9] IDA Dyslexia Basics, 2007 (saved copy) | Saved copy exists. A 2007 source for current law; a newer IDA or U.S. Department of Education source would be stronger. |
+
+### Open questions sent here
+- Dyslexia and sex: APA [88] says "affects males and females equally";
+  D5 (2022 meta-analysis [14]) 9.22% boys vs 4.66% girls; Devine [89] and
+  Morsanyi [90] also found more boys.
+- Dyslexia prevalence: APA [88] "20% of the population" vs D5's about 7%
+  of primary-school children.
+- Co-occurrence of dyslexia and dyscalculia: one range with its source,
+  noting that figures vary by definition (Lorenzo, December 11, 2026).
+
+### Batches
+Each batch goes through the fact-checker, and results go to Lorenzo before
+the next one starts. Nothing on the pages changes.
+- [ ] Batch S1: vision. /research-facts a current AAO or AAPOS source on
+  whether vision problems cause dyslexia and whether vision therapy or
+  colored lenses are recommended; rewrite S1 from it, or leave S1 Pending
+  if none is found. Also find plain-language definitions of "refractive
+  error", "binocular" and "oculomotor" (AAO EyeSmart or the National Eye
+  Institute) for myth card 1 (D66).
+- [ ] Batch S2: ADHD and dyslexia. Re-check S2 against [12] (PDF; fix its
+  entry with authors and year). Compare with [1b]'s 20–40%. Lorenzo to
+  decide which range the page uses if they still differ (different
+  organizations, so the newer-version rule doesn't decide it).
+- [ ] Batch S3: dyslexia and dyscalculia. Re-check S3 against [17] in the
+  browser and fix its entry. Lay out all four figures with their
+  definitions; Lorenzo picks the one range the page gives.
+- [ ] Batch S4: dyslexia sex ratio and prevalence. Read what [14] and the
+  APA page each base their figures on (the APA cites a reference for 20%;
+  find it if it's on the page). Look for a current IDA or NICHD statement.
+  Lorenzo decides what the dyslexia page says; D5 stays as checked unless
+  a source shows it's wrong.
+- [ ] Batch S5: S4 and S5. Re-check S4 against [5]. Re-check S5 against
+  [9] and look for a current preferred source on IDEA, Section 504 and the
+  ADA (IDA, Understood or the U.S. Department of Education).
+
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
