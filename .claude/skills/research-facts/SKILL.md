@@ -45,7 +45,8 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
   strength ("often" vs. "usually") the source uses. If a number comes from one
   study, name the study.
 - Copy the source's hedging words exactly: "may", "often", "some", "can". Never turn them into "usually", "are" or "most".
-- Paraphrase. Quote only short phrases where the exact words matter.
+- In the fact itself, paraphrase. Quote only short phrases where the exact words matter.
+  (The source sentences recorded in the notes, see step 4, are for checking, not for the site.)
 
 ## 4. Record in docs/facts.md
 - Add a section titled "<Topic> (not yet verified)" in the same format as the
@@ -53,6 +54,10 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
 - Add each new source to the numbered source list with its URL and today's date.
   If it was read through the browser, add "(Checked against a saved browser
   copy: docs/sources/<file>.txt.)"
+- For each new fact, record in a notes list under the table the exact source
+  sentence(s) it's based on, with the source number. Copy only the sentences the
+  fact rests on, not whole passages. Write the fact from those sentences, so
+  the draft stays close to the source's wording and hedges.
 - After the facts, list:
   - Gaps: sections with no facts found
   - Myths: which myth cards these facts could support, and which they can't
