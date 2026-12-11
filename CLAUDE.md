@@ -39,6 +39,8 @@ Facts
   This is the only list; other files point here.
   Mark any other source with ⚠ in facts.md and tell Lorenzo.
 - Never write a fact from memory. If there's no source, say so and stop.
+- When a newer version from the same organization conflicts with an older one,
+  use the newer one and list the older claim as not used.
 
 People
 - No real interview quotes, names or stories on the site until the person has
