@@ -65,6 +65,14 @@ November 10, 2026 and has not been through the current fact-checker.
 Shared facts used by these pages: S1 [2] (vision card). [2] is a university
 repository page, probably with a PDF. Decided (Lorenzo, December 9): S1 is
 re-checked in the Shared facts step of the roadmap, not here.
+Update (Lorenzo, December 10, 2026): [2] and the 2011 AAP technical report
+were retired in October 2025 ([86]). Don't cite [2] as current; S1 is
+Pending. Shared facts step: find a current source (e.g. the American Academy
+of Ophthalmology or AAPOS; both are preferred sources under CLAUDE.md as
+national medical associations) on whether vision problems cause dyslexia
+and whether vision therapy is recommended. Also find a source that explains
+"refractive error", "binocular" and "oculomotor" in plain language (for
+myth card 1, D66). Also settle S2 (20–40% vs 25–40%).
 
 ### Page claims
 Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
@@ -194,10 +202,14 @@ next one starts. Nothing on the pages changes until all batches are done.
   Done December 10, 2026: D53–D62, approved by Lorenzo. 3 confirmed,
   7 corrected, none dropped. New sources [79]–[81] Understood. No source
   supports mild/moderate/severe levels or profile types (see Then).
-- [ ] Batch 6: /research-facts the myth cards: eye and vision rates (card 1,
+- [x] Batch 6: /research-facts the myth cards: eye and vision rates (card 1,
   probably [2]), intelligence wording and the "successful people" line (card
   2), writing, working memory and organization (card 4), outcomes in adulthood
   (card 5) (dyslexia.html:85, 102, 136, 153).
+  Done December 10, 2026: D63–D72, approved by Lorenzo. 4 confirmed,
+  6 corrected, none dropped. New sources [82]–[87]. Found that [2] (AAP 2009)
+  and the 2011 AAP technical report were retired in October 2025: S1 is
+  Pending (see Shared facts). Card decisions are in Then.
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
@@ -247,3 +259,25 @@ next one starts. Nothing on the pages changes until all batches are done.
     batch 5 Gaps list as unsupported.
   - All dyslexia pages: never present b/d confusion (or any letter
     confusion) as reading backwards (D55; Lorenzo, December 10, 2026).
+  - dyslexia.html myth cards (Lorenzo, December 10, 2026):
+    - Card 1 (vision): use the 2026 meta-analysis wording (D66): no
+      significant difference in visual acuity (sharpness of vision, defined
+      in [83]) or refractive error; consistent binocular and oculomotor
+      differences, not shown to cause dyslexia. The fact-check found no
+      source for plain-language glosses of "refractive error" ("need for
+      glasses"), "binocular" or "oculomotor", and the abstract doesn't say
+      the eye movements were measured during reading: find a source for the
+      glosses before the page uses them. Don't use Understood's "no more likely to have eye and vision
+      problems" (D63) or HealthyChildren's "reverses or inverts" line. Don't
+      cite S1/[2] until the Shared facts step finds a current source.
+    - Card 2 (intelligence): intelligence "bears little relationship" to
+      dyslexia (D67); dyslexia occurs in people with "high, average and low
+      intelligence" (D3's wording, not "all IQ levels"); drop "has no
+      connection" and the "highly
+      successful people" line. The IDA's "intriguing but scant" point on a
+      talent link may be used, credited to the IDA (D68).
+    - Card 4 (more than reading): each area at its source's strength
+      (D54, D69, D70).
+    - Card 5 (lifelong): keep "lifelong" with D8; don't promise academic or
+      professional success. For early help, use D16 (IDA 2025), not D72
+      (IDA 2007), under the newer-version rule.
