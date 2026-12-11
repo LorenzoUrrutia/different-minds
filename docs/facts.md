@@ -81,6 +81,27 @@ Notes from the fact-check (December 11, 2026), checked against the saved copies 
 - Counts: 2 confirmed (S7, now not used by Lorenzo's decision; S9), 3 corrected (S1, S6, S8), 0 not confirmed.
 
 
+
+### Shared facts: ophthalmologist (December 11, 2026; checked against sources December 11, 2026)
+
+Gives a plain-language explanation of "ophthalmologist" for S1 (Lorenzo, December 11, 2026).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| S10 | The National Eye Institute says there are 2 basic types of eye doctors: optometrists and ophthalmologists. Both can give a comprehensive dilated eye exam, write a prescription for glasses or contacts, and prescribe medicines. For serious eye problems, people may want to see an ophthalmologist, who may offer treatments, like surgery, that optometrists don't. | [101] |
+
+Source sentences (for checking, not for the site):
+- S10 [101]: "There are 2 basic types of eye doctors: optometrists and ophthalmologists." "For general eye care, either an optometrist or ophthalmologist is a good option. Both of these types of eye doctors can:" "Give you a comprehensive dilated eye exam" "Write a prescription for glasses or contacts" "Prescribe medicines" "For serious eye problems, you may want to see an ophthalmologist. This type of eye doctor may offer treatments — like surgery — that optometrists don't."
+
+Cautions:
+- [101] doesn't say an ophthalmologist is a "medical doctor" or describe their training; don't add that.
+- A page can explain S1's "ophthalmologist" as "one of the 2 basic types of eye doctor". S1 itself still names the ophthalmologist, not any eye doctor.
+
+Notes from the fact-check (December 11, 2026), checked against docs/sources/NEI-finding-eye-doctor.txt ([101]) only. Not a PDF; no run-together words. All quoted source sentences found word for word (the page's curly apostrophe in "don’t" treated as a match). NEI (NIH) is a preferred source. The [101] entry's URL and "Last updated: December 10, 2024" match the saved copy.
+- S10 corrected: "a dilated eye exam" changed back to the source's "a comprehensive dilated eye exam". The rest matches: "2 basic types", the three things both can do (listed under "For general eye care"), and the hedges "may want to" and "may offer" are kept. Nothing added.
+- Cautions checked: both accurate. The page doesn't call ophthalmologists medical doctors or describe their training. S10 also shows that "eye doctor" covers optometrists, which is why S1 names the ophthalmologist.
+- No conflict with existing facts. Counts: 0 confirmed, 1 corrected (S10), 0 not confirmed.
+
 ---
 
 ## ADHD
@@ -1480,6 +1501,7 @@ Links added and articles read December 8, 2026.
 99. American Academy of Ophthalmology, Binocular Vision (Eye Health A-Z, Eye Openers). No date shown. https://www.aao.org/eye-health/anatomy/binocular-vision (Not used (Lorenzo, December 11, 2026): the page says its content may not be put into AI programs without permission. The saved excerpt was deleted.)
 100. MedlinePlus Medical Encyclopedia (National Library of Medicine, NIH), Strabismus. Review date 7/9/2024. https://medlineplus.gov/ency/article/001004.htm (Downloaded December 11, 2026 (no bot check) and read from the full page text: docs/sources/MedlinePlus-strabismus.txt.)
 
+101. National Eye Institute (NIH), Finding an Eye Doctor. Last updated December 10, 2024. https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor (Downloaded December 11, 2026 (no bot check) and read from the full page text: docs/sources/NEI-finding-eye-doctor.txt.)
 Could not be read (not cited):
 - Willcutt et al., Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review, 2005. https://pubmed.ncbi.nlm.nih.gov/15950006/ (cookie gate, December 8, 2026)
 - Understood, difference between executive functioning issues and ADHD. https://www.understood.org/en/learning-attention-issues/child-learning-disabilities/executive-functioning-issues/difference-between-executive-functioning-issues-and-adhd (404 Not Found, December 8, 2026; the page no longer exists at this address)
