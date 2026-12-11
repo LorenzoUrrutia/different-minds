@@ -77,6 +77,13 @@ Also (Lorenzo, December 10, 2026): settle whether dyslexia affects boys and
 girls equally (APA [88] says equally; D5's 2022 meta-analysis [14], Devine
 [89] and Morsanyi [90] show more boys), and the APA's "20% of the
 population" figure [88] versus D5's about 7%.
+Also (Lorenzo, December 11, 2026): settle how often dyslexia and
+dyscalculia occur together, with S3: S3 [17] about 17–60%; the German
+guideline [21] about 30–40% (33.78% in its eTable 3); Ansari [95] "some
+researchers believe" about 2 in 3 children who struggle with math also
+struggle with literacy; Belfast [90] 6% of children with SLDM had a
+dyslexia diagnosis (diagnoses were rare there). The page gives one range
+with its source and notes that figures vary by definition.
 
 ### Page claims
 Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
@@ -380,10 +387,13 @@ the next one starts. Nothing on the pages changes until all batches are done.
   (Understood signs checklist). On pages, C35's "research shows" part is
   credited to Understood (Lorenzo, December 11, 2026). The Gaps list in
   facts.md shows the unsupported signs.
-- [ ] Batch 6: /research-facts the myth cards (dyscalculia.html:86–154):
+- [x] Batch 6: /research-facts the myth cards (dyscalculia.html:86–154):
   trying hard, IQ and intelligence, how it differs from dyslexia, whether
   students can learn math and which supports help (extra time, calculators).
   Uses C1, C3, C5–C7 and S3.
+  Done December 11, 2026: C36–C43 (C36, C38 confirmed; the other six
+  corrected; none dropped); Lorenzo approved. New source [95] (Ansari,
+  Understood). Co-occurrence figures moved to the Shared facts step.
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
@@ -470,3 +480,23 @@ the next one starts. Nothing on the pages changes until all batches are done.
     batch 6 finds sources for them.
     Credit C35's "research shows" part to Understood on the page; the
     research behind it wasn't read (Lorenzo, December 11, 2026).
+  - dyscalculia.html myth cards (Lorenzo, December 11, 2026):
+    - Card 1 (math anxiety): C5 at its strength (one study; the problems
+      "largely dissociate"), with C27.
+    - Card 2 (can learn math): Understood's framing (C38: doesn't mean
+      someone "can't ever learn", and it "doesn't just go away");
+      accommodation examples from C38/C39. Specialist help showed
+      benefits in studies (C40), without the effect size.
+    - Card 3 (trying hard): only "not caused by laziness" (C36). Drop
+      "trying as hard as they can" and "differences they can't control".
+    - Card 4 (dyslexia with numbers): keep the comparison. Describe
+      dyslexia with D1 (word reading and spelling) and dyscalculia with
+      the C facts; use Ansari's "big differences" point (C41); say they
+      often occur together, without an odds ratio. Drop the
+      phonological-processing line. Don't present dyscalculia as an
+      isolated math-only problem (C35, C41).
+    - Card 5 (low IQ): only "not caused by low intelligence" (C36). No
+      "no link", no IQ number, no arts or creativity line.
+    - Wherever dyslexia and dyscalculia co-occurrence is given: one range
+      with its source, noting that figures vary by definition (settled in
+      the Shared facts step).
