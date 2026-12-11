@@ -40,6 +40,7 @@ This skill only adds facts to docs/facts.md. It never edits site pages.
   2. If that fails too and it's one of the preferred sources (see CLAUDE.md),
      ask Lorenzo to open it in his browser and paste the text.
   3. Otherwise, list it as "Could not be read" and don't use it.
+  Don't work around a site's bot check or CAPTCHA with curl or a fake browser identity. Use the browser tools or ask Lorenzo.
 - Keep each fact's scope exact: the age group, country, condition and wording
   strength ("often" vs. "usually") the source uses. If a number comes from one
   study, name the study.
