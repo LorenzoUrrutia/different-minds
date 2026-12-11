@@ -159,7 +159,7 @@ next one starts. Nothing on the pages changes until all batches are done.
   IDA's "all readers" claim only attributed ("The International Dyslexia
   Association says..."). Roadmap Phase 6 has an item to look for independent
   research on it.
-- [ ] Batch 3: /research-facts dyslexia diagnosis: single test or not,
+- [x] Batch 3: /research-facts dyslexia diagnosis: single test or not,
   screening vs. evaluation, who evaluates, what an evaluation includes, and
   whether a listening-comprehension gap is how it's diagnosed under the 2025
   definition (dyslexia.html:70, 77; dyslexia-eval.html:38–53). Decided
@@ -167,6 +167,14 @@ next one starts. Nothing on the pages changes until all batches are done.
   evaluation from checked sources, not one provider's process, so research
   what a general evaluation includes, who does it and what families get at
   the end.
+  Done December 10, 2026: D17–D43 in two parts, both approved by Lorenzo.
+  Part 1 (D17–D29): 7 confirmed, 6 corrected. Part 2 (D30–D43): 1 confirmed,
+  13 corrected. None dropped. New sources [68] NICHD, [69]–[71] Understood,
+  [72]–[74] IDA fact sheets; the rest of [1b] was added to its saved copy.
+  The listening-comprehension gap isn't supported as the way dyslexia is
+  diagnosed (see Then). Decided: the 2025 definition is the standard, so
+  [72]'s "principal cause" and [73]'s "neurobiological disorder" are not used
+  (CLAUDE.md rule, commit 221b923). ASHA Leader article skipped (bot check).
 - [ ] Batch 4: /research-facts what dyslexia is and causes: "neurodevelopmental",
   brain imaging, genes and how heritable, the role of phonological processing,
   whether there are subtypes (dyslexia.html:28, 36–37, 42, 55–63). Uses the
@@ -205,3 +213,12 @@ next one starts. Nothing on the pages changes until all batches are done.
   - Parenting line next to A28: parenting doesn't seem to cause ADHD but can
     shape its course (A51, A55, A56); never "parenting plays no role", and
     don't say it changes core symptoms.
+  - dyslexia-eval.html: describe a general evaluation from checked facts
+    (D17–D43), not one provider's process. Describe the first diagnosis the
+    way IDA [74] does: it is tentative and is confirmed or refined by how the
+    child responds to teaching (D39; Lorenzo, December 10, 2026). Don't use
+    [72]'s "clearly stated diagnosis" wording for this.
+  - dyslexia.html:70: the "gap between listening comprehension and word
+    reading and spelling" isn't supported as the way dyslexia is diagnosed
+    (batch 3 Gaps); D41 supports it only as a common pattern and a reason to
+    evaluate.
