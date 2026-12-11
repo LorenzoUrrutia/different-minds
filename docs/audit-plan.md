@@ -73,6 +73,10 @@ national medical associations) on whether vision problems cause dyslexia
 and whether vision therapy is recommended. Also find a source that explains
 "refractive error", "binocular" and "oculomotor" in plain language (for
 myth card 1, D66). Also settle S2 (20–40% vs 25–40%).
+Also (Lorenzo, December 10, 2026): settle whether dyslexia affects boys and
+girls equally (APA [88] says equally; D5's 2022 meta-analysis [14], Devine
+[89] and Morsanyi [90] show more boys), and the APA's "20% of the
+population" figure [88] versus D5's about 7%.
 
 ### Page claims
 Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
@@ -326,8 +330,12 @@ profile cards.
 ### Batches
 Each batch goes through the fact-checker, and results go to Lorenzo before
 the next one starts. Nothing on the pages changes until all batches are done.
-- [ ] Batch 1: re-check C1–C3 against [21] (Claude in Chrome; save a copy
-  to docs/sources/). Decided (Lorenzo, December 10, 2026): replace [22]
+- [x] Batch 1: re-check C1–C3 against [21] (Claude in Chrome; save a copy
+  to docs/sources/). Done December 10, 2026: C4, C8, C9 confirmed; C1, C2,
+  C3 corrected; none dropped; Lorenzo approved. [22] replaced by [89]
+  (Devine 2013) and [90] (Morsanyi 2018); "less understood" listed as Not
+  confirmed. New C8–C9 from the APA's DSM-5 summary [88]. "Unlike
+  dyslexia" dropped from C3 (sources conflict; Shared facts step). Decided (Lorenzo, December 10, 2026): replace [22]
   (Scientific American) with a preferred source for C2 and C4; if none
   supports C4, it goes to Not confirmed. For C4, check what the DSM says
   about specific learning disorder with impairment in mathematics.
