@@ -431,7 +431,7 @@ the next one starts. Nothing on the pages changes.
   if none is found. Also find plain-language definitions of "refractive
   error", "binocular" and "oculomotor" (AAO EyeSmart or the National Eye
   Institute) for myth card 1 (D66).
-- [ ] Batch S2: ADHD and dyslexia. Re-check S2 against [12] (PDF; fix its
+- [x] Batch S2: ADHD and dyslexia. Re-check S2 against [12] (PDF; fix its
   entry with authors and year). Compare with [1b]'s 20–40%. Lorenzo to
   decide which range the page uses if they still differ (different
   organizations, so the newer-version rule doesn't decide it).
