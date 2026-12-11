@@ -372,9 +372,14 @@ the next one starts. Nothing on the pages changes until all batches are done.
   source on universal math screening would be stronger. The Gaps list in
   facts.md shows the unsupported page claims (dyscalculia.html:70, :71,
   :78; dyscalculia-eval.html:38, :43, :48, :53).
-- [ ] Batch 5: /research-facts signs by age and the "what it affects" list
+- [x] Batch 5: /research-facts signs by age and the "what it affects" list
   (dyscalculia-symptoms.html, dyscalculia.html:45). Likely the largest
   batch; may split into young children and older students.
+  Done December 10, 2026: C27–C35 (C27, C33 confirmed; the other seven
+  corrected; none dropped); Lorenzo approved December 11. New source [94]
+  (Understood signs checklist). On pages, C35's "research shows" part is
+  credited to Understood (Lorenzo, December 11, 2026). The Gaps list in
+  facts.md shows the unsupported signs.
 - [ ] Batch 6: /research-facts the myth cards (dyscalculia.html:86–154):
   trying hard, IQ and intelligence, how it differs from dyslexia, whether
   students can learn math and which supports help (extra time, calculators).
@@ -455,3 +460,13 @@ the next one starts. Nothing on the pages changes until all batches are done.
     its own (C2), with a note that estimates vary by definition. Don't
     compare it with dyslexia ("as common as dyslexia", C12). Don't say
     "worldwide".
+  - dyscalculia-symptoms.html (Lorenzo, December 10, 2026): (1) replace
+    the "What dyscalculia affects" chain with a plain list of supported
+    skills (C1, C8, C28, C35), with no chain or sequence of steps;
+    (2) remove the "visual processing" item ("the ability of your eyes to
+    take in the whole equation"); (3) reorganize the signs by Understood's
+    stages: preschool, grade school, middle school, high school, adults
+    (C29–C33); (4) drop signs the batch 5 Gaps list as unsupported, unless
+    batch 6 finds sources for them.
+    Credit C35's "research shows" part to Understood on the page; the
+    research behind it wasn't read (Lorenzo, December 11, 2026).
