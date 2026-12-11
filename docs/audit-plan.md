@@ -349,10 +349,17 @@ the next one starts. Nothing on the pages changes until all batches are done.
   girls/boys line is not used (Lorenzo). [24] read in full. On the page:
   C5's "dyscalculia" means low test scores, not a diagnosis; C6/C7's guide
   is about K–6 small-group math intervention, not dyscalculia only.
-- [ ] Batch 3: /research-facts what dyscalculia is, its causes and how
+- [x] Batch 3: /research-facts what dyscalculia is, its causes and how
   common it is (dyscalculia.html:26–63): the category name (SLD with
   impairment in mathematics), what it affects, when it's usually noticed,
   brain and genetic findings, whether it runs in families, and "spectrum".
+  Done December 10, 2026: C10–C17 (C10, C11, C12, C15, C16 confirmed;
+  C13, C14, C17 corrected; none dropped); Lorenzo approved. New source
+  [91] (Understood). C18 ("less is known", from [91]) added and checked at Lorenzo's
+  request ("than dyslexia" removed; the comparison stays Not confirmed). The Gaps list in
+  facts.md shows the unsupported page claims (worldwide, formal math
+  instruction, spectrum/types, brain systems, genetic mechanism,
+  "primarily").
 - [ ] Batch 4: /research-facts evaluation and diagnosis
   (dyscalculia.html:70–78, dyscalculia-eval.html): who notices first,
   screening vs evaluation, what an evaluation includes, and the criteria
@@ -435,3 +442,8 @@ the next one starts. Nothing on the pages changes until all batches are done.
     - Card 5 (lifelong): keep "lifelong" with D8; don't promise academic or
       professional success. For early help, use D16 (IDA 2025), not D72
       (IDA 2007), under the newer-version rule.
+  - dyscalculia.html:37 and anywhere dyscalculia's prevalence appears
+    (Lorenzo, December 10, 2026): give dyscalculia's prevalence range on
+    its own (C2), with a note that estimates vary by definition. Don't
+    compare it with dyslexia ("as common as dyslexia", C12). Don't say
+    "worldwide".
