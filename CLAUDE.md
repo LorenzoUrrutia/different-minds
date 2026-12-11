@@ -35,7 +35,8 @@ Facts
 - Every fact on the site comes from docs/facts.md and was checked against its
   source article. Never use anything listed as "Not confirmed" or "Pending".
 - Preferred sources: IDA, ASHA, Understood.org, NIH (including NIDCD and
-  NIMH), CDC, AAP, peer-reviewed research, and university research centers.
+  NIMH), CDC, national medical and professional associations (e.g. AAP, AAO,
+  AAPOS), peer-reviewed research, and university research centers.
   This is the only list; other files point here.
   Mark any other source with ⚠ in facts.md and tell Lorenzo.
 - Never write a fact from memory. If there's no source, say so and stop.
