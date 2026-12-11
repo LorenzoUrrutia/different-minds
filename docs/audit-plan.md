@@ -339,9 +339,16 @@ the next one starts. Nothing on the pages changes until all batches are done.
   (Scientific American) with a preferred source for C2 and C4; if none
   supports C4, it goes to Not confirmed. For C4, check what the DSM says
   about specific learning disorder with impairment in mathematics.
-- [ ] Batch 2: re-check C5 against [23] (browser or publisher copy; check
+- [x] Batch 2: re-check C5 against [23] (browser or publisher copy; check
   whether "need different help" is in the source) and C6–C7 against [24]
   (tools/pdf-to-text). [24] needs no ⚠ (IES added to CLAUDE.md, be13154).
+  Done December 10, 2026: C5, C6, C7 corrected; none dropped; Lorenzo
+  approved. [23] read from the abstract Lorenzo pasted (core.ac.uk bot
+  check, Cambridge repository 503); its title, authors, year, journal and
+  volume are unchecked, so C5 gives no year until they are. The abstract's
+  girls/boys line is not used (Lorenzo). [24] read in full. On the page:
+  C5's "dyscalculia" means low test scores, not a diagnosis; C6/C7's guide
+  is about K–6 small-group math intervention, not dyscalculia only.
 - [ ] Batch 3: /research-facts what dyscalculia is, its causes and how
   common it is (dyscalculia.html:26–63): the category name (SLD with
   impairment in mathematics), what it affects, when it's usually noticed,
