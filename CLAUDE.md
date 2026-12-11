@@ -43,6 +43,8 @@ Facts
 - Never write a fact from memory. If there's no source, say so and stop.
 - When a newer version from the same organization conflicts with an older one,
   use the newer one and list the older claim as not used.
+  If the newer version doesn't cover a topic at all, the older claim can still
+  be used, with its year.
 
 People
 - No real interview quotes, names or stories on the site until the person has
