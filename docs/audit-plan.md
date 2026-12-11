@@ -500,3 +500,14 @@ the next one starts. Nothing on the pages changes until all batches are done.
     - Wherever dyslexia and dyscalculia co-occurrence is given: one range
       with its source, noting that figures vary by definition (settled in
       the Shared facts step).
+  - dyscalculia.html causes section (Lorenzo, December 11, 2026): rewrite
+    from C10–C18, dropping the batch 3 Gaps items ("spectrum",
+    "primarily", the genetic mechanism, "systems for understanding
+    numbers"). Keep each source's hedges.
+  - dyscalculia.html diagnosis section (Lorenzo, December 11, 2026):
+    rewrite from C19–C26. Replace "the two main criteria" with what C24
+    supports, without counting criteria unless the source does. Drop
+    "often the first to notice" unless rewritten to C20's wording.
+  - dyscalculia-eval.html (Lorenzo, December 11, 2026): describe a general
+    evaluation from C19–C26, like the dyslexia eval page. Drop "intake
+    interview", "explains the cause" and "recommends supports".
