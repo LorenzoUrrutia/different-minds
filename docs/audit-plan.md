@@ -360,10 +360,18 @@ the next one starts. Nothing on the pages changes until all batches are done.
   facts.md shows the unsupported page claims (worldwide, formal math
   instruction, spectrum/types, brain systems, genetic mechanism,
   "primarily").
-- [ ] Batch 4: /research-facts evaluation and diagnosis
+- [x] Batch 4: /research-facts evaluation and diagnosis
   (dyscalculia.html:70–78, dyscalculia-eval.html): who notices first,
   screening vs evaluation, what an evaluation includes, and the criteria
   claim at :71 against C4.
+  Done December 10, 2026: C19–C26 (C25 confirmed; the other seven
+  corrected; none dropped); Lorenzo approved. New sources [92]
+  (Understood tests) and [93] (IES 2009 RtI math guide). C21 (2009
+  screening recommendation) used with its year and credited to the
+  guide's expert panel, under the CLAUDE.md rule added in 823db7d; a newer
+  source on universal math screening would be stronger. The Gaps list in
+  facts.md shows the unsupported page claims (dyscalculia.html:70, :71,
+  :78; dyscalculia-eval.html:38, :43, :48, :53).
 - [ ] Batch 5: /research-facts signs by age and the "what it affects" list
   (dyscalculia-symptoms.html, dyscalculia.html:45). Likely the largest
   batch; may split into young children and older students.
