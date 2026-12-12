@@ -82,8 +82,14 @@ dyscalculia occur together, with S3: S3 [17] about 17–60%; the German
 guideline [21] about 30–40% (33.78% in its eTable 3); Ansari [95] "some
 researchers believe" about 2 in 3 children who struggle with math also
 struggle with literacy; Belfast [90] 6% of children with SLDM had a
-dyslexia diagnosis (diagnoses were rare there). The page gives one range
+dyslexia diagnosis. The page gives one range
 with its source and notes that figures vary by definition.
+S3 re-checked December 12, 2026 (Shared facts batch S3 in facts.md): [17]
+saved through the browser and its entry fixed (Archibald et al. 2013, an
+original study; the 17–60% is cited from 1994–1999 studies). Fact-checker:
+S3 confirmed; "depending on how each is defined" was dropped (not in [17]).
+Open: Lorenzo to choose which figure a page uses (comparison table in the
+S3 section).
 
 ### Page claims
 Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
