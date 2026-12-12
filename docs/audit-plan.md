@@ -467,9 +467,15 @@ the next one starts. Nothing on the pages changes.
   alone for sex; D5's about 7% plus, optionally, Catts's attributed
   framing; no APA 20% or "equally", no UFLI sentence; [102] and [12]'s
   "approximately 5%" not used. Page item added under Then.
-- [ ] Batch S5: S4 and S5. Re-check S4 against [5]. Re-check S5 against
+- [x] Batch S5: S4 and S5. Re-check S4 against [5]. Re-check S5 against
   [9] and look for a current preferred source on IDEA, Section 504 and the
   ADA (IDA, Understood or the U.S. Department of Education).
+  Done December 12, 2026 (Shared facts batch S5 in facts.md): S4 confirmed
+  against [5] (77.9%, ages 3–17, 2022 NSCH, parent report; top three
+  conditions added). S5 re-sourced to [103] (IDA, 2020) under the
+  newer-version rule ([9]'s "legally entitled" not used) and corrected;
+  ADA sentence from [104] (Understood, 2019). Open for Lorenzo: [104] or
+  [9] (2007) for the ADA sentence.
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
