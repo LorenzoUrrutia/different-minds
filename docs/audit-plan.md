@@ -82,14 +82,17 @@ dyscalculia occur together, with S3: S3 [17] about 17–60%; the German
 guideline [21] about 30–40% (33.78% in its eTable 3); Ansari [95] "some
 researchers believe" about 2 in 3 children who struggle with math also
 struggle with literacy; Belfast [90] 6% of children with SLDM had a
-dyslexia diagnosis. The page gives one range
-with its source and notes that figures vary by definition.
+dyslexia diagnosis. Decided (Lorenzo, December 12, 2026): the page gives
+[21]'s "about 30–40%", with no "varies by definition" note. Use the S3
+row's verified wording: the fact-checker found that [21]'s sentence gives
+no base group, so "share of people with dyscalculia" and credit to the
+guideline itself (rather than the 2019 summary) wait on Lorenzo.
 S3 re-checked December 12, 2026 (Shared facts batch S3 in facts.md): [17]
 saved through the browser and its entry fixed (Archibald et al. 2013, an
 original study; the 17–60% is cited from 1994–1999 studies). Fact-checker:
 S3 confirmed; "depending on how each is defined" was dropped (not in [17]).
-Open: Lorenzo to choose which figure a page uses (comparison table in the
-S3 section).
+Decided (Lorenzo, December 12, 2026): S3 re-sourced to [21]'s "about
+30–40%"; the other three figures are listed as not used, with reasons.
 
 ### Page claims
 Key: Matches = a checked fact says it once D1–D16 pass. Partly = a fact covers
@@ -425,8 +428,8 @@ Access checked December 11, 2026 with a plain request (no workaround).
   Morsanyi [90] also found more boys.
 - Dyslexia prevalence: APA [88] "20% of the population" vs D5's about 7%
   of primary-school children.
-- Co-occurrence of dyslexia and dyscalculia: one range with its source,
-  noting that figures vary by definition (Lorenzo, December 11, 2026).
+- Co-occurrence of dyslexia and dyscalculia: settled in batch S3 (Lorenzo,
+  December 12, 2026): [21]'s "about 30–40%", no "varies by definition" note.
 
 ### Batches
 Each batch goes through the fact-checker, and results go to Lorenzo before
@@ -441,9 +444,17 @@ the next one starts. Nothing on the pages changes.
   entry with authors and year). Compare with [1b]'s 20–40%. Lorenzo to
   decide which range the page uses if they still differ (different
   organizations, so the newer-version rule doesn't decide it).
-- [ ] Batch S3: dyslexia and dyscalculia. Re-check S3 against [17] in the
+- [x] Batch S3: dyslexia and dyscalculia. Re-check S3 against [17] in the
   browser and fix its entry. Lay out all four figures with their
   definitions; Lorenzo picks the one range the page gives.
+  Done December 12, 2026: [17] saved and its entry fixed; S3 confirmed
+  against [17], then re-sourced to [21]'s "about 30–40%" (Lorenzo). The
+  re-sourced S3 was verified after one correction: [21]'s sentence gives
+  no base group, so the fact doesn't say "of people with dyscalculia", and
+  it credits the 2019 summary (Haberstroh & Schulte-Körne). Both wait on
+  Lorenzo. Also open: [21]'s eBox 3 gives 46.04% (Morsanyi et al., 2,421
+  children, Northern Ireland) and 45.31% (Moll et al., Bavaria) of
+  children with dyscalculia who also had dyslexia; not checked or used.
 - [ ] Batch S4: dyslexia sex ratio and prevalence. Read what [14] and the
   APA page each base their figures on (the APA cites a reference for 20%;
   find it if it's on the page). Look for a current IDA or NICHD statement.
@@ -568,9 +579,12 @@ the next one starts. Nothing on the pages changes.
       isolated math-only problem (C35, C41).
     - Card 5 (low IQ): only "not caused by low intelligence" (C36). No
       "no link", no IQ number, no arts or creativity line.
-    - Wherever dyslexia and dyscalculia co-occurrence is given: one range
-      with its source, noting that figures vary by definition (settled in
-      the Shared facts step).
+    - Wherever dyslexia and dyscalculia co-occurrence is given: S3, "about
+      30–40%", in the S3 row's verified wording ([21]). Open (Lorenzo):
+      whether to describe it as a share of people with dyscalculia, which
+      [21]'s sentence doesn't state.
+      No "varies by definition" note; don't use 17–60%, "2 in 3" or 6%
+      (Lorenzo, December 12, 2026).
   - dyscalculia.html causes section (Lorenzo, December 11, 2026): rewrite
     from C10–C18, dropping the batch 3 Gaps items ("spectrum",
     "primarily", the genetic mechanism, "systems for understanding
