@@ -83,10 +83,10 @@ guideline [21] about 30–40% (33.78% in its eTable 3); Ansari [95] "some
 researchers believe" about 2 in 3 children who struggle with math also
 struggle with literacy; Belfast [90] 6% of children with SLDM had a
 dyslexia diagnosis. Decided (Lorenzo, December 12, 2026): the page gives
-[21]'s "about 30–40%", with no "varies by definition" note. Use the S3
-row's verified wording: the fact-checker found that [21]'s sentence gives
-no base group, so "share of people with dyscalculia" and credit to the
-guideline itself (rather than the 2019 summary) wait on Lorenzo.
+[21]'s "about 30–40%", with no "varies by definition" note. Then (December 12):
+keep "of people with dyscalculia" (Lorenzo's reading of [21]'s sentence,
+which states no base group) and credit "a 2019 summary of the German
+clinical guideline".
 S3 re-checked December 12, 2026 (Shared facts batch S3 in facts.md): [17]
 saved through the browser and its entry fixed (Archibald et al. 2013, an
 original study; the 17–60% is cited from 1994–1999 studies). Fact-checker:
@@ -455,7 +455,7 @@ the next one starts. Nothing on the pages changes.
   Lorenzo. Also open: [21]'s eBox 3 gives 46.04% (Morsanyi et al., 2,421
   children, Northern Ireland) and 45.31% (Moll et al., Bavaria) of
   children with dyscalculia who also had dyslexia; not checked or used.
-- [ ] Batch S4: dyslexia sex ratio and prevalence. Read what [14] and the
+- [x] Batch S4: dyslexia sex ratio and prevalence. Read what [14] and the
   APA page each base their figures on (the APA cites a reference for 20%;
   find it if it's on the page). Look for a current IDA or NICHD statement.
   Lorenzo decides what the dyslexia page says; D5 stays as checked unless
@@ -463,9 +463,10 @@ the next one starts. Nothing on the pages changes.
   Research done December 12, 2026 (Shared facts batch S4 in facts.md,
   checked by the fact-checker): the APA's 20% wasn't found in its cited
   reference 2 (Shah et al. 2019, [102]; Tables 1 and 4–8 not viewed); its
-  "equally" has no reference. Open for Lorenzo: the sex and prevalence
-  options in that section; whether [102] counts as a preferred source;
-  [12]'s "approximately 5%" (set aside in S2) is still not discussed.
+  "equally" has no reference. Decided (Lorenzo, December 12, 2026): D5
+  alone for sex; D5's about 7% plus, optionally, Catts's attributed
+  framing; no APA 20% or "equally", no UFLI sentence; [102] and [12]'s
+  "approximately 5%" not used. Page item added under Then.
 - [ ] Batch S5: S4 and S5. Re-check S4 against [5]. Re-check S5 against
   [9] and look for a current preferred source on IDEA, Section 504 and the
   ADA (IDA, Understood or the U.S. Department of Education).
@@ -504,6 +505,15 @@ the next one starts. Nothing on the pages changes.
     reading and spelling" isn't supported as the way dyslexia is diagnosed
     (batch 3 Gaps); D41 supports it only as a common pattern and a reason to
     evaluate.
+  - dyslexia.html prevalence and sex (Shared facts batch S4; Lorenzo,
+    December 12, 2026): replace :37's "7% of the population worldwide"
+    with D5 (about 7% of primary-school children; estimates vary with how
+    dyslexia is defined), credited to a 2022 meta-analysis. For boys and
+    girls, D5 alone (9.22% vs 4.66%). May add, attributed to Catts, Haynes
+    and Joshi (2026): some propose as many as one in five children have
+    dyslexia, while many others estimate about 5–10% of students. Never
+    the APA's 20% or "affects males and females equally", UFLI's "almost
+    identical rates", Shah et al. 2019, or [12]'s "approximately 5%".
   - dyslexia.html:28–63 (what it is and causes): rewrite from D44–D52 and the
     batch 4 Gaps notes. "Neurodevelopmental" credited to the IDA; brain
     imaging only as group findings (D46); the 175-gene figure credited to
@@ -585,12 +595,11 @@ the next one starts. Nothing on the pages changes.
       isolated math-only problem (C35, C41).
     - Card 5 (low IQ): only "not caused by low intelligence" (C36). No
       "no link", no IQ number, no arts or creativity line.
-    - Wherever dyslexia and dyscalculia co-occurrence is given: S3, "about
-      30–40%", in the S3 row's verified wording ([21]). Open (Lorenzo):
-      whether to describe it as a share of people with dyscalculia, which
-      [21]'s sentence doesn't state.
-      No "varies by definition" note; don't use 17–60%, "2 in 3" or 6%
-      (Lorenzo, December 12, 2026).
+    - Wherever dyslexia and dyscalculia co-occurrence is given: S3,
+      "about 30–40% of people with dyscalculia" also have a reading and/or
+      spelling disorder, credited to "a 2019 summary of the German clinical
+      guideline" ([21]). No "varies by definition" note; don't use 17–60%,
+      "2 in 3" or 6% (Lorenzo, December 12, 2026).
   - dyscalculia.html causes section (Lorenzo, December 11, 2026): rewrite
     from C10–C18, dropping the batch 3 Gaps items ("spectrum",
     "primarily", the genetic mechanism, "systems for understanding
