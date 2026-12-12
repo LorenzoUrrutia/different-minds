@@ -477,6 +477,127 @@ the next one starts. Nothing on the pages changes.
   ADA sentence re-sourced to [105] (U.S. Department of Education FAQ, last
   reviewed June 15, 2026, ⚠; Lorenzo's decision December 12, 2026).
 
+## Other learning differences (November 18 pages)
+
+Planned December 12, 2026. Pages: dysgraphia.html, speech-language.html,
+processing-speed.html, other-learning-differences.html. Facts: the "Other
+learning differences" part of docs/facts.md: G1–G15 and L1–L12 and P1–P14
+(added and checked November 18, 2026), G16–G28 and G29–G39 (December 8,
+2026). None has been through the current fact-checker against a saved
+copy: no source for these facts is saved in docs/sources/.
+
+### Facts and their sources
+Access checked December 12, 2026 with a plain request (no browser identity,
+no workaround). "Loads" means HTTP 200 with no bot-check text; it doesn't
+mean the article text is in the HTML.
+| Facts | Source | Access |
+| --- | --- | --- |
+| G1 (replaced), G9, G15 on the pages | [25] IDA dysgraphia fact sheet, December 2008, on Wrightslaw | Loads. Superseded by [48] (Lorenzo, December 8); the pages still cite [25]. |
+| G29–G39; G9, G15 | [48] IDA Understanding Dysgraphia (current web page, no date) | 403. Was read from Lorenzo's paste on December 8 (not saved). Needs Claude in Chrome. |
+| G2–G4, G6, G10, G14, G16, G17, G21 | [26] Understood, What is dysgraphia? | Loads. |
+| G11, G12 | [27] Understood, Classroom accommodations for dysgraphia | Loads. |
+| G13 | [28] Edutopia ⚠ | Loads. Not a preferred source. |
+| G1b, G5 | [30] Psychology Today ⚠ | Loads. Not a preferred source. |
+| G8, G14b | [32] Churchill Center & School ⚠ | Loads. Not a preferred source. |
+| G18, G20, G26, G27 (G28 not used) | [46] ASHA Practice Portal, Written Language Disorders | Loads. |
+| G19, G22–G25 | [47] Understood, What is written expression disorder? | Loads. |
+| L3–L5, L7–L12; L1 | [34] ASHA Practice Portal, Spoken Language Disorders | Loads. |
+| L6 | [35] McGregor 2020, LSHSS (pubs.asha.org) | 403 with a bot check. L6 was "verified from the abstract as shown in a search result"; the research-facts skill no longer allows facts from search snippets, so L6 counts as not checked until the article or abstract is read through the browser. |
+| L1, L2 | [36] Understood, speech impairment vs language disorder | Loads. |
+| P1, P2, P5–P7, P10, P11 | [39] Understood, What is slow processing speed? | Loads. |
+| P4, P12, P13 | [40] Understood, accommodations for slow processing speed | Loads. |
+| P14 | [41] Understood, teacher tip (first-person advice) | Loads. |
+| P8 | [42] Understood, processing speed and executive function | Loads. |
+| P5, P9 | [43] Understood fact sheet PDF (2017) | PDF downloads. Use tools/pdf-to-text. |
+
+### Page claims
+Key as in the other topics: Matches = a checked fact says it once the
+batch passes. Partly = a fact covers some of it. Conflicts = a fact or a
+decision says something different. None = no fact.
+
+dysgraphia.html (sources section cites [25], [26], [27], [28], [30], [32])
+- :26 eyebrow "Learning Disability": Partly (G3: "specific learning
+  disability" in IDEA; G34: the IDA calls it a specific learning disability).
+- :36 G1 from [25]: Conflicts with Lorenzo's December 8 decision (G1
+  replaced by G29 on the page). "Most often identified in early elementary
+  school" (G1b): [30] ⚠ only.
+- :37 G2, :38 G3: Matches.
+- :43 G4: Matches. :44 G5 [30] ⚠: "specifically a problem with the
+  physical act of writing" Conflicts with G2 (transcription includes typing
+  and spelling) and G29 (the IDA: handwriting affects spelling). "Often
+  occur together": Partly (G33: "may occur alone, with dyslexia, or with
+  OWL LD").
+- :49–57 G6: Matches. Note: "writing grammatically correct sentences" sits
+  uneasily with G2 (expressing thoughts in writing isn't formally part of
+  dysgraphia); check against [26].
+- :59 G8: [32] ⚠ only.
+- :64 G9: Matches, but cited [25]; decided December 8 to cite [48].
+- :65 G10: Matches (G21 repeats it).
+- :72–75 G11, G12: Matches. :76 G13: [28] ⚠ only.
+- :79 G14b [32] ⚠; G14 Matches.
+- :81 G15: Conflicts: cited [25] and missing [48]'s limit "during the
+  school age years" (decided December 8).
+- Myth cards: card 1 (:87) uses G1 ([25]); the myth table now lists G29,
+  G2, G4, G16, G18. Card 2 (:103) G9 cited [25] (should be [48]); G4
+  Matches. Card 3 (:119) G11 Matches, G13 [28] ⚠. Card 4 (:135) G8 [32] ⚠.
+  The approved "letters backwards" card (G32, December 8) isn't on the page.
+- Not on the page: causes and diagnosis (G16–G39). Adding a section is a
+  new section: ask Lorenzo.
+
+speech-language.html (cites [34], [35], [36])
+- :36 L1, :37 L2: Matches.
+- :42 L3, L4: Matches.
+- :43, :48, :52, :55 L5: Partly: the page drops the study names (Norbury et
+  al., 2016; Wu et al., 2023; Calder et al., 2022), which the skill requires
+  for single-study numbers.
+- :57 L6: not checked (see [35] above).
+- :62 L7: Partly: drops "Adlof et al., 2017". Myth card 3 (:109) the same.
+- :63 L10: Matches; the gloss "work out what isn't said directly" has no
+  source (None).
+- :64 L9, :65 L8, :70 L11: Matches. :71 L12: Matches ("Teenagers" for
+  "Adolescents").
+- Myth cards 1 and 2 (:77, :93): Matches (L1, L2; L3, L8).
+
+processing-speed.html (cites [39]–[43])
+- :26 eyebrow "Learning Challenge": None (facts.md's build note calls it "a
+  challenge that often comes with ADHD", but no fact says so in those words).
+- :36 P1, :37 P2 and P4, :42 P5, :47–54 P6, :56 P7, :57 P8, :62 P9, :63
+  P10, :64 P11, :71–78 P12 and P13, :81 P14: Matches (P14 already says "One
+  educator suggests", as [41] needs).
+- Myth cards (:87, :103, :119): Matches (P5; P1 and P9; P14).
+
+other-learning-differences.html (cites [25], [36], [39])
+- :36 "one is a learning disability, one is about speech and language, and
+  one is about how quickly a person takes in information": Partly. It
+  follows facts.md's build note, not a fact. The note also calls DLD "a
+  communication disorder"; no fact says that.
+- :46 G1 ([25]): Conflicts (replaced by G29).
+- :49 L1: Matches (cited [36] only; L1 is [36], [34]).
+- :60 P1, P2: Matches.
+
+### Batches
+Each batch: save each source to docs/sources/ (plain download, or Claude in
+Chrome where blocked), re-check its facts against the saved copy with the
+fact-checker, and bring results to Lorenzo before the next batch. Nothing
+on the pages changes.
+- [ ] Batch 1: dysgraphia, G1–G15 ([25], [26], [27], [48]). Save [48]
+  through the browser. Confirm G9 and G15 against [48] and record [48]'s
+  wording for the pages. For the ⚠ facts (G1b, G5, G8, G13, G14b),
+  /research-facts a preferred source (IDA, ASHA, Understood); if none
+  supports one, Lorenzo decides whether to keep the ⚠ source or drop it.
+- [ ] Batch 2: dysgraphia causes and diagnosis, G16–G39 ([26], [46], [47],
+  [48]). Re-check against saved copies; G19–G25 stay labeled as written
+  expression disorder.
+- [ ] Batch 3: speech and language, L1–L12 ([34], [36]) and L6 ([35]
+  through the browser). Record the study names for L5 and L7.
+- [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
+  tools/pdf-to-text).
+
+### For Lorenzo (before the batches)
+- Whether to research a preferred source for each ⚠ fact (Batch 1), or keep
+  the ⚠ sources and decide fact by fact.
+- Whether L6 should stay off the page until [35] is read in the browser.
+
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
