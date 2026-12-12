@@ -460,6 +460,12 @@ the next one starts. Nothing on the pages changes.
   find it if it's on the page). Look for a current IDA or NICHD statement.
   Lorenzo decides what the dyslexia page says; D5 stays as checked unless
   a source shows it's wrong.
+  Research done December 12, 2026 (Shared facts batch S4 in facts.md,
+  checked by the fact-checker): the APA's 20% wasn't found in its cited
+  reference 2 (Shah et al. 2019, [102]; Tables 1 and 4–8 not viewed); its
+  "equally" has no reference. Open for Lorenzo: the sex and prevalence
+  options in that section; whether [102] counts as a preferred source;
+  [12]'s "approximately 5%" (set aside in S2) is still not discussed.
 - [ ] Batch S5: S4 and S5. Re-check S4 against [5]. Re-check S5 against
   [9] and look for a current preferred source on IDEA, Section 504 and the
   ADA (IDA, Understood or the U.S. Department of Education).
