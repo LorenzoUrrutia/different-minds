@@ -12,7 +12,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [x] ADHD facts and pages (adhd, adhd-eval, adhd type pages, executive-function)
 - [x] Dyslexia facts and pages (dyslexia, dyslexia-eval, dyslexia-spectrum)
 - [x] Dyscalculia facts and pages (dyscalculia, dyscalculia-eval, dyscalculia-symptoms)
-- [ ] Shared facts
+- [x] Shared facts (S1–S5 and the open questions; batches 4000c99, 9bf5fbc, fd51c00, 159fbcb, 071115c, dc96282, 8509d04, c0be2dd, 6ba108f)
 - [ ] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences
 - [ ] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia
 - [ ] Reflection pages: reflection-adhd, reflection-dyslexia
