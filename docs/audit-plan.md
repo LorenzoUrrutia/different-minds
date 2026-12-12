@@ -474,12 +474,15 @@ the next one starts. Nothing on the pages changes.
   against [5] (77.9%, ages 3–17, 2022 NSCH, parent report; top three
   conditions added). S5 re-sourced to [103] (IDA, 2020) under the
   newer-version rule ([9]'s "legally entitled" not used) and corrected;
-  ADA sentence from [104] (Understood, 2019). Open for Lorenzo: [104] or
-  [9] (2007) for the ADA sentence.
+  ADA sentence re-sourced to [105] (U.S. Department of Education FAQ, last
+  reviewed June 15, 2026, ⚠; Lorenzo's decision December 12, 2026).
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
+  - Laws (wherever S5 is used; Lorenzo, December 12, 2026): add a short
+    note that the site isn't legal advice and that families should check
+    with their school or a disability rights organization.
   - adhd-eval.html card 3 (cognitive testing): rewrite around A32.
   - adhd.html:71: name the three presentations without ranking them (drop
     "the most common type").
