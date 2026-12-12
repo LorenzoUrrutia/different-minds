@@ -18,6 +18,11 @@
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/tests-before-push.py\"",
             "timeout": 600
+          },
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/no-browser-disguise.py\"",
+            "timeout": 10
           }
         ]
       }
