@@ -580,11 +580,17 @@ Each batch: save each source to docs/sources/ (plain download, or Claude in
 Chrome where blocked), re-check its facts against the saved copy with the
 fact-checker, and bring results to Lorenzo before the next batch. Nothing
 on the pages changes.
-- [ ] Batch 1: dysgraphia, G1–G15 ([25], [26], [27], [48]). Save [48]
+- [x] Batch 1: dysgraphia, G1–G15 ([25], [26], [27], [48]). Save [48]
   through the browser. Confirm G9 and G15 against [48] and record [48]'s
   wording for the pages. For the ⚠ facts (G1b, G5, G8, G13, G14b),
   /research-facts a preferred source (IDA, ASHA, Understood); if none
   supports one, Lorenzo decides whether to keep the ⚠ source or drop it.
+  Checked December 12, 2026: 10 confirmed, 3 corrected (G2, G9, G13r).
+  Preferred replacements proposed for G5, G13, G14b ([106]–[108]); none
+  found for G1b or G8. Waiting on Lorenzo for the ⚠ rows and the [106]/G2
+  conflict. Page notes: dysgraphia.html:37 drops "though experts disagree
+  about this" (not in [26]); :64 says schools aren't identifying children
+  with dysgraphia and providing appropriate instruction (G9 as corrected).
 - [ ] Batch 2: dysgraphia causes and diagnosis, G16–G39 ([26], [46], [47],
   [48]). Re-check against saved copies; G19–G25 stay labeled as written
   expression disorder.

@@ -1242,7 +1242,7 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | --- | --- | --- |
 | G1 | Replaced by G29; don't use on the site (Lorenzo, December 8, 2026). Kept for history: The International Dyslexia Association describes dysgraphia as a specific learning disability that affects how easily children acquire written language. | [25] |
 | G1b | Dysgraphia is most often identified in early elementary school, when children first learn to write. | [30] ⚠ |
-| G2 | Many experts see dysgraphia as trouble with a set of skills called transcription: handwriting, typing and spelling. Trouble expressing thoughts in writing isn't formally part of dysgraphia, though experts disagree about this. | [26] |
+| G2 | Many experts see dysgraphia as trouble with a set of skills called transcription: handwriting, typing and spelling. Trouble expressing thoughts in writing isn't formally recognized as part of dysgraphia. That is a learning disability known as written expression disorder. | [26] |
 | G3 | Dysgraphia is no longer an official diagnosis in the DSM. It falls under "specific learning disorder" in the DSM, and under "specific learning disability" in IDEA, the federal special education law. | [26] |
 
 #### What it isn't
@@ -1263,7 +1263,7 @@ Navigation: one "Other learning differences" link to a short page listing the th
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| G9 | In general, public schools do not identify dysgraphia. Poor writing is often wrongly put down to lack of motivation or laziness. Students who are both gifted and dysgraphic are especially under-diagnosed and underserved. | [48] |
+| G9 | The IDA says that, in general, public schools are not identifying children with dysgraphia and providing appropriate instruction. Poor writing is often wrongly put down to lack of motivation or laziness. Students who are both gifted and dysgraphic are especially under-diagnosed and underserved. | [48] |
 | G10 | Dysgraphia often occurs along with ADHD and learning differences such as dyslexia, written expression disorder and expressive language disorder. | [26] |
 
 [25] is the IDA fact sheet as revised in December 2008. A newer IDA version [48] was found on December 8, 2026 (see "Dysgraphia causes and diagnosis: IDA fact sheet" below). On Lorenzo's decision, G1 is replaced by G29, and G9 and G15 are now cited to [48].
@@ -1395,6 +1395,68 @@ Decisions (Lorenzo, December 8, 2026):
 - G1 is replaced by G29 on the page. G1 is kept in its table for history. [25]'s full sentence was "Dysgraphia is a specific learning disability that affects how easily children acquire written language and how well they use written language to express their thoughts."; G1 quoted only the first half.
 - G9 is now cited to [48]. The same passage is in both versions.
 - G15 is now cited to [48], with [48]'s limit "during the school age years". [25] had no age limit.
+
+### Dysgraphia re-audit batch 1: G1–G15 (December 12, 2026; checked against sources December 12, 2026)
+
+Re-audit of the November 18 facts against saved copies in docs/sources/: [26] Understood-what-is-dysgraphia.txt, [27] Understood-classroom-accommodations-dysgraphia.txt, [48] IDA-Understanding-Dysgraphia-browser.txt (browser excerpts), [25] IDA-2008-dysgraphia-Wrightslaw.txt. As Lorenzo decided on December 12, 2026, preferred sources were searched for all five ⚠ facts (G1b, G5, G8, G13, G14b). New copies were saved the same day with a plain request: [106]–[110].
+
+#### Facts with preferred sources
+
+| ID | Fact | Source sentence (saved copy) | Source |
+| --- | --- | --- | --- |
+| G2 | (as in the table above) | "Many experts view dysgraphia as challenges with a set of skills known as transcription. These skills — handwriting, typing, and spelling — allow us to produce writing." / "Trouble expressing your thoughts in writing isn't formally recognized as part of dysgraphia. That's a learning disability known as written expression disorder." | [26] |
+| G3 | (as above) | "Dysgraphia is no longer an official diagnosis in the DSM. But it falls under the category of "specific learning disorder." Dysgraphia also falls under the category of "specific learning disability" in IDEA." | [26] |
+| G4 | (as above) | "Dysgraphia isn't a matter of intelligence. The challenges are often caused by trouble with motor skills. Those skills can improve with help." | [26] |
+| G6 | (as above) | "One of the main signs of dysgraphia is messy handwriting." followed by the seven-item list. | [26] |
+| G9 | (as above) | "Are educators in public schools identifying children with dysgraphia and providing appropriate instruction in public schools? In general, no." / "...is misattributed to lack of motivation, laziness, or other issues unrelated to the real culprit–dysgraphia." / "Children who are twice exceptional–gifted and dysgraphic–are especially under-diagnosed and underserved." | [48] |
+| G10 | (as above) | "Dysgraphia often occurs along with ADHD and learning differences. These include dyslexia, written expression disorder, and expressive language disorder." | [26] |
+| G11 | (as above) | "Provide typed copies of classroom notes or lesson outlines..." / "Provide extra time to take notes and copy material." / "Allow the student to use an audio recorder or a laptop in class." | [27] |
+| G12 | (as above) | "Use a scribe or speech-to-text so the student can dictate test answers and writing assignments." | [27] |
+| G14 | (as above) | "Occupational and physical therapists often do the evaluations that look at the motor skills involved in writing. For kids, this evaluation can happen at school for free." | [26] |
+| G15 | (as above) | "Although early intervention is, of course, desirable, it is never too late during the school age years to intervene to improve a student's deficient skills and provide appropriate accommodations." | [48] |
+
+Notes for the check:
+- G6: [26] lists "Writing grammatically correct sentences" among the handwriting skills, though G2 (same article) says expressing thoughts in writing isn't formally part of dysgraphia. G6 matches the article; the tension is in the source.
+- G9: [48]'s "In general, no" answers whether public schools both identify dysgraphia and provide appropriate instruction. G9 said only "do not identify"; it now follows [48]'s question (see "Notes from the fact-check").
+
+#### Replacements proposed for the ⚠ facts
+
+| ID | Old (⚠) | Proposed replacement | Source sentence (saved copy) | Source |
+| --- | --- | --- | --- | --- |
+| G5 | "Dysgraphia and dyslexia are distinct conditions, though they often occur together. Dysgraphia is specifically a problem with the physical act of writing." [30] ⚠ | G5r: Dyslexia mainly affects reading and dysgraphia mainly affects writing. They're different, but they share some signs and often occur together. | "Dyslexia primarily affects reading. Dysgraphia mainly affects writing. While they're different, the two are easy to confuse. They share symptoms and often occur together." | [106] |
+| G13 | "Teachers: create an inclusive classroom that allows all students to use accommodations, not just the students who need them." [28] ⚠ | G13r: One way teachers using Universal Design for Learning (UDL) build in flexibility is to offer tools such as text-to-speech and speech-to-text to the whole class, so no one has to ask for them. When options are open to everyone, no one gets singled out for using them. UDL doesn't replace an IEP or a 504 plan. | "Assistive technology for everyone: Tools like text-to-speech and speech-to-text are offered to the whole class, so no one has to ask for them." / "It reduces stigma. When options are open to the whole class, no one gets singled out for using them." / "UDL doesn't replace an Individualized Education Program (IEP) or a 504 plan." | [108] |
+| G14b | "Parents can request an evaluation." [32] ⚠ | G14br: Parents can ask the school for a free evaluation by writing a formal request letter. | "The request process begins with a formal letter that you write to the school." / "Follow these steps to request a free school evaluation." | [107] |
+| G1b | "Dysgraphia is most often identified in early elementary school, when children first learn to write." [30] ⚠ | None found. Closest: Understood says handwriting trouble "can show up as early as preschool, when kids learn to grasp a crayon to draw. And for some people, the difficulty lasts into adulthood." That is about handwriting trouble, not when dysgraphia is identified. | "Handwriting trouble can show up as early as preschool, when kids learn to grasp a crayon to draw. And for some people, the difficulty lasts into adulthood." | [109] |
+| G8 | "Early signs include being better at communicating through speech than through writing, and trouble with tasks that need thinking and writing at the same time, such as note-taking." [32] ⚠ | None found for either part. Closest: NICHD lists other signs of dysgraphia: "A strong dislike of writing and/or drawing", "Problems with grammar", "Trouble writing down ideas", "Losing energy or interest as soon as they start writing", "Trouble writing down thoughts in a logical sequence", "Saying words out loud while writing", "Leaving words unfinished or omitting them when writing sentences". [26] says transcription trouble "can get in the way of thinking about ideas and how to convey them". | "A child who has trouble writing or has very poor handwriting and does not outgrow it may have dysgraphia." / the list quoted at left. | [110] |
+
+Notes on the replacements:
+- G5r drops "specifically a problem with the physical act of writing". [106] does say dysgraphia is "An issue that involves difficulty with the physical act of writing", but that conflicts with G2 (transcription includes typing and spelling) and G29 (the IDA). [48] says "Dysgraphia may occur alone or with dyslexia" (G33), which fits "often occur together" less strongly than [106]'s wording.
+- G13r is about UDL in any classroom, not dysgraphia specifically. It changes the advice from "allow all students to use accommodations" to "offer tools to the whole class".
+- [110]'s dysgraphia list cites "Patino, E. (n.d.). Understanding dysgraphia" on Understood (retrieved March 6, 2017; no publication date); the link in its citation points to a dyscalculia page. NICHD last reviewed the page in 2018.
+- Searched but not used: ASHA "Signs and Symptoms of Written Language Disorders" (about written language disorders, not dysgraphia); Understood "Treatment for kids with dysgraphia" and "dyspraxia vs dysgraphia" (nothing for the ⚠ facts beyond the above). IDA state-branch PDFs were not used.
+
+#### Notes from the fact-check
+
+Checked December 12, 2026 by the fact-checker against the saved copies [26], [27], [48], [106], [107], [108], [109] and [110] in docs/sources/. No web fetching. All 13 facts checked (G2, G3, G4, G6, G9, G10, G11, G12, G14, G15, G5r, G13r, G14br): 10 confirmed, 3 corrected, 0 not confirmed.
+
+Corrected:
+- G2: dropped "though experts disagree about this". [26] doesn't say experts disagree. It says expressing thoughts in writing "isn't formally recognized as part of dysgraphia. That's a learning disability known as written expression disorder." G2 now says that.
+- G9: "public schools do not identify dysgraphia" changed to follow [48]'s actual question and answer: in general, public schools are not identifying children with dysgraphia and providing appropriate instruction.
+- G13r: "In UDL, tools ... are offered to the whole class" made it sound like a defining rule of UDL. In [108] it is one item in a list of "a few other ways teachers build in flexibility". G13r now says it's one way.
+
+Confirmed with notes:
+- G3: [26] doesn't repeat "in the DSM" in the "specific learning disorder" sentence, but it follows straight on from "no longer an official diagnosis in the DSM" and contrasts with "in IDEA". Confirmed.
+- G14br: [107] is about evaluations in general, not dysgraphia. It also says private-school families should "find out if private schools have to provide free school evaluations", so "free" is for public schools.
+- G5r: [106] says "share symptoms"; "share some signs" says no more.
+
+Other checks:
+- G1b and G8 "None found" rows: every quoted phrase from [109], [110] and [26] matches the saved copies word for word, including all seven NICHD signs.
+- Notes: the [110] citation note said "(2017)"; NICHD gives no publication date for Patino, only "Retrieved March 6, 2017". Fixed. The other notes match the saved copies.
+- Sources [106]–[110]: authors, reviewers, dates and URLs match the saved copies' header lines. Full names and exact dates from the headers were added. The saved copies of [106]–[109] have no title line, so those article titles couldn't be checked against the copies (the URL slugs fit). [110]'s title is in its saved text.
+
+Conflicts for Lorenzo (not resolved here):
+- [106] vs G2 ([26]), both Understood: [106] describes dysgraphia as "difficulty with the physical act of writing" and says "Kids may find it hard to express their ideas in written form", and lists "Poor spelling and grammar" and "Run-on sentences and lack of paragraph breaks" as signs. G2 says expressing thoughts in writing isn't formally part of dysgraphia. [106] was modified June 17, 2022; [26] shows only August 5, 2019. They are different articles, not versions of one, so the newer-version rule may not apply. G5r avoids the disputed wording.
+- G5r ("often occur together", [106]) vs G33 ("may occur alone, with dyslexia...", [48]): not a direct contradiction, but the strength differs (already noted above).
 
 ### Speech and language disorders
 
@@ -1569,8 +1631,8 @@ Links added and articles read November 18, 2026. ⚠ = not one of the preferred 
 Dysgraphia
 
 25. International Dyslexia Association, Understanding Dysgraphia fact sheet, revised December 2008 (hosted by Wrightslaw). https://www.wrightslaw.com/info/dys.htm
-26. Understood, What is dysgraphia? https://www.understood.org/en/articles/understanding-dysgraphia
-27. Understood, Classroom accommodations for dysgraphia. https://www.understood.org/en/articles/at-a-glance-classroom-accommodations-for-dysgraphia
+26. The Understood Team (reviewed by Charles A. MacArthur, PhD), What is dysgraphia?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/understanding-dysgraphia (Saved copy: docs/sources/Understood-what-is-dysgraphia.txt, December 12, 2026.)
+27. Amanda Morin (reviewed by Whitney Hollins), Classroom accommodations for dysgraphia, Understood, published September 13, 2019 (page data). https://www.understood.org/en/articles/at-a-glance-classroom-accommodations-for-dysgraphia (Saved copy: docs/sources/Understood-classroom-accommodations-dysgraphia.txt, December 12, 2026.)
 27b. CHC, excerpt of Understood's accommodations list [27]. https://www.chconline.org/resourcelibrary/classroom-accommodations-for-dysgraphia/ (Could not be read: the site blocks automated access. Not cited.)
 28. Edutopia, What teachers should know about dysgraphia. ⚠ https://edutopia.org/article/what-teachers-should-know-about-dysgraphia
 29. PAR, Unlocking dysgraphia: a guide for parents and teachers, 2024. ⚠ https://www.parinc.com/learning-center/par-blog/detail/content-hub/2024/10/15/unlocking-dysgraphia--a-guide-for-parents-and-teachers
@@ -1607,7 +1669,7 @@ Links added and articles read December 8, 2026.
 46. ASHA Practice Portal, Written Language Disorders (n.d.). https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/ (Fact-checked December 8, 2026: the passages for G18, G20, G26, G27 and G28 were found on the page, including the Roles and Responsibilities and Assessment > Screening sections, and McCloskey & Rapp 2017 and Katusic et al. 2009 are in the reference list. The rest of the Assessment section wasn't checked line by line.)
 47. Understood, What is written expression disorder? Gail Belsky, reviewed by Karen Wilson, PhD; updated January 12, 2024. https://www.understood.org/en/articles/what-is-written-expression-disorder
 
-48. International Dyslexia Association, Understanding Dysgraphia (current web version; no date shown, references up to 2011). https://dyslexiaida.org/understanding-dysgraphia/ The site blocks automated access, so Lorenzo opened the page in his browser and pasted the text on December 8, 2026. Lorenzo confirmed this is the URL he copied. (Fact-checked December 8, 2026 against Lorenzo's paste only; the live page still returns 403 to automated access.)
+48. International Dyslexia Association, Understanding Dysgraphia (current web version; no date shown, references up to 2011). https://dyslexiaida.org/understanding-dysgraphia/ The site blocks automated access, so Lorenzo opened the page in his browser and pasted the text on December 8, 2026. Lorenzo confirmed this is the URL he copied. (Fact-checked December 8, 2026 against Lorenzo's paste; re-checked December 12, 2026 against a saved browser copy of excerpts, docs/sources/IDA-Understanding-Dysgraphia-browser.txt. Plain requests still return 403.)
 
 49. CDC, Diagnosing ADHD. Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/diagnosis/index.html (Fact-checked December 8, 2026.)
 50. CDC, ADHD in Children (About ADHD). Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/about/index.html (Fact-checked December 8, 2026.)
@@ -1672,6 +1734,11 @@ Links added and articles read December 8, 2026.
 103. International Dyslexia Association, Advocating for Students with Dyslexia in Public Schools (IDA fact sheet, © 2020). https://dyslexiaida.org/advocating-for-a-child-with-dyslexia-within-the-public-education-system/ (Site blocks automated access. Checked against a saved browser copy of excerpts: docs/sources/IDA-Advocating-public-schools-browser.txt, December 12, 2026.)
 104. Lee (expert review by Musgrove), Section 504 of the Rehabilitation Act of 1973: What you need to know, Understood, published 2019 (page data). https://www.understood.org/en/articles/section-504-of-the-rehabilitation-act-of-1973-what-you-need-to-know (Checked against a saved browser copy of excerpts: docs/sources/Understood-Section-504-what-you-need-to-know-browser.txt, December 12, 2026.) No longer cited for S5's ADA sentence (replaced by [105], Lorenzo's decision December 12, 2026).
 105. U.S. Department of Education, Frequently Asked Questions: Disability Discrimination. Last reviewed June 15, 2026. (Preferred source: U.S. government agency. CLAUDE.md was changed to include the Department of Education on December 12, 2026 (Lorenzo); it was marked ⚠ before that.) https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-disability-discrimination (A plain request returned 403. Checked against a saved browser copy of excerpts: docs/sources/ED-OCR-disability-discrimination-FAQ-browser.txt, December 12, 2026.)
+106. Kate Kelly (reviewed by Mark J. Griffin, PhD), The difference between dysgraphia and dyslexia, Understood, published August 6, 2019, modified June 17, 2022 (page data). https://www.understood.org/en/articles/the-difference-between-dysgraphia-and-dyslexia (Saved copy: docs/sources/Understood-dysgraphia-vs-dyslexia.txt, December 12, 2026.)
+107. The Understood Team (reviewed by Amanda Morin), Requesting an evaluation, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/requesting-an-evaluation (Saved copy: docs/sources/Understood-requesting-an-evaluation.txt, December 12, 2026.)
+108. Amanda Morin (reviewed by Lakrisha Howard, MA), Universal Design for Learning: What it is and how it works, Understood, published August 5, 2019, modified October 20, 2026 (page data). https://www.understood.org/en/articles/universal-design-for-learning-what-it-is-and-how-it-works (Saved copy: docs/sources/Understood-universal-design-for-learning.txt, December 12, 2026.)
+109. The Understood Team (reviewed by Bob Cunningham, EdM), Messy handwriting in kids: What you need to know, Understood, published August 6, 2019 (page data). https://www.understood.org/en/articles/why-is-my-childs-handwriting-so-bad (Saved copy: docs/sources/Understood-messy-handwriting.txt, December 12, 2026.)
+110. Eunice Kennedy Shriver National Institute of Child Health and Human Development (NIH), What are some signs of learning disabilities? Last reviewed September 11, 2018. https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs (Saved copy: docs/sources/NICHD-signs-of-learning-disabilities.txt, December 12, 2026.)
 Could not be read (not cited):
 - Willcutt et al., Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review, 2005. https://pubmed.ncbi.nlm.nih.gov/15950006/ (cookie gate, December 8, 2026)
 - Understood, difference between executive functioning issues and ADHD. https://www.understood.org/en/learning-attention-issues/child-learning-disabilities/executive-functioning-issues/difference-between-executive-functioning-issues-and-adhd (404 Not Found, December 8, 2026; the page no longer exists at this address)
