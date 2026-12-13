@@ -1421,7 +1421,7 @@ On the site, L5 is shown as two grids of 100 children (about 8 and about 6 fille
 | --- | --- | --- |
 | L6 | McGregor (2020) points to the "hidden nature" of DLD as one reason children with it often don't get support. | [35] |
 
-L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Verified from the article abstract (shown in a search result); Lorenzo to confirm in browser.
+Not to be used on pages until [35] is read in Chrome (Lorenzo, December 12, 2026; re-audit batch 3): it was checked only from a search result. L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Verified from the article abstract (shown in a search result); Lorenzo to confirm in browser.
 
 #### Effects
 

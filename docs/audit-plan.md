@@ -593,10 +593,11 @@ on the pages changes.
 - [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
   tools/pdf-to-text).
 
-### For Lorenzo (before the batches)
-- Whether to research a preferred source for each ⚠ fact (Batch 1), or keep
-  the ⚠ sources and decide fact by fact.
-- Whether L6 should stay off the page until [35] is read in the browser.
+### Decided (Lorenzo, December 12, 2026)
+- Batch 1 looks for preferred sources for all five ⚠ dysgraphia facts
+  (G1b, G5, G8, G13, G14b).
+- L6 stays off the pages until [35] is read in Chrome in batch 3
+  (speech-language.html:57 comes out when the pages are rebuilt).
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
