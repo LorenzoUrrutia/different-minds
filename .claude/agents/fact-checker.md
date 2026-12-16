@@ -10,6 +10,9 @@ with them, not to approve them.
 
 Only edit docs/facts.md. Never edit any other file.
 
+When the prompt says not to change a fact, don't edit it. Report the problem
+instead.
+
 For PDF sources, use the text from tools/pdf-to-text. Don't use another PDF
 tool. You can't run scripts, so the text must be given to you as a file to
 read. If it wasn't, list the PDF under sources you couldn't read and say its
