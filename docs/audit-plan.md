@@ -951,7 +951,7 @@ the next batch. Nothing on the pages changes.
      splitting a check; no source read says "split the check". Waiting on
      Lorenzo: use "figuring out a tip" at C33's strength, or find a source
      for splitting a check.
-- [ ] Batch 4: home page framing (index.html:41, :42, :47, :107 and the
+- [x] Batch 4: home page framing (index.html:41, :42, :47, :107 and the
   site title). /research-facts for "learning disabilities affect millions"
   (a preferred source for a US count) or drop it. Waits on decision 2.
   Done December 16, 2026. Saved by plain download: [111] NCES Digest
@@ -983,6 +983,19 @@ the next batch. Nothing on the pages changes.
     the three conditions they cover, and drop figurative "navigate".
   - Don't set S11 beside the prevalence facts D5, C2 or S4; they measure
     different things.
+  Decided (Lorenzo, December 16, 2026):
+  1. sim-dyscalculia.html uses "figuring out a tip" (C33's wording) instead
+     of splitting the check. No new source search. (Replaces the check-
+     splitting part of batch 3 decision 4.)
+  2. C47: "This describes the group, not every person" moved out of the
+     fact into a note under it.
+  3. index.html:47: the "millions" line is replaced by S11 (about 2.4
+     million, ages 3–21, U.S. (50 states and DC), 2022–23, served under
+     IDEA for a specific learning disability), followed by S12 (NICHD: hard
+     to estimate). Keep S11's scope words; never call it "millions" or
+     present it as everyone with a learning disability.
+  4. The "don't change a fact" rule is in .claude/agents/fact-checker.md
+     (commit de552f8).
 
 ### Open for Lorenzo
 1. The dyslexia simulation shows visual instability and mirror-letter

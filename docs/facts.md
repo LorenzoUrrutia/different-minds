@@ -1371,7 +1371,9 @@ Lorenzo's batch 3 decisions (December 16, 2026), for sim-dyscalculia.html and si
 | ID | Fact | Source |
 | --- | --- | --- |
 | C27 (added sentence) | C27 now ends: "They might get upset or frustrated when playing board games, for example." | [94] |
-| C47 | A 2019 summary of the German clinical guideline says people with dyscalculia have major difficulties in all areas of arithmetic and in processing numbers and quantities, and that they need much more time than people without dyscalculia to solve math problems. This describes the group, not every person. | [21] |
+| C47 | A 2019 summary of the German clinical guideline says people with dyscalculia have major difficulties in all areas of arithmetic and in processing numbers and quantities, and that they need much more time than people without dyscalculia to solve math problems. | [21] |
+
+Note under C47 (moved out of the fact, Lorenzo, December 16, 2026): this describes the group, not every person. It is our gloss, not the guideline's wording; the guideline's Table 1 compares groups with and without dyscalculia.
 
 Source sentences:
 - C27 [94]: "Dyscalculia isn’t the same as math anxiety. But kids with dyscalculia often have strong emotions around math. They might get upset or frustrated when playing board games, for example."

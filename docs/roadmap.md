@@ -14,9 +14,9 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [x] Dyscalculia facts and pages (dyscalculia, dyscalculia-eval, dyscalculia-symptoms)
 - [x] Shared facts (S1–S5 and the open questions; batches 4000c99, 9bf5fbc, fd51c00, 159fbcb, 071115c, dc96282, 8509d04, c0be2dd, 6ba108f)
 - [x] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences (batches 1–4 in docs/audit-plan.md; last commits 9e74680, 7b9d904, d8d6994)
-- [ ] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia
-- [ ] Reflection pages: reflection-adhd, reflection-dyslexia
-- [ ] Home page: index
+- [ ] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia (docs/audit-plan.md batches 2–4 done December 16, 2026; open: batch 1, dyslexia simulation framing and research for the decoding mode)
+- [ ] Reflection pages: reflection-adhd, reflection-dyslexia (reflection-adhd done in batch 2; reflection-dyslexia is in open batch 1)
+- [ ] Home page: index (batch 4 done December 16, 2026; index.html:63 "neurological roots" is in open batch 1)
 
 ## Phase 3: Rebuild pages from checked facts
 - [ ] Design: choose a visual direction and write it into the design-review skill
