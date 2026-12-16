@@ -642,6 +642,24 @@ on the pages changes.
   skills early" isn't a fact yet, so the card mustn't read as "wait and see".
 - [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
   tools/pdf-to-text).
+  Checked December 15, 2026 against saved copies (all five by plain
+  download, no bot check; [43] through tools/pdf-to-text, no run-together
+  words): 9 confirmed, 4 corrected (P7, P11, P13, P14), 0 not confirmed.
+  Source entries [39]–[43] now have author, reviewer and date. Page notes
+  for processing-speed.html:
+  - :56 P7: "When interacting with others", not "In conversation".
+  - :64 P11: supports "can help make it less challenging", not just "can
+    help" (it doesn't go away).
+  - :77 P13: "Encourage the student to email questions or concerns later".
+  - :81 P14: "instead" of a timer covers only predictable routines; short,
+    simple directions are a separate tip. [41] also says a parent may use a
+    timer to see how long homework takes, so no card should say timers are
+    ruled out. The myth card at :119 keeps "some" and "many ... often".
+  - :57 P8: keep [42]'s point that zoning out is about pace, not focus.
+  Open for Lorenzo: facts.md says not to present slow processing speed as
+  a diagnosis on its own (top of Other learning differences, and Claims to
+  avoid). No checked fact says that; P4 (may not be enough on its own for
+  an IEP) is the closest. Keep it as an editorial choice, or reword it.
 
 ### Decided (Lorenzo, December 12, 2026)
 - Batch 1 looks for preferred sources for all five ⚠ dysgraphia facts

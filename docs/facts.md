@@ -1738,7 +1738,7 @@ Notes from the fact-check (December 15, 2026):
 | ID | Fact | Source |
 | --- | --- | --- |
 | P6 | People with slow processing speed may get overwhelmed by too much information at once, need more time to make decisions or give answers, often miss social cues, need to read information more than once, have trouble following directions and routines, and have trouble finishing tasks on time. | [39] |
-| P7 | In conversation, they may stand silently for a few seconds before responding, or take a long time to explain something. | [39] |
+| P7 | When interacting with others, people with slow processing speed may stand silently for a few seconds before responding to someone, or they might take a long time to explain something. | [39] |
 | P8 | In class, a child with slow processing speed might zone out and miss what's being taught, because they can't keep up with the teacher's pace. | [42] |
 
 #### Feelings and anxiety
@@ -1747,15 +1747,15 @@ Notes from the fact-check (December 15, 2026):
 | --- | --- | --- |
 | P9 | People with slow processing speed might feel blindsided when they suddenly can't keep up. It can make them "freeze up" with anxiety. | [43] |
 | P10 | Many kids with slow processing speed also have anxiety, but it's not clear which leads to the other. | [39] |
-| P11 | Slow processing speed is a lifelong challenge. It doesn't go away with age, but strategies and supports can help. | [39] |
+| P11 | Slow processing speed is a lifelong challenge. It doesn't go away with age, but strategies and supports can help make it less challenging. | [39] |
 
 #### What helps
 
 | ID | Fact | Source |
 | --- | --- | --- |
 | P12 | Teachers: give extra time to respond to questions in class, give simple written directions and speak slowly when giving spoken ones, provide a checklist or rubric at the start of an assignment, and shorten repetitive assignments. | [40] |
-| P13 | Teachers: reduce the need for handwriting, grade on mastery of the material rather than on work completed, let the student email questions later if they're hard to come up with during class, and give extended time for tests. | [40] |
-| P14 | At home: setting a timer helps some kids focus, but for many kids with slow processing speed it often makes them anxious. One educator suggests predictable routines and short, simple directions instead. | [41] |
+| P13 | Teachers: reduce the need for handwriting, grade on mastery of the material rather than on work completed, encourage the student to email questions or concerns later if they're hard to come up with during class, and give extended time for tests. | [40] |
+| P14 | At home: setting a timer helps some kids keep focused, but for many kids with slow processing speed it often makes them anxious. Instead of a timer, one educator suggests predictable routines to make sure chores and homework get done. She also suggests giving short, simple directions at home, as at school. | [41] |
 
 [41] is a first-person teacher tip, not research. Cite it as advice.
 
@@ -1776,6 +1776,62 @@ Left off for now (no supporting fact): "Extra time is an unfair advantage." The 
 #### Simulation idea (not a fact; needs Lorenzo's approval)
 
 A class discussion where classmates answer before the visitor can form a thought, then a version with think time.
+
+### Slow processing speed re-audit batch 4: P1–P14 (December 15, 2026; checked against sources December 15, 2026: 9 confirmed, 4 corrected, 0 not confirmed)
+
+Re-audit of the November 18 facts against saved copies in docs/sources/, all saved December 15, 2026 with a plain request (HTTP 200, no bot check):
+- [39] Understood-what-is-slow-processing-speed.txt
+- [40] Understood-classroom-accommodations-slow-processing-speed.txt
+- [41] Understood-teacher-tip-processing-speed-at-home.txt
+- [42] Understood-processing-speed-and-executive-function.txt
+- [43] Understood-Slow-Processing-Speed-Fact-Sheet-2017.pdf, text from tools/pdf-to-text in Understood-Slow-Processing-Speed-Fact-Sheet-2017.pdf.txt (stderr notes in .pdf.notes.txt: no run-together words listed)
+
+P3 is "Not confirmed" (see above) and isn't re-checked.
+
+| ID | Source sentence (saved copy) | Source |
+| --- | --- | --- |
+| P1 | "Slow processing speed is when people need a lot of time to take in, make sense of, and respond to information. The information can be visual, like letters or numbers. It can also be auditory, like spoken language." | [39] |
+| P2 | "Slow processing speed often co-occurs with ADHD." | [39] |
+| P4 | "Processing speed on its own may not be enough to qualify students for an IEP. But that doesn't mean they can't use classroom accommodations anyway." | [40] |
+| P5 | [39]: "Slow processing speed has nothing to do with how smart people are — just how quickly they take in and use information." [43]: "Slow processing speed isn't a problem of intelligence or laziness." | [39], [43] |
+| P6 | "People with slow processing speed may: Get overwhelmed by too much information at once / Need more time to make decisions or give answers / Often miss social cues / Need to read information more than once to understand it / Miss nuances in conversation and have trouble keeping up / Have trouble following directions and routines / Have trouble finishing tasks on time or in a reasonable amount of time" | [39] |
+| P7 | "Interacting with others can also be tricky. People with slow processing speed may stand silently for a few seconds before responding to someone. Or they might take a long time to explain something." | [39] |
+| P8 | "A child with slow processing speed might also stare out the window and miss what's being taught. But it's not a matter of focus. The child just can't keep up with the teacher's pace, and zones out because of it." / Key takeaways: "Kids with slow processing speed often stop paying attention in class because they can't keep pace with the lesson." | [42] |
+| P9 | "People with slow processing speed might feel blindsided when they suddenly can't keep up. It can make them "freeze up" with anxiety." | [43] |
+| P10 | "And many kids with slow processing speed also have anxiety. But it's not clear whether problems with processing speed lead to anxiety or the other way around." | [39] |
+| P11 | "Slow processing speed can affect every area of life. It's a lifelong challenge" / "Slow processing speed doesn't go away with age. But there are strategies and supports that can help make it less challenging." | [39] |
+| P12 | "Give the student extra time to respond to questions in class." / "Give simple written directions, and speak slowly when giving oral directions." / "Provide a checklist or rubric at the beginning of the assignment with details about how the project will be graded." / "Shorten repetitive assignments." | [40] |
+| P13 | "Reduce the need for handwriting." / "Grade the student work based on mastery of information rather than on work completed." / "Encourage the student to email questions or concerns later if it's hard to come up with them during class." / "Give extended time for tests." | [40] |
+| P14 | "Setting a timer helps some kids keep focused. For many kids with slow processing speed, though, it often makes them anxious. Instead, to make sure tasks like chores and homework get done, I suggest creating predictable routines." / "At home, like at school, give directions that are short and simple." | [41] |
+
+Notes for the check:
+- P6 leaves out two items from [39]'s list ("Miss nuances in conversation and have trouble keeping up"; "to understand it" after "more than once"). Check the list still reads fairly.
+- P7: "In conversation" is from [39]'s "Interacting with others" paragraph ("before responding to someone").
+- P8: the example in [42] is a teacher's lesson on fractions; P8 generalizes it with "might", backed by the key takeaway's "often".
+- P11: [39] doesn't say "lifelong" and "doesn't go away with age" in the same paragraph; both are [39]'s words.
+- P14: [41]'s page data gives the author as "The Understood Team", but the article is first-person and signed "Maureen Paschal is a teacher and librarian". P14's "One educator suggests" fits; [41] has no expert reviewer in its page data.
+- Page data for the source entries: [39] Kate Kelly, expert review Sheldon H. Horowitz, EdD, published August 5, 2019; [40] Amanda Morin, published September 3, 2019, no reviewer; [41] see above, published October 16, 2019; [42] Peg Rosen, expert review Ellen Braaten, PhD, published August 5, 2019. None shows a modified date. [43]: © 2017 Understood for All, Inc.
+- [43] is a designed one-page sheet; plain extraction splits some large headings into fragments ("can be a hidden struggle.", "is a hot topic.", "is real."). P5 and P9 don't rest on those fragments.
+
+Notes from the fact-check (December 15, 2026):
+- All quoted source sentences in the table above were found word for word in the saved copies: [39] lines 8, 11, 14, 18–25, 38, 41; [40] lines 8, 12, 13, 15, 17, 18, 20, 29, 31; [41] lines 12, 22; [42] lines 33, 41; [43] lines 11–13 and 39–40 of the pdf-to-text output. Each fact cites the right source number.
+- Confirmed (9): P1, P2, P4, P5, P6, P8, P9, P10, P12.
+  - P2: "often occurs along with" keeps [39]'s "often co-occurs".
+  - P4: keeps "may not be enough"; "can still use" is a fair plain version of "that doesn't mean they can't use ... anyway".
+  - P5: [43]'s sentence sits at the end of the extracted text (after the copyright line), so it is probably a large-type callout, but it extracted as one complete sentence, not a fragment. [39] repeats the idea at line 33 ("It's not a matter of intelligence, however. Many bright people process information slowly.") and [40] at line 41.
+  - P6: the two omissions (the "Miss nuances in conversation" item and "to understand it") don't change the meaning; P6 doesn't claim to be the full list, and [39] frames the list as "some common things you may notice", with signs that "can look different at different ages". P6 keeps "may" and "often miss social cues".
+  - P8: keeps "might". [42]'s point that "it's not a matter of focus" isn't in P8; a card using P8 shouldn't present zoning out as an attention problem.
+  - P9: from [43]'s body text (lines 11–13), not a heading fragment.
+  - P12: "spoken ones" for "oral directions" and "start" for "beginning" are fair. The checklist item in [40] adds "with details about how the project will be graded".
+- Corrected (4):
+  - P7 (scope): "In conversation, they may..." changed to "When interacting with others, people with slow processing speed may ... before responding to someone, or they might take a long time to explain something." [39]'s paragraph is about "Interacting with others", which is wider than conversation, and the old fact had no subject of its own.
+  - P11 (meaning): "strategies and supports can help" changed to "can help make it less challenging", [39]'s words, so the fact can't be read as saying supports make it go away.
+  - P13 (strength): "let the student email questions later" changed to "encourage the student to email questions or concerns later", as in [40] line 29.
+  - P14 (scope of "instead"): in [41], "Instead" applies only to predictable routines (tip 1, "to make sure tasks like chores and homework get done"). Short, simple directions are a separate tip (tip 5, "At home, like at school, give directions that are short and simple"), not offered as a replacement for a timer. Also "focus" changed to "keep focused", [41]'s words. The hedges "some", "many" and "often" are kept.
+- P14 and the [41] note: "One educator suggests" fits. The article is first-person ("As an educator, I've seen...", "I suggest creating predictable routines") and signed "Maureen Paschal is a teacher and librarian." The page data names "The Understood Team" as author and shows no expert reviewer, so "[41] is a first-person teacher tip, not research. Cite it as advice." fits. [41] tip 4 also says a parent may use a timer to see how long homework takes, "But ... don't set up a race between your child and the clock." P14 doesn't cover that; a card shouldn't say [41] rules out timers entirely.
+- Myth table: "Slow means not smart." (P5) fits. "Just hurry up." (P1, P9) fits: P1 says people need a lot of time, P9 that suddenly not keeping up can make them freeze up with anxiety. "Timers help everyone." (P14) fits only if the card keeps the hedges: [41] says a timer "helps some kids keep focused" and "often" makes "many" kids with slow processing speed anxious. The card must not say timers are bad for all kids with slow processing speed.
+- Conflicts with existing facts: none. C38 ([91], dyscalculia) says "simple tools like calculators and timers can help with everyday challenges". That is about dyscalculia and doesn't contradict P14 (which itself says timers help some kids), but the "Timers help everyone." card and the dyscalculia page shouldn't sit side by side without that context. D69 ([1c]) lists "speed of processing" among difficulties that can be associated with dyslexia; it doesn't conflict with P2, which is only about ADHD.
+- For Lorenzo: the guidance at the top of Other learning differences ("Don't present it as a diagnosis on its own", and "Claims to avoid: Slow processing speed as a diagnosis on its own (see P2)") isn't something P2 says. P2 says only that it often co-occurs with ADHD, and the "isn't usually a stand-alone diagnosis" claim is Not confirmed. The guidance is a reasonable editorial choice, but no checked fact backs it. P4 (may not be enough on its own for an IEP) is the closest support.
 
 ### Notes for the build
 
@@ -1855,11 +1911,11 @@ Speech and language disorders / DLD
 
 Slow processing speed
 
-39. Understood, What is slow processing speed? https://www.understood.org/en/articles/processing-speed-what-you-need-to-know
-40. Understood, Classroom accommodations for slow processing speed. https://www.understood.org/en/articles/classroom-accommodations-for-slow-processing-speed
-41. Understood, Teacher tip: 5 ways to use slow processing speed accommodations at home. https://www.understood.org/en/articles/teacher-tip-5-ways-to-use-slow-processing-speed-accommodations-at-home
-42. Understood, The connection between slow processing speed and executive function. https://www.understood.org/en/articles/the-connection-between-slow-processing-speed-and-executive-function
-43. Understood, Slow processing speed fact sheet (PDF). https://cdn-assets.understood.org/p0qf7j048i0q/2JGYbBf6H1fiF1X45455tL/90e4ecf1edc0cd605137e7c37a4f7673/Slow_Processing_Speed_Fact_Sheet_Understood.pdf (2017)
+39. Kate Kelly (reviewed by Sheldon H. Horowitz, EdD), What is slow processing speed?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/processing-speed-what-you-need-to-know (Saved copy: docs/sources/Understood-what-is-slow-processing-speed.txt, December 15, 2026.)
+40. Amanda Morin, Classroom accommodations for slow processing speed, Understood, published September 3, 2019 (page data; no reviewer listed). https://www.understood.org/en/articles/classroom-accommodations-for-slow-processing-speed (Saved copy: docs/sources/Understood-classroom-accommodations-slow-processing-speed.txt, December 15, 2026.)
+41. Maureen Paschal (teacher and librarian; page data lists the author as The Understood Team, no reviewer), Teacher tip: 5 ways to use slow processing speed accommodations at home, Understood, published October 16, 2019 (page data). https://www.understood.org/en/articles/teacher-tip-5-ways-to-use-slow-processing-speed-accommodations-at-home (Saved copy: docs/sources/Understood-teacher-tip-processing-speed-at-home.txt, December 15, 2026.)
+42. Peg Rosen (reviewed by Ellen Braaten, PhD), The connection between slow processing speed and executive function, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/the-connection-between-slow-processing-speed-and-executive-function (Saved copy: docs/sources/Understood-processing-speed-and-executive-function.txt, December 15, 2026.)
+43. Understood, Slow processing speed fact sheet (PDF, one page), © 2017 Understood for All, Inc. https://cdn-assets.understood.org/p0qf7j048i0q/2JGYbBf6H1fiF1X45455tL/90e4ecf1edc0cd605137e7c37a4f7673/Slow_Processing_Speed_Fact_Sheet_Understood.pdf (Downloaded December 15, 2026 (no bot check); text read with tools/pdf-to-text: docs/sources/Understood-Slow-Processing-Speed-Fact-Sheet-2017.pdf.txt; no run-together words listed. Saved copy: docs/sources/Understood-Slow-Processing-Speed-Fact-Sheet-2017.pdf.txt, December 15, 2026.)
 44. ParentMap, What Is Slow Processing Speed? (quotes psychologist Ellen Braaten). ⚠ https://www.parentmap.com/article/slow-processing-speed (The article text couldn't be read. Not cited.)
 
 Checked but not cited
