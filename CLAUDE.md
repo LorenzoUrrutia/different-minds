@@ -26,6 +26,14 @@ or an unapproved quote does more damage than a missing feature.
 
 ## Design
 - After any UI change, run the design-review and accessibility-review skills.
+- The look is vibrant, colorful, illustrated and professional; students are
+  part of the audience. Khan Academy and BrainPOP are inspiration only: never
+  copy their logos, characters, illustrations or layouts.
+- Color and illustration are used systematically: the six topic colors, one
+  illustration style, one spacing scale. Every decoration still has a reason
+  tied to the subject.
+- No photos of real children, no AI-generated photos, nothing from Khan
+  Academy or BrainPOP.
 - Use only the colors, fonts and spacing already defined in style.css. Ask
   before adding new ones.
 - Content first: if a card, icon or animation doesn't help someone

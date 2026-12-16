@@ -19,10 +19,12 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - Near-black `#111` instead of real black; monospace for small labels.
 
 ## 2. Principles
-- Design choices come from the subject: learning differences, reading, attention, numbers, teachers, parents and classmates.
-- Spend boldness in ONE memorable place; keep everything else quiet.
+- Design choices come from the subject: learning differences, reading, attention, numbers, students, teachers, parents and classmates.
+- The look is vibrant, colorful, illustrated and professional, because students are part of the audience. Khan Academy and BrainPOP are inspiration for the feel only: never copy their logos, characters, illustrations or layouts.
+- Color and illustration are used systematically: the six topic colors (and tints of them), one illustration style, one spacing scale. A topic color always means that topic, and the topic's name is always shown with it.
+- Every decoration still has a reason tied to the subject. Color and illustration are not a license to decorate.
+- No photos of real children, no AI-generated photos, and nothing taken from Khan Academy or BrainPOP.
 - Structure (borders, numbers, dividers) only when it carries meaning.
-- Before finishing, remove one decorative thing.
 - Copy: plain words, sentence case, links say exactly where they go.
 - Keep all accessibility rules in `CLAUDE.md`.
 
@@ -30,9 +32,10 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - Screenshot each changed page at desktop (1440px) and phone (390px) width and look at the screenshots, not just the code.
 - Go through every item in section 1 and name where it appears, or confirm it does not.
 - For each visible design choice (color, border, shape, layout), say which part of the subject it comes from. If the only reason is "it looks nice", remove it or replace it.
-- Name the one memorable place on the page. If there are two, quiet one of them.
-- Remove one decorative thing and say what it was.
+- Check the system: every color is a topic color, a tint of one, or already in `style.css`; every illustration matches the one style; spacing comes from the scale. Name anything off-system and fix it, or ask the owner before adding it.
+- For each decoration (illustration, tint, callout, motion), name its reason in the subject. If there isn't one, remove it and say what it was.
+- Motion only answers a person's action (flipping a card, opening a section) and is turned off under `prefers-reduced-motion`.
 - Check the copy: sentence case, no "click here", every link names its destination. Don't change facts, citations, simulation or reflection text while doing this; ask the owner instead.
 
 ## 4. Report
-- List the tells found and fixed, the decorative thing removed, and anything that needs the owner's decision.
+- List the tells found and fixed, anything off-system that was fixed, decorations removed for having no reason, and anything that needs the owner's decision.
