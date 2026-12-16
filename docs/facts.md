@@ -1583,7 +1583,20 @@ On the site, L5 is shown as two grids of 100 children (about 8 and about 6 fille
 | --- | --- | --- |
 | L6 | McGregor (2020) points to the "hidden nature" of DLD as one reason children with it often don't get support. | [35] |
 
-Waiting for Chrome (batch 3, December 15, 2026). Not to be used on pages until [35] is read in Chrome (Lorenzo, December 12, 2026; re-audit batch 3): it was checked only from a search result. L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Verified from the article abstract (shown in a search result); Lorenzo to confirm in browser.
+L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Read in Chrome December 15, 2026 (re-audit batch 3); checked against the saved copy by the fact-checker December 15, 2026: confirmed. Source sentences ([35], saved copy):
+- Abstract, Results: "The percentage of children who are deemed eligible for clinical services because of DLD continues to fall well short of estimates based on the prevalence of DLD in community samples. [...] Contributing factors include a lack of awareness of DLD, the hidden nature of DLD, entrenched policies, and the dissonance created when speech-language pathologists must diagnose DLD in school settings."
+- "Reason 2: DLD Is a Hidden Impairment": "For the most part, children with DLD do not sound unusual; they may seem younger than they are, but not unusual. By the time they reach school, most can carry on a basic conversation, follow a simple command, and answer a routine question." / "Consequently, DLD often remains hidden from the two groups of adults who are a child's primary advocates when it comes to securing services: parents and teachers."
+Notes for the check: "often don't get support" is a paraphrase of "underserved" and "fall well short of estimates based on the prevalence"; [35] lists the hidden nature as one of four contributing factors.
+
+Notes from the fact-check (December 15, 2026):
+- Result: L6 confirmed, no change. Checked against docs/sources/McGregor-2020-How-we-fail-DLD-LSHSS-browser.txt only (publisher page not opened).
+- Both quoted passages appear word for word in the saved copy (abstract, Results; and the "Reason 2: DLD Is a Hidden Impairment" section). "Hidden nature" is McGregor's own wording in the abstract.
+- "One reason" keeps the strength: the abstract lists the hidden nature as one of four "contributing factors", and the body explores four reasons ("The reasons are complex, systemic, and intertwined. I will explore four"). L6 does not make it the main or only reason.
+- "Often don't get support" is supported and not overstated: "people with DLD are underserved"; only 39% of the poorest performers had ever been identified (Tomblin et al., 1997); "How is it that we are failing to serve the majority of children who have DLD?" McGregor also uses "support" herself ("our failures to support children with DLD"). Her evidence is about identification and services, so "support" here means services, not everyday help.
+- The hidden-nature point rests on studies McGregor cites, not read here: Zhang & Tomblin (2000) and Burroughs & Tomblin (1990) for speech problems being noticed more than DLD; Hendricks et al. (2019) and Antoniazzi et al. (2010) for parents and teachers not reliably spotting language problems.
+- Scope: McGregor says the review is "admittedly United States–centric, with some attention paid to the United Kingdom". L6 makes no country claim, so it can stand, but site text should not present the service numbers as worldwide.
+- No conflict with other facts in this file (L8 and L11 are consistent with [35]).
+- Source entry [35]: author, volume 51(4), pages 981–992, URL and open access all match the saved copy. Date made exact: the copy gives "Published online: Aug 5, 2020" and "Published in issue: Oct 2, 2020", so "published October 2, 2020" now says "published in issue October 2, 2020 (online August 5, 2020)".
 
 #### Effects
 
@@ -1608,7 +1621,7 @@ Once the page is live, L7 can also go with the overlap facts in [Shared facts](#
 | Myth | Related facts |
 | --- | --- |
 | "Speech and language are the same thing." | L1, L2 |
-| "Kids grow out of it." | L3, L8 |
+| "Kids grow out of it." | L13 and L14 (both sides: many late talkers reach the normal range by 3–5; children with a spoken language disorder may make gains after intervention but typically don't catch up to their peers), L8. Not L3 (a definition). L13 and L14 checked against [34] on December 15, 2026 (L13 confirmed, L14 corrected). |
 | "It only affects talking." (It also affects reading and writing.) | L7, L10 |
 
 Left off for now (no supporting fact): "Quiet in class means they don't understand."
@@ -1624,7 +1637,7 @@ Re-audit of the November 18 facts against saved copies in docs/sources/, both sa
 - [34] ASHA-spoken-language-disorders.txt
 - [36] Understood-speech-impairment-vs-language-disorder.txt
 
-L6 ([35], McGregor 2020) is waiting for Chrome: the publisher returns 403 with a bot check to a plain request.
+L6 ([35], McGregor 2020): the publisher returns 403 with a bot check to a plain request. Read through Claude in Chrome on December 15, 2026 (no bot check shown) and checked against the saved copy docs/sources/McGregor-2020-How-we-fail-DLD-LSHSS-browser.txt: confirmed, wording unchanged (see the note under L6).
 
 | ID | Source sentence (saved copy) | Source |
 | --- | --- | --- |
@@ -1656,7 +1669,7 @@ Notes for the check:
 - [36] shows no reviewer or modified date in its page data.
 
 Notes from the fact-check (December 15, 2026):
-- Counts: 7 confirmed (L1, L2, L4, L5, L7, L8, L10), 4 corrected (L3, L9, L11, L12), 0 not confirmed. L6 not checked (waiting for Chrome).
+- Counts: 7 confirmed (L1, L2, L4, L5, L7, L8, L10), 4 corrected (L3, L9, L11, L12), 0 not confirmed. L6 checked separately December 15, 2026 against the Chrome copy of [35]: confirmed.
 - All quoted source sentences were found in the saved copies (curly vs straight quotes and apostrophes only). Numbers in L5 and L7 match exactly.
 - L3 corrected: "DLD is the term used when a language disorder" changed to "Clinicians and researchers use the term DLD when a spoken language disorder". [34] says "Clinicians and researchers may refer to a spoken language disorder using one of the following terms" and the definition is about spoken language disorders.
 - L9 corrected: "language disorders" changed to "spoken language disorders" in the first sentence ([34]'s "They" refers to "Individuals with spoken language disorders"); "blamed on the wrong cause" changed to "put down to the wrong cause" ([34]: "misattributions", no blame).
@@ -1668,6 +1681,46 @@ Notes from the fact-check (December 15, 2026):
 - Source entries: [34] and [36] URLs changed to the URLs in the saved copies' header lines (www.asha.org/practice-portal/... lower case with trailing slash; www.understood.org/en/articles/...). Author, date, title, "n.d." and "no reviewer or modified date" match the headers.
 - For Lorenzo (not a source conflict): the myth card "Kids grow out of it" lists L3 and L8. L3 is a definition (DLD is the term used when the disorder persists), so it can't show that children don't grow out of a language disorder, and L8 says only "may persist". [34] also says many late talkers "will demonstrate language skills within the normal range by 3–5 years of age". The card needs careful wording, or a fact for "they typically do not catch up to their peers" ([34], Changing Nature section) would have to be added and checked first.
 - Conflicts with existing facts: none found. D11's note ([1b]: some emotional problems may come from co-occurring ADHD or DLD) and the S4/S5 note at line 266 (agrees with L11's 504 sentence) are consistent with this batch.
+
+### Speech and language: "Kids grow out of it" myth card (December 15, 2026; checked against sources December 15, 2026: 1 confirmed, 1 corrected, 0 not confirmed)
+
+Drafted from the saved copy of [34] (docs/sources/ASHA-spoken-language-disorders.txt). The card must give both sides: many late talkers do reach the normal range (L13), and children with a spoken language disorder typically don't catch up (L14). L3 is a definition and isn't used for this card.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| L13 | Some young children are slow to start talking but have no other diagnosed disabilities or developmental delays. Many of these "late talkers" will have language skills within the normal range by 3 to 5 years of age. Some may be at risk for later trouble with spoken language or with reading and writing. Because not all late talkers have significant language problems by school age, a language disorder is hard to diagnose before about age 3. | [34] |
+| L14 | Children with spoken language disorders may learn new words or improve their grammar after language intervention, but they typically do not catch up to their peers. Their language growth may slow or level off in early adolescence, leaving their language below what's expected for their age (Rice, 2013), and the gap with their peers may widen over time, for example in vocabulary (Rice & Hoffman, 2015). In some cases, their language skills can seem similar to those of children without a spoken language disorder. But as language demands increase, difficulties may come back, especially in written language: a child who no longer makes verb errors in conversation may still make them in written assignments. This is called "illusory recovery" (Scarborough & Dobrich, 1990). | [34] |
+
+Source sentences ([34], saved copy):
+- L13, Signs and Symptoms: "On occasion, a young child may show a delay in language emergence with no other diagnosed disabilities or developmental delays. Many of these “late talkers” will demonstrate language skills within the normal range by 3–5 years of age. Some may be at risk for developing spoken language and/or literacy difficulties." Considerations for Diagnosis > Early Identification: "Not all children with early language delay (late talkers) have significant language problems when they reach school age (Paul, 1989, 1996; Rescorla, 2002). This makes it difficult to diagnose a language disorder before the age of about 3 years (Leonard, 2014)."
+- L14, Changing Nature of Spoken Language Disorder (full paragraph context): "Children with spoken language disorders can show different patterns of strengths and weaknesses across listening, speaking, reading, and writing, and these patterns may vary over time. In some cases, the language skills of children with spoken language disorders can seem similar to those of children without spoken language disorders." / "However, as language demands increase, difficulties may resurface in one or more language domains, especially in written language. For example, children may no longer produce verb errors in conversations but may make these errors in written assignments. This phenomenon is referred to as illusory recovery (Scarborough & Dobrich, 1990). Although children may gain new vocabulary or improve their use of grammatical forms following language intervention, they typically do not catch up to their peers. Their rate of language growth may slow or level off when they reach early adolescence, resulting in language levels below those expected for their age (Rice, 2013). Language gaps between children with spoken language disorders and their peers without spoken language disorders may widen over time, such as with vocabulary (Rice & Hoffmann, 2015)."
+
+Notes for the check:
+- L14: [34] says "children with spoken language disorders", not "persistent language disorder". "Persistent" is in [34]'s definition (L4), so it's implied, but L14 uses [34]'s own words. "Typically" is copied exactly; don't strengthen it to "never" or "don't".
+- L14: [34]'s text spells "Rice & Hoffmann, 2015"; its reference list spells the author "Hoffman, L." L14 uses the reference-list spelling.
+- L13 and L14 are about different groups: late talkers (a delay in language emerging, no disorder diagnosed) and children with a spoken language disorder. The card has to keep them apart; don't say "most kids grow out of it" or "kids never grow out of it".
+- The studies behind L13 (Paul 1989, 1996; Rescorla 2002; Leonard 2014) and L14 (Scarborough & Dobrich 1990; Rice 2013; Rice & Hoffman 2015) were not read; the facts rest on [34]'s summary.
+
+Myths:
+- "Kids grow out of it.": L13 (many late talkers reach the normal range by 3–5) and L14 (children with a spoken language disorder typically don't catch up; illusory recovery). Replaces L3 and L8 for this card; L8 can stay as a supporting line.
+
+Gaps: none for this card.
+
+Study names (from [34]'s reference list; not read, names only):
+- L13: Paul, R. (1989). Outcomes of early expressive language delay: Age three [Paper presentation]. Symposium on Research in Child Language Disorders, University of Wisconsin, Madison, WI. / Paul, R. (1996). Clinical implications of the natural history of slow expressive language development. American Journal of Speech-Language Pathology, 5(2), 5–22. / Rescorla, L. (2002). Language and reading outcomes at age 9 on late-talking toddlers. Journal of Speech, Language, and Hearing Research, 45(2), 360–371. / Leonard, L. B. (2014). Children with specific language impairment. MIT Press.
+- L14: Scarborough, H. S., & Dobrich, W. (1990). Development of children with early language delay. Journal of Speech and Hearing Research, 33(1), 70–83. / Rice, M. L. (2013). Language growth and genetics of specific language impairment. International Journal of Speech-Language Pathology, 15(3), 223–233. / Rice, M. L., & Hoffman, L. (2015). Predicting vocabulary growth in children with and without specific language impairment: A longitudinal study from 2;6 to 21 years of age. Journal of Speech, Language, and Hearing Research, 58(2), 345–359.
+
+Notes from the fact-check (December 15, 2026):
+- Counts: 1 confirmed (L13), 1 corrected (L14), 0 not confirmed.
+- All quoted source sentences in "Source sentences" above were found in the saved copy (lines 75, 250, 257–258), word for word apart from curly vs straight quotes.
+- L13 confirmed. "On occasion" → "Some", "delay in language emergence" → "slow to start talking" ([34] itself calls these children "late talkers"), "Many" (not "most"), "3–5 years", "Some may be at risk" and "about 3 years" all keep [34]'s scope and hedges. Line 75 is in Signs and Symptoms; line 250 is in Considerations for Diagnosis > Early Identification.
+- L13 context for the card: the next sentence in [34] (line 250) says "However, given the risk that language disorders pose, it is essential to assess a child's language skills early and to monitor these skills periodically". L13 doesn't include this, so the card must not read as "wait and see". Also, [34]'s own scope is children 3–21; for late talkers it points to ASHA's Late Language Emergence page, which was not read.
+- L14 corrected: (1) "especially in writing" changed to "especially in written language", with [34]'s own example (verb errors gone in conversation but still in written assignments). [34] says "written language", which is broader than writing. (2) Added "In some cases, their language skills can seem similar to those of children without a spoken language disorder" ([34] line 257). Without it, "difficulties that seemed to have gone away" read as something that happens generally; [34] says "In some cases". (3) Added the study [34] cites for illusory recovery (Scarborough & Dobrich, 1990), as L14 already names Rice (2013) and Rice & Hoffman (2015).
+- L14 strength: "typically do not catch up" is copied exactly and still sits in the same sentence as "after language intervention", as in [34]. With the full paragraph, L14 neither overstates (no "never", no "don't catch up" without "typically"; "may" kept on slowing growth and widening gaps) nor understates (the "seem similar in some cases" part is now included, as [34] gives it, as the setup for illusory recovery, not as recovery). The card should not shorten this to "kids with a language disorder don't catch up" or drop "after intervention".
+- L14 scope: [34]'s "spoken language disorders" includes language disorders linked to other conditions (autism, Down syndrome and others), not only DLD. Don't relabel L14 as a DLD fact. Rice (2013) and Rice & Hoffman (2015) studied children with specific language impairment; L14 rests on [34]'s generalization of them.
+- Spelling: [34]'s text has "Rice & Hoffmann, 2015" and its reference list "Hoffman, L."; L14 uses the reference list spelling. Confirmed.
+- Myth table row updated: "pending the fact-check" removed, and the L14 summary now says children "may make gains after intervention but typically don't catch up to their peers", to keep [34]'s intervention context. The rest of the row (many late talkers, 3–5, L8 as support, not L3) matches the facts.
+- Conflicts with existing facts: none. L8 ("may last across the life span") fits L14. A38 (ADHD), D8 and D65 (dyslexia) and G41 (dysgraphia) are "don't outgrow" facts about other conditions and don't conflict. But note that L13/L14 are hedged ("many", "typically"), unlike D8/D65's flat "lifelong"/"will not outgrow". Speech and language cards shouldn't copy the dyslexia wording.
 
 ### Slow processing speed
 
@@ -1795,7 +1848,7 @@ Speech and language disorders / DLD
 
 33. ASHA, What Is Speech? What Is Language? https://www.asha.org/public/speech/development/speech-and-language/ (Now redirects to helpingyoucommunicate.org, run by the Communication Health Support Association with ASHA, which doesn't contain these facts. Not cited.)
 34. ASHA Practice Portal, Spoken Language Disorders. https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/ (n.d.; saved copy: docs/sources/ASHA-spoken-language-disorders.txt, December 15, 2026.)
-35. McGregor, How We Fail Children With Developmental Language Disorder, Language, Speech, and Hearing Services in Schools, 2020. https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00003 (The publisher blocks automated access. Cited for L6, verified from the abstract as shown in a search result; Lorenzo to confirm in browser.)
+35. McGregor, How We Fail Children With Developmental Language Disorder, Language, Speech, and Hearing Services in Schools, 2020. https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00003 Karla K. McGregor, 51(4):981–992, published in issue October 2, 2020 (online August 5, 2020); open access. (The publisher returns 403 with a bot check to plain requests. Read through Claude in Chrome on December 15, 2026, with no bot check shown. Checked against a saved browser copy: docs/sources/McGregor-2020-How-we-fail-DLD-LSHSS-browser.txt; the copy is cut off near the end of the reference list, and the abstract and article body are complete.)
 36. Ellen Koslo, AuD, What's the difference between a speech impairment and a language disorder?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/difference-between-speech-impairment-and-language-disorder (Saved copy: docs/sources/Understood-speech-impairment-vs-language-disorder.txt, December 15, 2026.)
 37. The Education Hub, guide to DLD in schools. ⚠ https://theeducationhub.org.nz/?p=68963 (Replaced by ASHA [34]; no longer cited.)
 38. Kutest Kids, Statistics on Developmental Language Disorder. ⚠ https://www.kutestkids.com/blog/statistics-on-developmental-language-disorder (Replaced by ASHA [34]; no longer cited.)

@@ -502,7 +502,7 @@ mean the article text is in the HTML.
 | G18, G20, G26, G27 (G28 not used) | [46] ASHA Practice Portal, Written Language Disorders | Loads. |
 | G19, G22–G25 | [47] Understood, What is written expression disorder? | Loads. |
 | L3–L5, L7–L12; L1 | [34] ASHA Practice Portal, Spoken Language Disorders | Loads. |
-| L6 | [35] McGregor 2020, LSHSS (pubs.asha.org) | 403 with a bot check. L6 was "verified from the abstract as shown in a search result"; the research-facts skill no longer allows facts from search snippets, so L6 counts as not checked until the article or abstract is read through the browser. |
+| L6 | [35] McGregor 2020, LSHSS (pubs.asha.org) | 403 with a bot check. Read in Chrome December 15, 2026 (open access, no bot check in the browser); saved as docs/sources/McGregor-2020-How-we-fail-DLD-LSHSS-browser.txt; L6 confirmed. Before that, L6 was "verified from the abstract as shown in a search result"; the research-facts skill no longer allows facts from search snippets, so L6 counts as not checked until the article or abstract is read through the browser. |
 | L1, L2 | [36] Understood, speech impairment vs language disorder | Loads. |
 | P1, P2, P5–P7, P10, P11 | [39] Understood, What is slow processing speed? | Loads. |
 | P4, P12, P13 | [40] Understood, accommodations for slow processing speed | Loads. |
@@ -550,7 +550,7 @@ speech-language.html (cites [34], [35], [36])
 - :43, :48, :52, :55 L5: Partly: the page drops the study names (Norbury et
   al., 2016; Wu et al., 2023; Calder et al., 2022), which the skill requires
   for single-study numbers.
-- :57 L6: not checked (see [35] above).
+- :57 L6: Matches (checked December 15, 2026 against the Chrome copy of [35]).
 - :62 L7: Partly: drops "Adlof et al., 2017". Myth card 3 (:109) the same.
 - :63 L10: Matches; the gloss "work out what isn't said directly" has no
   source (None).
@@ -615,19 +615,31 @@ on the pages changes.
   - Co-occurrence: credit each claim to its source at its own strength:
     "usually" for the IDA (G34), "often" for Understood (G10, G21), "may
     occur alone" for the IDA (G33). Never merge them into one claim.
-- [ ] Batch 3: speech and language, L1–L12 ([34], [36]) and L6 ([35]
+- [x] Batch 3: speech and language, L1–L12 ([34], [36]) and L6 ([35]
   through the browser). Record the study names for L5 and L7.
   L1–L5, L7–L12 checked December 15, 2026 against saved copies: 7
   confirmed, 4 corrected (L3, L9, L11, L12); study names for L5 and L7 are
-  in facts.md. L6 waiting for Chrome. Page notes for speech-language.html:
+  in facts.md. L6 read in Chrome and checked December 15, 2026
+  against the saved copy: confirmed, wording unchanged. Page notes for speech-language.html:
   :42 L3 credits the term to clinicians and researchers and says "spoken
   language disorder"; :64 L9 says "spoken language disorders" and "put down
   to the wrong cause" (not "blamed"); :70 L11 adds "developmental delay"
   (younger) and "specific learning disability" (older) and keeps "who have
   a speech or language impairment" in the 504 sentence; :71 L12 is about
   adolescents with spoken language disorders and doesn't say they "benefit"
-  from strategy teaching. Open for Lorenzo: the "Kids grow out of it" card
-  (L3, L8 don't really support it).
+  from strategy teaching. The "Kids grow out of it" card (L3, L8 don't
+  really support it) is settled below.
+  "Kids grow out of it" card (Lorenzo, December 15, 2026: present both
+  sides, don't use L3): new facts L13 and L14 from [34], checked December
+  15, 2026 (L13 confirmed, L14 corrected). Plan for the card: many late
+  talkers reach the normal range by 3–5 (L13), but children with a spoken
+  language disorder may make gains after intervention and still typically
+  don't catch up (L14), and can seem to recover before difficulties come
+  back as language demands grow ("illusory recovery"). L8 can support it.
+  Keep the two groups apart (late talkers vs children with a disorder), keep
+  "many" and "typically", and don't call L14 a DLD-only fact. Open for
+  Lorenzo: [34]'s line that it is "essential to assess a child's language
+  skills early" isn't a fact yet, so the card mustn't read as "wait and see".
 - [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
   tools/pdf-to-text).
 
@@ -636,6 +648,8 @@ on the pages changes.
   (G1b, G5, G8, G13, G14b).
 - L6 stays off the pages until [35] is read in Chrome in batch 3
   (speech-language.html:57 comes out when the pages are rebuilt).
+  Update December 15, 2026: [35] was read in Chrome and L6 confirmed, so
+  that condition is met; :57 can keep L6 when the pages are rebuilt.
 
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
