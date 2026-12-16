@@ -607,6 +607,14 @@ on the pages changes.
   assessment tools for diagnosing dysgraphia). The page doesn't use G26, G27
   or G39 yet. Conflicts listed for Lorenzo in facts.md (motor vs orthographic
   coding, already decided December 8; G34 vs G3; how strongly it co-occurs).
+  Decided (Lorenzo, December 15, 2026):
+  - Wherever G3 and G34 appear together, add one line explaining the
+    difference, built only from G3's and G34's wording: dysgraphia is no
+    longer its own DSM diagnosis and falls under "specific learning
+    disorder" (G3); the IDA says it can be diagnosed (G34).
+  - Co-occurrence: credit each claim to its source at its own strength:
+    "usually" for the IDA (G34), "often" for Understood (G10, G21), "may
+    occur alone" for the IDA (G33). Never merge them into one claim.
 - [ ] Batch 3: speech and language, L1–L12 ([34], [36]) and L6 ([35]
   through the browser). Record the study names for L5 and L7.
 - [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
