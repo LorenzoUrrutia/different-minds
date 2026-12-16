@@ -617,6 +617,17 @@ on the pages changes.
     occur alone" for the IDA (G33). Never merge them into one claim.
 - [ ] Batch 3: speech and language, L1–L12 ([34], [36]) and L6 ([35]
   through the browser). Record the study names for L5 and L7.
+  L1–L5, L7–L12 checked December 15, 2026 against saved copies: 7
+  confirmed, 4 corrected (L3, L9, L11, L12); study names for L5 and L7 are
+  in facts.md. L6 waiting for Chrome. Page notes for speech-language.html:
+  :42 L3 credits the term to clinicians and researchers and says "spoken
+  language disorder"; :64 L9 says "spoken language disorders" and "put down
+  to the wrong cause" (not "blamed"); :70 L11 adds "developmental delay"
+  (younger) and "specific learning disability" (older) and keeps "who have
+  a speech or language impairment" in the 504 sentence; :71 L12 is about
+  adolescents with spoken language disorders and doesn't say they "benefit"
+  from strategy teaching. Open for Lorenzo: the "Kids grow out of it" card
+  (L3, L8 don't really support it).
 - [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
   tools/pdf-to-text).
 

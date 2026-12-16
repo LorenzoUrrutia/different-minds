@@ -1573,7 +1573,7 @@ Not confirmed (don't use): stuttering and voice problems as types of speech diso
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| L3 | DLD is the term used when a language disorder is a primary disability without a known medical cause, and it persists at school age and beyond. | [34] |
+| L3 | Clinicians and researchers use the term DLD when a spoken language disorder is a primary disability without a known medical cause and persists at school age and beyond. | [34] |
 | L4 | A spoken language disorder is a persistent difficulty in learning and using listening and speaking skills. | [34] |
 | L5 | Studies found DLD in 7.58% to 8.5% of 4- to 6-year-olds in the United Kingdom and China (Norbury et al., 2016; Wu et al., 2023), and in 6.4% of 10-year-olds in Australia (Calder et al., 2022). | [34] |
 
@@ -1583,7 +1583,7 @@ On the site, L5 is shown as two grids of 100 children (about 8 and about 6 fille
 | --- | --- | --- |
 | L6 | McGregor (2020) points to the "hidden nature" of DLD as one reason children with it often don't get support. | [35] |
 
-Not to be used on pages until [35] is read in Chrome (Lorenzo, December 12, 2026; re-audit batch 3): it was checked only from a search result. L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Verified from the article abstract (shown in a search result); Lorenzo to confirm in browser.
+Waiting for Chrome (batch 3, December 15, 2026). Not to be used on pages until [35] is read in Chrome (Lorenzo, December 12, 2026; re-audit batch 3): it was checked only from a search result. L6 replaces "DLD is often called an invisible disorder" (Kutest Kids [38]). Verified from the article abstract (shown in a search result); Lorenzo to confirm in browser.
 
 #### Effects
 
@@ -1591,7 +1591,7 @@ Not to be used on pages until [35] is read in Chrome (Lorenzo, December 12, 2026
 | --- | --- | --- |
 | L7 | In one study (Adlof et al., 2017), 54% of children with DLD also had dyslexia, and 71% of children with dyslexia had DLD. Rates vary across studies, but other researchers have found similar results. | [34] |
 | L8 | Language disorders may last across the life span, and their symptoms may change over time. | [34] |
-| L9 | Children with language disorders are at higher risk for depression and anxiety than the general population, and their behavior can be misperceived or blamed on the wrong cause. | [34] |
+| L9 | Children with spoken language disorders are at higher risk for depression and anxiety than the general population. A language disorder can also lead others to misread a child's behavior or put it down to the wrong cause. | [34] |
 | L10 | Children with a spoken language disorder often have difficulty learning to read and write. They may have poor comprehension of stories and informational texts, especially when they need to draw inferences. As curriculum demands increase in the teen years, they may have difficulty accessing the higher-level curriculum. | [34] |
 
 Once the page is live, L7 can also go with the overlap facts in [Shared facts](#shared-facts).
@@ -1600,8 +1600,8 @@ Once the page is live, L7 can also go with the overlap facts in [Shared facts](#
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| L11 | Under IDEA, the category is "speech or language impairment." Students who don't qualify for special education under IDEA may be eligible for a Section 504 plan. | [34] |
-| L12 | Adolescents can benefit from direct vocabulary instruction and from being taught strategies for learning. | [34] |
+| L11 | Under IDEA, students with spoken language disorders who are eligible for special education get services through an IEP under the category "speech or language impairment." Younger children may qualify under "developmental delay," and older children often qualify under "specific learning disability." Students who have a speech or language impairment but don't qualify for special education under IDEA may be eligible for a Section 504 plan. | [34] |
+| L12 | Adolescents with spoken language disorders can benefit from direct vocabulary instruction. Strategies for learning are often taught too, and clinicians combine the two to best support these students. | [34] |
 
 #### Myths to bust (suggested Myth/Fact cards)
 
@@ -1617,6 +1617,57 @@ Left off for now (no supporting fact): "Quiet in class means they don't understa
 
 - A lecture where some words come through as unfamiliar or blurred, and the visitor answers comprehension questions.
 - Or the class discussion simulation under [Slow processing speed](#slow-processing-speed).
+
+### Speech and language re-audit batch 3: L1–L5, L7–L12 (December 15, 2026; checked against sources December 15, 2026: 7 confirmed, 4 corrected, 0 not confirmed)
+
+Re-audit of the November 18 facts against saved copies in docs/sources/, both saved December 15, 2026 with a plain request:
+- [34] ASHA-spoken-language-disorders.txt
+- [36] Understood-speech-impairment-vs-language-disorder.txt
+
+L6 ([35], McGregor 2020) is waiting for Chrome: the publisher returns 403 with a bot check to a plain request.
+
+| ID | Source sentence (saved copy) | Source |
+| --- | --- | --- |
+| L1 | [36]: "A speech disorder usually indicates that someone has trouble producing certain sounds accurately." / "Kids with a language disorder may have a difficult time understanding the meaning of what's being said (receptive language issues). Or they may have trouble communicating their own thoughts (expressive language issues)." [34]: "the diagnosis of a spoken language disorder (receptive language disorder only, expressive language disorder only, or expressive–receptive mixed)" | [36], [34] |
+| L2 | "Imagine a child who has good speech and pronounces words correctly. This child can still have poor language — trouble putting words together to express thoughts or trouble understanding the meaning of what's being said by other people." | [36] |
+| L3 | "Developmental language disorder (DLD) is used when the spoken language disorder is a primary disability without a known medical cause and persisting at school age and beyond (Bishop et al., 2017)." | [34] |
+| L4 | "A spoken language disorder represents a persistent difficulty in the acquisition and use of listening and speaking skills across any of the five language domains" | [34] |
+| L5 | "For 4- to 6-year-olds in the United Kingdom and China, the prevalence of DLD was 7.58%–8.5% (Norbury et al., 2016; Wu et al., 2023). Another study found that the prevalence of DLD was 6.4% at 10 years of age for children in Australia (Calder et al., 2022)." | [34] |
+| L7 | "Adlof et al. (2017) found that 54% of children with DLD also had dyslexia. At the same time, 71% of children with dyslexia had DLD. Although rates vary across studies, other researchers have made similar findings." | [34] |
+| L8 | "Language disorders may persist across the life span, and symptoms may change over time." | [34] |
+| L9 | "They are at higher risk for depression and anxiety than the general population (Conti-Ramsden & Botting, 2008). The impact of language disorders can result in misperceptions and misattributions of the child's behavior (Cohen et al., 1993)." | [34] |
+| L10 | "Children with a spoken language disorder often have difficulty learning to read and write." / semantic profile: "poor comprehension of narrative or expository text, particularly when it is necessary to draw inferences from literal content" / "Curriculum demands increase as students enter their adolescent years, and children with language disabilities may have difficulty accessing the higher-level curriculum." | [34] |
+| L11 | "In the school setting, children with spoken language disorders who meet the eligibility criteria under IDEA receive special education services through an individualized education program under the primary or secondary disability category "speech or language impairment" (IDEA, 2004). Younger children may qualify under the category "developmental delay," whereas older children often qualify under "specific learning disability."" / "Students who have a speech or language impairment, but do not qualify for special education services under IDEA, may be eligible for a 504 plan, under Section 504 of the Rehabilitation Act of 1973." | [34] |
+| L12 | "Adolescents can also benefit from direct vocabulary instruction" / "Instructional strategies are often used with older students." / "Classroom assignments are often used to teach strategies for learning academic content." / "Clinicians combine teaching strategies and providing direct instruction to best support adolescents with spoken language disorders (Elleman et al., 2019)." | [34] |
+
+Study names (from [34]'s reference list):
+- L5: Norbury, C. F., Gooch, D., Wray, C., Baird, G., Charman, T., Simonoff, E., Vamvakas, G., & Pickles, A. (2016). The impact of nonverbal ability on prevalence and clinical presentation of language disorder: Evidence from a population study. The Journal of Child Psychology and Psychiatry, 57(11), 1247–1257. https://doi.org/10.1111/jcpp.12573 / Wu, S., Zhao, J., de Villiers, J., et al. (2023). Prevalence, co-occurring difficulties, and risk factors of developmental language disorder: First evidence for Mandarin-speaking children in a population-based study. The Lancet Regional Health – Western Pacific, 34, 100713. https://doi.org/10.1016/j.lanwpc.2023.100713 / Calder, S. D., Brennan-Jones, C. G., Robinson, M., Whitehouse, A., & Hill, E. (2022). The prevalence of and potential risk factors for developmental language disorder at 10 years in the Raine Study. Journal of Paediatrics and Child Health, 58(11), 2044–2050. https://doi.org/10.1111/jpc.16149
+- L7: Adlof, S. M., Scoggins, J., Brazendale, A., Babb, S., & Petscher, Y. (2017). Identifying children at risk for language impairment or dyslexia with group-administered measures. Journal of Speech, Language, and Hearing Research, 60(12), 3507–3522. https://doi.org/10.1044/2017_jslhr-l-16-0473
+- Also cited by [34] for these facts (names only, not shown on the site): L3 Bishop, Snowling, Thompson, Greenhalgh & the CATALISE-2 consortium (2017); L9 Conti-Ramsden & Botting (2008) for depression and anxiety, Cohen et al. (1993) for misperceived behavior; L12 Crosson et al. (2019), Elleman et al. (2019), Lowe et al. (2019) and McGregor et al. (2021) for vocabulary instruction, Elleman et al. (2019) for combining strategies with direct instruction.
+These studies were not read; the facts rest on [34]'s summary of them.
+
+Notes for the check:
+- L1's "or both at the same time" (receptive and expressive) rests on [34]'s "expressive–receptive mixed". [36]'s "both kinds of disorders at the same time" is about speech and language disorders together, which is a different point.
+- L3: [34] also says DLD is used when the language disorder co-occurs with other diagnoses such as ADHD, "but the causal relationship is not as obvious". L3 leaves this out.
+- L9: [34] says "may experience social/emotional problems" and "misperceptions and misattributions of the child's behavior". L9 says behavior "can be misperceived or blamed on the wrong cause".
+- L10's middle sentence comes from the semantic signs list, not a sentence about all children with the disorder; L10 says "may".
+- L11: [34] also says younger children may qualify under "developmental delay" and older children often under "specific learning disability". L11 gives only the main category. (Fact-check: now added to L11; see below.)
+- L12: [34] puts strategy teaching under "Instructional strategies are often used with older students"; "Adolescents can also benefit" comes in the paragraph after it. (Fact-check: not quite. "Classroom assignments are often used to teach strategies" is in the next paragraph; "Adolescents can also benefit" comes after the list of strategy examples, in a paragraph that starts "Not all language intervention approaches for adolescents focus on teaching strategies to students.")
+- [36] shows no reviewer or modified date in its page data.
+
+Notes from the fact-check (December 15, 2026):
+- Counts: 7 confirmed (L1, L2, L4, L5, L7, L8, L10), 4 corrected (L3, L9, L11, L12), 0 not confirmed. L6 not checked (waiting for Chrome).
+- All quoted source sentences were found in the saved copies (curly vs straight quotes and apostrophes only). Numbers in L5 and L7 match exactly.
+- L3 corrected: "DLD is the term used when a language disorder" changed to "Clinicians and researchers use the term DLD when a spoken language disorder". [34] says "Clinicians and researchers may refer to a spoken language disorder using one of the following terms" and the definition is about spoken language disorders.
+- L9 corrected: "language disorders" changed to "spoken language disorders" in the first sentence ([34]'s "They" refers to "Individuals with spoken language disorders"); "blamed on the wrong cause" changed to "put down to the wrong cause" ([34]: "misattributions", no blame).
+- L11 corrected: "the category is" read as the only category. [34] names "speech or language impairment" as the category for eligible students but says younger children may qualify under "developmental delay" and older children "often" under "specific learning disability"; both added. "Who have a speech or language impairment" restored to the 504 sentence.
+- L12 corrected: added "with spoken language disorders" (the section is about adolescents with spoken language disorders, not all adolescents). [34] does not say adolescents "benefit" from strategy teaching; it says strategies are "often used" and that clinicians "combine teaching strategies and providing direct instruction to best support adolescents with spoken language disorders". L12 now says that.
+- L1: the receptive/expressive part is from [36], which says "may", and "or both" from [34]'s "expressive–receptive mixed" (a diagnosis outcome on a page about spoken language disorders). Confirmed; the L1 note above is accurate.
+- L10: "stories and informational texts" is a fair plain-language reading of "narrative or expository text"; "may" matches "can include". Confirmed.
+- Study names: L5 and L7 match [34]'s reference list. One fix: Norbury et al. is listed in [34] under "The Journal of Child Psychology and Psychiatry" (added "The"). Wu et al. (2023) is shortened with "et al." after de Villiers; [34] lists 13 authors.
+- Source entries: [34] and [36] URLs changed to the URLs in the saved copies' header lines (www.asha.org/practice-portal/... lower case with trailing slash; www.understood.org/en/articles/...). Author, date, title, "n.d." and "no reviewer or modified date" match the headers.
+- For Lorenzo (not a source conflict): the myth card "Kids grow out of it" lists L3 and L8. L3 is a definition (DLD is the term used when the disorder persists), so it can't show that children don't grow out of a language disorder, and L8 says only "may persist". [34] also says many late talkers "will demonstrate language skills within the normal range by 3–5 years of age". The card needs careful wording, or a fact for "they typically do not catch up to their peers" ([34], Changing Nature section) would have to be added and checked first.
+- Conflicts with existing facts: none found. D11's note ([1b]: some emotional problems may come from co-occurring ADHD or DLD) and the S4/S5 note at line 266 (agrees with L11's 504 sentence) are consistent with this batch.
 
 ### Slow processing speed
 
@@ -1743,9 +1794,9 @@ Dysgraphia
 Speech and language disorders / DLD
 
 33. ASHA, What Is Speech? What Is Language? https://www.asha.org/public/speech/development/speech-and-language/ (Now redirects to helpingyoucommunicate.org, run by the Communication Health Support Association with ASHA, which doesn't contain these facts. Not cited.)
-34. ASHA Practice Portal, Spoken Language Disorders. https://asha.org/Practice-Portal/Clinical-Topics/Spoken-Language-Disorders
+34. ASHA Practice Portal, Spoken Language Disorders. https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/ (n.d.; saved copy: docs/sources/ASHA-spoken-language-disorders.txt, December 15, 2026.)
 35. McGregor, How We Fail Children With Developmental Language Disorder, Language, Speech, and Hearing Services in Schools, 2020. https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00003 (The publisher blocks automated access. Cited for L6, verified from the abstract as shown in a search result; Lorenzo to confirm in browser.)
-36. Understood, What's the difference between a speech impairment and a language disorder? https://understood.org/articles/difference-between-speech-impairment-and-language-disorder
+36. Ellen Koslo, AuD, What's the difference between a speech impairment and a language disorder?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/difference-between-speech-impairment-and-language-disorder (Saved copy: docs/sources/Understood-speech-impairment-vs-language-disorder.txt, December 15, 2026.)
 37. The Education Hub, guide to DLD in schools. ⚠ https://theeducationhub.org.nz/?p=68963 (Replaced by ASHA [34]; no longer cited.)
 38. Kutest Kids, Statistics on Developmental Language Disorder. ⚠ https://www.kutestkids.com/blog/statistics-on-developmental-language-disorder (Replaced by ASHA [34]; no longer cited.)
 
