@@ -591,6 +591,14 @@ on the pages changes.
   conflict. Page notes: dysgraphia.html:37 drops "though experts disagree
   about this" (not in [26]); :64 says schools aren't identifying children
   with dysgraphia and providing appropriate instruction (G9 as corrected).
+  Decided (Lorenzo, December 15, 2026): use G5r, G13r, G14br; drop G1b and
+  G8; G2 stays from [26] ([106]'s "express their ideas" and "physical act of
+  writing" not used). Page changes: dysgraphia.html:36 drops G1b; :44 uses
+  G5r ([106]) in place of G5; :59 G8 comes out; :76 G13r, presented as a
+  general classroom approach (UDL), not dysgraphia advice; :79 G14br ([107]);
+  the "If they can say it" card uses G40 ([26]) and G41 ([110], as one of
+  NICHD's listed signs); the "laptop" card uses G11 and G13r; sources [28],
+  [30], [32] come off the page.
 - [ ] Batch 2: dysgraphia causes and diagnosis, G16–G39 ([26], [46], [47],
   [48]). Re-check against saved copies; G19–G25 stay labeled as written
   expression disorder.

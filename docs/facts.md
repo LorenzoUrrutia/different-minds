@@ -1241,7 +1241,7 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | ID | Fact | Source |
 | --- | --- | --- |
 | G1 | Replaced by G29; don't use on the site (Lorenzo, December 8, 2026). Kept for history: The International Dyslexia Association describes dysgraphia as a specific learning disability that affects how easily children acquire written language. | [25] |
-| G1b | Dysgraphia is most often identified in early elementary school, when children first learn to write. | [30] ⚠ |
+| G1b | Dropped; don't use on the site (Lorenzo, December 15, 2026): no preferred source supports it. Kept for history: Dysgraphia is most often identified in early elementary school, when children first learn to write. | [30] ⚠ |
 | G2 | Many experts see dysgraphia as trouble with a set of skills called transcription: handwriting, typing and spelling. Trouble expressing thoughts in writing isn't formally recognized as part of dysgraphia. That is a learning disability known as written expression disorder. | [26] |
 | G3 | Dysgraphia is no longer an official diagnosis in the DSM. It falls under "specific learning disorder" in the DSM, and under "specific learning disability" in IDEA, the federal special education law. | [26] |
 
@@ -1250,14 +1250,17 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | ID | Fact | Source |
 | --- | --- | --- |
 | G4 | Dysgraphia isn't a matter of intelligence. The challenges are often caused by trouble with motor skills, and those skills can improve with help. | [26] |
-| G5 | Dysgraphia and dyslexia are distinct conditions, though they often occur together. Dysgraphia is specifically a problem with the physical act of writing. | [30] ⚠ |
+| G5 | Replaced by G5r; don't use on the site (Lorenzo, December 15, 2026). Kept for history: Dysgraphia and dyslexia are distinct conditions, though they often occur together. Dysgraphia is specifically a problem with the physical act of writing. | [30] ⚠ |
+| G5r | Dyslexia mainly affects reading and dysgraphia mainly affects writing. They're different, but they share some signs and often occur together. | [106] |
 
 #### Signs
 
 | ID | Fact | Source |
 | --- | --- | --- |
 | G6 | One of the main signs is messy handwriting. People with dysgraphia may struggle with forming letters, writing grammatically correct sentences, spacing letters, writing in a straight line, holding and controlling a writing tool, writing clearly enough to read it back later, and writing complete words without skipping letters. | [26] |
-| G8 | Early signs include being better at communicating through speech than through writing, and trouble with tasks that need thinking and writing at the same time, such as note-taking. | [32] ⚠ |
+| G8 | Dropped; don't use on the site (Lorenzo, December 15, 2026): no preferred source supports it. Replaced on the myth card by G40 and G41. Kept for history: Early signs include being better at communicating through speech than through writing, and trouble with tasks that need thinking and writing at the same time, such as note-taking. | [32] ⚠ |
+| G40 | Trouble with transcription (handwriting, typing and spelling) can get in the way of thinking about ideas and how to convey them. | [26] |
+| G41 | NICHD says a child who has trouble writing or has very poor handwriting and does not outgrow it may have dysgraphia. Other signs may include trouble writing down ideas. | [110] |
 
 #### Why it gets missed
 
@@ -1274,9 +1277,11 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | --- | --- | --- |
 | G11 | Teachers: provide typed copies of class notes or lesson outlines, give extra time to take notes and copy material, and allow an audio recorder or a laptop in class. | [27] |
 | G12 | Teachers: use a scribe or speech-to-text so the student can dictate test answers and writing assignments. | [27] |
-| G13 | Teachers: create an inclusive classroom that allows all students to use accommodations, not just the students who need them. | [28] ⚠ |
+| G13 | Replaced by G13r; don't use on the site (Lorenzo, December 15, 2026). Kept for history: Teachers: create an inclusive classroom that allows all students to use accommodations, not just the students who need them. | [28] ⚠ |
+| G13r | General classroom approach, not dysgraphia-specific advice: one way teachers using Universal Design for Learning (UDL) build in flexibility is to offer tools such as text-to-speech and speech-to-text to the whole class, so no one has to ask for them. When options are open to everyone, no one gets singled out for using them. UDL doesn't replace an IEP or a 504 plan. | [108] |
 | G14 | Occupational and physical therapists often do the evaluations that look at the motor skills involved in writing. For kids, this evaluation can happen at school for free. | [26] |
-| G14b | Parents can request an evaluation. | [32] ⚠ |
+| G14b | Replaced by G14br; don't use on the site (Lorenzo, December 15, 2026). Kept for history: Parents can request an evaluation. | [32] ⚠ |
+| G14br | Parents can ask the school for a free evaluation by writing a formal request letter. | [107] |
 | G15 | Early intervention is desirable, but it is never too late during the school age years to improve a student's skills and provide accommodations. | [48] |
 
 Not confirmed (don't use):
@@ -1291,8 +1296,8 @@ Write each card's answer from its related facts only. The dysgraphia interview (
 | --- | --- |
 | "It's just messy handwriting." | G29, G2, G4, G16, G18 |
 | "They're lazy." | G9 |
-| "A laptop is an unfair advantage." | G11, G13 |
-| "If they can say it, they can write it." | G8 |
+| "A laptop is an unfair advantage." | G11, G13r (present G13r as a general classroom approach, UDL) |
+| "If they can say it, they can write it." | G40, G41 (present G41 as one of NICHD's listed signs, not as a definition of dysgraphia) |
 | "Dysgraphia means writing letters backwards." | G32 |
 
 #### Simulation idea (not a fact; needs Lorenzo's approval like any simulation)
@@ -1457,6 +1462,35 @@ Other checks:
 Conflicts for Lorenzo (not resolved here):
 - [106] vs G2 ([26]), both Understood: [106] describes dysgraphia as "difficulty with the physical act of writing" and says "Kids may find it hard to express their ideas in written form", and lists "Poor spelling and grammar" and "Run-on sentences and lack of paragraph breaks" as signs. G2 says expressing thoughts in writing isn't formally part of dysgraphia. [106] was modified June 17, 2022; [26] shows only August 5, 2019. They are different articles, not versions of one, so the newer-version rule may not apply. G5r avoids the disputed wording.
 - G5r ("often occur together", [106]) vs G33 ("may occur alone, with dyslexia...", [48]): not a direct contradiction, but the strength differs (already noted above).
+
+#### Decided (Lorenzo, December 15, 2026)
+
+- G5, G13 and G14b are replaced by G5r, G13r and G14br (now in the Dysgraphia tables). G13r is presented as a general classroom approach (Universal Design for Learning), not dysgraphia-specific advice. It supports the "A laptop is an unfair advantage" myth card.
+- G1b and G8 are dropped, and their ⚠ sources [30] and [32] (and [28], after G13's replacement) are no longer cited.
+- The "If they can say it, they can write it" card is rebuilt from [26]'s sentence "when people struggle with transcription, it can get in the way of thinking about ideas and how to convey them" (G40), with NICHD's "Trouble writing down ideas" (G41). Both go through the fact-checker before use.
+- [106] vs [26]: G2 stays as written from [26]. Don't use [106]'s "Kids may find it hard to express their ideas in written form" or its description of dysgraphia as "difficulty with the physical act of writing". [106] is used only for G5r.
+
+#### New facts for the myth card (December 15, 2026; checked against sources December 15, 2026)
+
+| ID | Fact | Source sentence (saved copy) | Source |
+| --- | --- | --- | --- |
+| G40 | Trouble with transcription (handwriting, typing and spelling) can get in the way of thinking about ideas and how to convey them. | "Many experts view dysgraphia as challenges with a set of skills known as transcription. These skills — handwriting, typing, and spelling — allow us to produce writing." / "But when people struggle with transcription, it can get in the way of thinking about ideas and how to convey them." | [26] |
+| G41 | NICHD says a child who has trouble writing or has very poor handwriting and does not outgrow it may have dysgraphia. Other signs may include trouble writing down ideas. | "A child who has trouble writing or has very poor handwriting and does not outgrow it may have dysgraphia." / "Other signs of this condition may include5:" ... "Trouble writing down ideas" | [110] |
+
+Notes for the check:
+- G40: in [26] the sentence comes two sentences after "Trouble expressing your thoughts in writing isn't formally recognized as part of dysgraphia.", right after "That's a learning disability known as written expression disorder." The card must keep that limit: transcription trouble gets in the way of ideas; it doesn't make written expression part of dysgraphia.
+- G41: NICHD's footnote 5 is Patino, Understood (no date; retrieved 2017), and the page was last reviewed in 2018. "Does not outgrow it" matters for the card: NICHD's page also says many children have trouble writing at some point without having a learning disability.
+
+#### Notes from the fact-check
+
+Checked December 15, 2026 by the fact-checker against the saved copies [26] and [110] in docs/sources/. No web fetching. 2 facts checked (G40, G41): 2 confirmed, 0 corrected, 0 not confirmed. The wording in the "Signs" table matches this table.
+
+- G40: both quoted sentences match [26] word for word. The fact says "can get in the way", as [26] does; it doesn't say transcription trouble causes poor ideas.
+- G41: the dysgraphia sentence, "Other signs of this condition may include5:" and "Trouble writing down ideas" match [110] word for word. "This condition" is dysgraphia (the sentence before). NICHD says "may", and the fact keeps "may".
+- Notes for the check: the G40 note said the sentence comes "right after" the "isn't formally recognized" sentence; one sentence ("That's a learning disability known as written expression disorder.") comes between them. Fixed. The G41 note matches [110]: footnote 5 is "Patino, E. (n.d.). Understanding dysgraphia. Retrieved March 6, 2017", last reviewed 9/11/2018, and the page opens with "Many children have trouble reading, writing, or performing other learning-related tasks at some point. This does not mean they have learning disabilities."
+
+Conflict for Lorenzo (not resolved here):
+- G41 ([110], NICHD, last reviewed 2018, citing a 2017 Understood page) vs G2 ([26], Understood, published 2019): NICHD lists "Trouble writing down ideas" (and "Trouble writing down thoughts in a logical sequence") as signs of dysgraphia. [26] says "Trouble expressing your thoughts in writing isn't formally recognized as part of dysgraphia." Different organizations, so the newer-version rule doesn't apply directly. On the myth card, G41's sign should be presented as NICHD's list, not as a definition of dysgraphia.
 
 ### Speech and language disorders
 
@@ -1634,11 +1668,11 @@ Dysgraphia
 26. The Understood Team (reviewed by Charles A. MacArthur, PhD), What is dysgraphia?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/understanding-dysgraphia (Saved copy: docs/sources/Understood-what-is-dysgraphia.txt, December 12, 2026.)
 27. Amanda Morin (reviewed by Whitney Hollins), Classroom accommodations for dysgraphia, Understood, published September 13, 2019 (page data). https://www.understood.org/en/articles/at-a-glance-classroom-accommodations-for-dysgraphia (Saved copy: docs/sources/Understood-classroom-accommodations-dysgraphia.txt, December 12, 2026.)
 27b. CHC, excerpt of Understood's accommodations list [27]. https://www.chconline.org/resourcelibrary/classroom-accommodations-for-dysgraphia/ (Could not be read: the site blocks automated access. Not cited.)
-28. Edutopia, What teachers should know about dysgraphia. ⚠ https://edutopia.org/article/what-teachers-should-know-about-dysgraphia
+28. Edutopia, What teachers should know about dysgraphia. ⚠ https://edutopia.org/article/what-teachers-should-know-about-dysgraphia (Not used: G13 replaced by G13r (Lorenzo, December 15, 2026).)
 29. PAR, Unlocking dysgraphia: a guide for parents and teachers, 2024. ⚠ https://www.parinc.com/learning-center/par-blog/detail/content-hub/2024/10/15/unlocking-dysgraphia--a-guide-for-parents-and-teachers
-30. Psychology Today, Dysgraphia. ⚠ https://www.psychologytoday.com/gb/conditions/dysgraphia
+30. Psychology Today, Dysgraphia. ⚠ https://www.psychologytoday.com/gb/conditions/dysgraphia (Not used: G1b dropped and G5 replaced by G5r (Lorenzo, December 15, 2026).)
 31. Undivided, dysgraphia signs and causes. ⚠ https://undivided.io/resources/1611 (Replaced; no longer cited.)
-32. The Churchill Center & School, What is Dysgraphia? ⚠ https://www.churchillstl.org/?p=303
+32. The Churchill Center & School, What is Dysgraphia? ⚠ https://www.churchillstl.org/?p=303 (Not used: G8 dropped and G14b replaced by G14br (Lorenzo, December 15, 2026).)
 
 Speech and language disorders / DLD
 
