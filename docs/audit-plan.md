@@ -755,9 +755,12 @@ simulations.html
   learning": Partly (approximation wording is fine).
 - :41 ADHD "distractions that mirror the cognitive challenges of ADHD, from
   fragmented working memory to competing impulses"; :43–45 tags: Partly.
-  A62: executive dysfunction is found in only some children with ADHD
-  (most earlier estimates 33%–50%), so "the cognitive challenges of ADHD"
-  can't be working memory for everyone.
+  A62: earlier estimates put executive dysfunction at 33%–50% of children
+  with ADHD; one 2019 study (55 children with ADHD) found 89% impaired on
+  at least one executive function and 62% in working memory. Common, not
+  universal, so "the cognitive challenges of ADHD" can't be working memory
+  for everyone. (Corrected December 16, 2026: this note first said "only
+  some".)
 - :57 dyslexia "letters shift, crowd, and blur, simulating the visual
   instability many people with dyslexia experience"; :59–61 tags (visual
   crowding, letter movement, text distortion): Conflicts. D63–D65: dyslexia
@@ -803,8 +806,8 @@ sim-dyscalculia.html
 
 reflection-adhd.html (the long version of sim-adhd.html:60)
 - :28 "recreating the exhausting mental juggle that people with ADHD
-  experience every day": Conflicts with A62 (only some have executive
-  function problems). "That is what people with ADHD experience for their
+  experience every day": Partly. A62: working memory trouble is common
+  (62% in one study) but not universal, and children differ. "That is what people with ADHD experience for their
   whole lives": Conflicts. A4: ADHD "can last into adulthood"; no fact says
   it always lasts a lifetime. "Constantly distracted and forget important
   information": None at that strength (A40 symptom lists use "often").
@@ -838,6 +841,29 @@ the next batch. Nothing on the pages changes.
   sim-adhd.html:60, reflection-adhd.html:28, index.html:47 and :59). Save
   [6], [51], [55], [58], [60], [64], [65], [66] (all load) and re-check A4,
   A29, A31, A34, A46, A47, A57, A59, A62 against the saved copies.
+  Checked December 16, 2026 against saved copies (ten sources, [8] and
+  [50] added, all by plain download, no bot check): A4, A29, A31, A34, A39,
+  A40, A46, A47, A57, A59, A62: 11 confirmed, 0 corrected. Source entries
+  now point to the saved copies; [6] and [66] gained dates and details.
+  Page notes for the rebuild:
+  - reflection-adhd.html:28 "for their whole lives": no source says it.
+    The sources say "can" ([6]), "often" ([50], [55]), "usually" ([51]) and
+    "most" ([58], no study) last into adulthood. [55] adds that for some
+    adults symptoms become less severe.
+  - reflection-adhd.html:28 "constantly distracted and forget important
+    information": stronger than A39's "often easily distracted" and "often
+    forgetful in daily activities".
+  - sim-adhd.html:60 "attention regulation": use A46's "hard to direct
+    your attention". "Everyday environments" as a cause stays None.
+  - index.html:47 "not trying" myth: Matches A47. index.html:59 "three
+    types": Matches A34 (NIMH); use the CDC/NIMH names.
+  - A62 if used: one study of 55 children with ADHD; the authors say "if
+    replicated". [64] still says everyone with ADHD has executive function
+    trouble; Lorenzo's December 9 decision ("many") stands.
+  Open for Lorenzo: how strongly to say ADHD lasts into adulthood ("can"
+  is safest; "often" has two government sources); what replaces "for their
+  whole lives" and "constantly distracted"; whether A62's 89% carries the
+  "if replicated" limit wherever it appears.
 - [ ] Batch 3: dyscalculia simulation and reflection (simulations.html:73–77,
   sim-dyscalculia.html:38, index.html:75). C5, C10–C12, C35 have saved
   copies. [23] blocks plain requests; only the pasted abstract is saved,
