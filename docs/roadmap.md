@@ -21,6 +21,13 @@ For each page: list every factual claim, check whether it matches a checked fact
 ## Phase 3: Rebuild pages from checked facts
 - [ ] Design: choose a visual direction and write it into the design-review skill
 - [ ] Build the topic-page skill
+- [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
+  - Only after the topic-page skill exists and every fact for the pages is checked. Workers rewrite pages from checked facts; they never research or add facts.
+  - Before enabling, check the current Claude Code docs for how agent teams are turned on and how they work (the feature was experimental; don't rely on old blog posts).
+  - Start small: one lead and 2–3 workers, one page each (e.g. dysgraphia, speech-language, processing speed). Each worker follows the topic-page skill and CLAUDE.md.
+  - The lead runs design-review, accessibility-review and npm test on every page before anything is committed. Lorenzo reviews before commit, as usual.
+  - Watch usage: each worker uses its own share of the limit. Record how fast it used the limit, what broke, and whether it was worth it, then decide whether to use teams for the rest of Phase 3.
+  - Never push from a worker; the push hook and permission rules still apply.
 - [ ] Update pages from checked facts: ADHD first, check the result, fix the skill if needed, then the rest
 
 ## Phase 4: Ship
