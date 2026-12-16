@@ -891,6 +891,22 @@ the next batch. Nothing on the pages changes.
      mistakes sentence only with that context, or not at all?
   3. Add [82] Myth #1 ("Some kids with dyslexia write letters backwards
      and some don't") as a fact for index.html:47?
+  Decided (Lorenzo, December 16, 2026):
+  1. The decoding simulation uses D49, D64–D66 and D73–D79, not D63
+     (decision 1 and the roadmap updated).
+  2. D76's "more mistakes" sentence stays out of the simulation; anywhere
+     else it is used only alongside D1 (accuracy, speed or both).
+  3. [82] Myth #1 drafted as D80, through the fact-checker, for
+     index.html:47 and the reversal myth card. Checked December 16, 2026:
+     confirmed, no changes. Page notes: D80 is about writing letters
+     backwards only; pair it with D55 (IDA) for reading. It supports
+     calling "reversals are the main sign" a myth, not saying people with
+     dyslexia don't reverse letters. Don't write "reversals are not a
+     sign" (D59 lists b/d/p/q confusion as a K–2 sign) or "normal until
+     grade 2" (D80 draws the line at the end of first grade). The [82]
+     copy is from December 10 and the article is from 2019.
+  4. [80] re-saved December 16, 2026; author, reviewer and dates confirmed
+     against its page metadata; D60 and D79 passages unchanged.
 - [ ] Batch 2: ADHD simulation and reflection (simulations.html:41–45,
   sim-adhd.html:60, reflection-adhd.html:28, index.html:47 and :59). Save
   [6], [51], [55], [58], [60], [64], [65], [66] (all load) and re-check A4,
@@ -1073,7 +1089,8 @@ the next batch. Nothing on the pages changes.
 ### Decided (Lorenzo, December 16, 2026)
 1. Dyslexia simulation: rebuild it around decoding (slow, effortful reading
    with an unfamiliar letter-sound system), built from checked facts (D49,
-   D63–D65). The visual-instability and b/d p/q swap version goes. Moved
+   D64–D66 and D73–D79; changed December 16, 2026 from "D63–D65": D63
+   isn't used on the site). The visual-instability and b/d p/q swap version goes. Moved
    to Phase 3 of docs/roadmap.md as a required fix. Design it with Lorenzo
    first; not built yet. Batch 1 still records the page notes; its
    /research-facts step serves the new design.
