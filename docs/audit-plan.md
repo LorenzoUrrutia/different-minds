@@ -882,6 +882,53 @@ the next batch. Nothing on the pages changes.
   so read the article in Chrome if C5's detail is needed. /research-facts
   for math anxiety and avoidance in dyscalculia if the reflection keeps
   them.
+  Checked December 16, 2026 against saved copies (no new downloads needed:
+  [91], [94], [21] and [88] were already saved; [23] is still the pasted
+  abstract only). Re-check of C1, C5, C9–C12, C27, C28, C30–C33, C35, C38:
+  13 confirmed, 1 corrected (C1: names the studies [21] cites for "often
+  associated with impaired basic processing of numbers and quantities").
+  New facts from [91] for the reflection: C44 (Ansari: frustration, low
+  self-esteem, embarrassment; may start avoiding math), C45 (self-esteem
+  issues, anxiety and depression common; most common co-occurring
+  conditions include dyslexia, ADHD, anxiety, depression), C46 (can lower
+  self-esteem and limit careers; many young adults avoid math-related
+  education and jobs): 1 confirmed, 2 corrected (C44: the avoidance
+  sentence is Understood's paraphrase of Ansari, credited as such; C45:
+  "include", not a complete list).
+  Page notes for the rebuild:
+  - sim-dyscalculia.html:38 "for many people ... every math class, every
+    bill to pay, every time someone asks them to split the check": no
+    support for "many", "every" or "split the check". Use C33 ("may" have
+    trouble with money, tips, time; adults who struggled as children) and
+    C32 (high-school signs: change, tips).
+  - :38 "an anxiety around anything involving numbers": not supported.
+    C45's anxiety is a co-occurring condition, not math anxiety; C5 and C27
+    say dyscalculia and math anxiety largely dissociate. Never merge the
+    two kinds of anxiety or treat anxiety as a sign of dyscalculia.
+  - :38 "a fear of looking incompetent": None; use embarrassment (C44,
+    credited to Ansari).
+  - :38 "avoidance of situations that most people never think twice
+    about": Partly; use C31 (middle school: avoids situations that need
+    numbers), C44 (may start avoiding math), C46 (young adults).
+  - :38 "differences in how the brain processes numerical information can
+    make them feel inconsistent": only "experts believe" it is a difference
+    in how the brain develops (C11); brain studies are small (C12). Nothing
+    supports numbers "feeling inconsistent".
+  - :38 "cannot reset and try again", "constant numerical confusion builds
+    into something heavier": None.
+  - simulations.html:73 "hesitation many people ... experience every day":
+    None. Tags: "Number instability" None; "Symbol confusion" only as
+    trouble identifying math signs like + and − (C30); "Quantity sense"
+    Matches (C10, C28).
+  - index.html:75: "math reasoning" (C9), "number sense" (C8, C10),
+    "everyday tasks" (C9, C33) Match; "that most people take for granted"
+    None.
+  Open for Lorenzo: (1) add C27's board-game example from [94] ("They
+  might get upset or frustrated when playing board games")? (2) draft [21]'s
+  "They need much more time than persons without dyscalculia to solve
+  problems" as a fact, the nearest support for "hesitation"? (3) keep the
+  C1 citation change? (4) most of sim-dyscalculia.html:38 and
+  simulations.html:73 gets rewritten to the facts' strength or cut.
 - [ ] Batch 4: home page framing (index.html:41, :42, :47, :107 and the
   site title). /research-facts for "learning disabilities affect millions"
   (a preferred source for a US count) or drop it. Waits on decision 2.
