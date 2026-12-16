@@ -864,6 +864,18 @@ the next batch. Nothing on the pages changes.
   is safest; "often" has two government sources); what replaces "for their
   whole lives" and "constantly distracted"; whether A62's 89% carries the
   "if replicated" limit wherever it appears.
+  Decided (Lorenzo, December 16, 2026):
+  1. Pages say ADHD "often lasts into adulthood", credited to [50] and
+     [55], paired where there's room with NIMH's point that for some adults
+     symptoms become less severe ([55]). Not "can", not "whole lives".
+  2. reflection-adhd.html:28: "for their whole lives" becomes "often lasts
+     into adulthood"; "constantly distracted" becomes "often easily
+     distracted". "Forget" stays only at A39's strength ("often forgetful
+     in daily activities").
+  3. A62: use the December 9 wording (Then list, executive-function.html:55
+     item): a 2019 study using newer tests found it in most of the children
+     with ADHD it looked at. If the 89% figure is ever used, it names one
+     study of 55 children and the authors' "if replicated".
 - [ ] Batch 3: dyscalculia simulation and reflection (simulations.html:73–77,
   sim-dyscalculia.html:38, index.html:75). C5, C10–C12, C35 have saved
   copies. [23] blocks plain requests; only the pasted abstract is saved,
