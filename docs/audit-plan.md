@@ -830,13 +830,67 @@ where the approval rules apply.
 Same process as the other topics: save each source to docs/sources/,
 re-check the facts with the fact-checker, bring results to Lorenzo before
 the next batch. Nothing on the pages changes.
-- [ ] Batch 1: dyslexia simulation framing (simulations.html:57–61,
+- [x] Batch 1: dyslexia simulation framing (simulations.html:57–61,
   sim-dyslexia.html:14 and :53, reflection-dyslexia.html:29, index.html:47
   and :63). Facts D45, D49, D55, D63–D65, D69 already have saved copies and
   were checked December 10–11; confirm the page notes above against them.
   /research-facts on what reading is like for students with dyslexia
   (decoding, slow and effortful reading) from a preferred source, so the
   simulation has something accurate to stand on. Waits on decision 1.
+  Done December 16, 2026.
+  Part 1, page notes re-checked against D9, D11, D12, D18, D44, D45, D49,
+  D55, D59, D63–D69 (saved copies; no fact changed). All 12 facts named in
+  the notes still match their saved copies. Verdicts (details in
+  docs/facts.md, "Dyslexia simulation page notes re-check"):
+  - simulations.html:57–61: Conflicts stands. Drop D63 from the reasoning
+    (not used on the site, Lorenzo, December 10, 2026); add D66 (2026
+    meta-analysis: binocular and eye-movement differences that "may
+    increase visual effort", no difference in sharpness; nothing about
+    letters moving or blurring).
+  - sim-dyslexia.html:14 (b/d, p/q mirror swaps): Partly, not Conflicts.
+    D59 lists confusing letters that look similar (b, d, p, q) as a sign in
+    kindergarten to grade 2. Showing letters visually mirrored has no
+    support and goes against D64/D65.
+  - sim-dyslexia.html:53: Partly, not Conflicts. It says "some people" and
+    "visual processing" (D69, D66 at their strength); "visual instability"
+    as an experience stays None.
+  - reflection-dyslexia.html:29: letters swapping and blurring "every day":
+    Conflicts stands (add D59 for the letter part). Feelings: "anxiety"
+    Partly (D11 names anxiety, "may"); "nervousness around reading out
+    loud" and "fear of looking slow" None (closest D12, feeling "dumb");
+    "follows them into every classroom" Conflicts (D11 isn't everyone).
+    "Exactly like it does": Conflicts (D64–D66, D69).
+  - index.html:47 reversed letters as a misconception: Partly stands (D55,
+    D59). index.html:63 "neurological roots": Partly; D9 (causes) and D44
+    (neurodevelopmental) fit better than D45 (reading disorders).
+  The dyslexia simulation is being rebuilt (decision 1), so these notes
+  matter mainly for the reflection rewrite and index.html.
+  Part 2, research for the decoding simulation: [113] Understood, What is
+  decoding?; [114] Understood, Why doesn't dyslexia go away (Bob
+  Cunningham); [115] Understood, 8 reasons kids might read slowly
+  (Cunningham); all saved by plain download. New facts D73–D78 (checked: 4
+  confirmed, 2 corrected: D75 keeps "may be seeing signs ... if kids
+  often"; D76 keeps "may continue" and "for many kids") and D79 from [80]
+  (adults: decoding may take a lot more time, attention and energy;
+  exhaustion after reading; checked: corrected, wording only).
+  What the simulation can stand on: written language is a code of letters
+  for sounds (D74, all readers); decoding means knowing letter sounds,
+  splitting and blending them (D74); slow reading because blending takes
+  a long time, and trouble understanding or remembering because each word
+  takes time and effort (D75, trouble with decoding in general); for many
+  kids with dyslexia reading stays more mechanical, less automatic and
+  slower, and they may miss some meaning (D76); familiar words come to be
+  recognized at a glance (D74). Not: letters moving, blurring or flipping.
+  Open for Lorenzo:
+  1. Decision 1 and the roadmap name "D49, D63–D65" for the decoding
+     simulation. D63 isn't used on the site (December 10). Use D49,
+     D64–D66 and D73–D79 instead?
+  2. D76's "kids with dyslexia make more mistakes when reading than other
+     kids" sits against D1 (accuracy, speed or both) and D7 (speed more
+     common than accuracy in consistent writing systems). Use D76's
+     mistakes sentence only with that context, or not at all?
+  3. Add [82] Myth #1 ("Some kids with dyslexia write letters backwards
+     and some don't") as a fact for index.html:47?
 - [ ] Batch 2: ADHD simulation and reflection (simulations.html:41–45,
   sim-adhd.html:60, reflection-adhd.html:28, index.html:47 and :59). Save
   [6], [51], [55], [58], [60], [64], [65], [66] (all load) and re-check A4,

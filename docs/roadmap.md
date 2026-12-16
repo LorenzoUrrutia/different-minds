@@ -7,16 +7,16 @@ Work top to bottom, one item at a time. Mark items [x] when done, with the commi
 - [x] Hooks and permissions: block push, delete and test-expectation changes without approval (08d7503, 198e77b; npm test hook tested December 9, 2026: exit 0 when tests pass, exit 2 when one fails)
 - [ ] Later: update macOS, then brew install poppler and switch tools/pdf-to-text to pdftotext.
 
-## Phase 2: Fact audit of every page
+## Phase 2: Fact audit of every page (done December 16, 2026)
 For each page: list every factual claim, check whether it matches a checked fact in docs/facts.md, and plan research batches in docs/audit-plan.md. Nothing is removed until research is done.
 - [x] ADHD facts and pages (adhd, adhd-eval, adhd type pages, executive-function)
 - [x] Dyslexia facts and pages (dyslexia, dyslexia-eval, dyslexia-spectrum)
 - [x] Dyscalculia facts and pages (dyscalculia, dyscalculia-eval, dyscalculia-symptoms)
 - [x] Shared facts (S1–S5 and the open questions; batches 4000c99, 9bf5fbc, fd51c00, 159fbcb, 071115c, dc96282, 8509d04, c0be2dd, 6ba108f)
 - [x] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences (batches 1–4 in docs/audit-plan.md; last commits 9e74680, 7b9d904, d8d6994)
-- [ ] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia (docs/audit-plan.md batches 2–4 done December 16, 2026; open: batch 1, dyslexia simulation framing and research for the decoding mode)
-- [ ] Reflection pages: reflection-adhd, reflection-dyslexia (reflection-adhd done in batch 2; reflection-dyslexia is in open batch 1)
-- [ ] Home page: index (batch 4 done December 16, 2026; index.html:63 "neurological roots" is in open batch 1)
+- [x] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia (docs/audit-plan.md, simulations audit batches 1–4; December 15–16, 2026)
+- [x] Reflection pages: reflection-adhd, reflection-dyslexia (docs/audit-plan.md, simulations audit batches 1–4; December 15–16, 2026)
+- [x] Home page: index (docs/audit-plan.md, simulations audit batches 1–4; December 15–16, 2026)
 
 ## Phase 3: Rebuild pages from checked facts
 - [ ] Design: choose a visual direction and write it into the design-review skill
@@ -31,6 +31,8 @@ For each page: list every factual claim, check whether it matches a checked fact
   - Never push from a worker; the push hook and permission rules still apply.
 - [ ] Required fix: rebuild the dyslexia simulation as a decoding mode (slow, effortful reading with an unfamiliar letter-sound system), built from checked facts (D49, D63–D65). Moved from Phase 6 on December 16, 2026 (Lorenzo): the current visual-instability and b/d p/q swap version shows what checked facts call a misconception (dyslexia is not a vision problem; "reads backwards" is a myth). Design it with Lorenzo first; don't build until then. Replace the Harry Potter, The House on Mango Street and Beloved passages with original or public-domain text.
 - [ ] Update pages from checked facts: ADHD first, check the result, fix the skill if needed, then the rest
+  - Apply the page notes in the "Then" list of docs/audit-plan.md (added December 16, 2026).
+- [ ] Rewrite the home page, simulations page and reflection pages to their decisions (docs/audit-plan.md, "Simulations, reflections and the home page" > Decided, and the batch decisions under Batches). Added December 16, 2026.
 
 ## Phase 4: Ship
 - [ ] ship-check skill: final review before every push
