@@ -954,6 +954,35 @@ the next batch. Nothing on the pages changes.
 - [ ] Batch 4: home page framing (index.html:41, :42, :47, :107 and the
   site title). /research-facts for "learning disabilities affect millions"
   (a preferred source for a US count) or drop it. Waits on decision 2.
+  Done December 16, 2026. Saved by plain download: [111] NCES Digest
+  2023, Table 204.30, and [112] NICHD, About Learning Disabilities (last
+  reviewed 2018). New facts S11 (about 2.4 million children and young
+  people aged 3–21 in the 50 states and DC were served under IDEA, Part B,
+  for a specific learning disability in 2022–23; 32.0% of all served; a
+  number equal to 4.9% of public school enrollment) and S12 (NICHD: it is
+  hard to estimate how many people have learning disabilities): 1
+  confirmed (S12), 1 corrected (S11: scope is children served under IDEA,
+  not "public school students"; children served for more than one
+  disability are counted under "multiple disabilities"). Drafted as S10
+  and S11, renumbered because S10 was taken.
+  Page notes for the rebuild:
+  - index.html:47 "Learning disabilities affect millions of people": no
+    preferred source supports it as written (S11 is a narrower count; S12
+    says a count of all people is hard to make). Per decision 6 it is cut.
+    Option for Lorenzo: replace it with S11's number and its full scope.
+  - Site title "Understanding Learning Disabilities" is in the <title> of
+    14 pages and in index.html:27; it becomes "learning differences"
+    (decision 2). Other "learning disability" uses (for example on
+    dysgraphia.html) are checked one by one, not replaced wholesale.
+  - index.html:41: "three commonly misunderstood learning disabilities:
+    ADHD, Dyslexia, and Dyscalculia" is reworded (decision 2); "commonly
+    misunderstood" has no source.
+  - index.html:42 "experience what it's like to navigate the world with a
+    learning disability" and :107 "simulate what it's like ... with each
+    condition": say the simulations are approximations (CLAUDE.md), name
+    the three conditions they cover, and drop figurative "navigate".
+  - Don't set S11 beside the prevalence facts D5, C2 or S4; they measure
+    different things.
 
 ### Open for Lorenzo
 1. The dyslexia simulation shows visual instability and mirror-letter
