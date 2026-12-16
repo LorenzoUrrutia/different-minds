@@ -1146,7 +1146,7 @@ For dyscalculia-symptoms.html and dyscalculia.html:45. Related checked facts: C1
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| C27 | Understood says signs of dyscalculia aren't always easy to spot. All kids have trouble with math from time to time, but kids with dyscalculia struggle a lot more than other kids the same age. Dyscalculia isn't the same as math anxiety, but kids with dyscalculia often have strong emotions around math. | [94] |
+| C27 | Understood says signs of dyscalculia aren't always easy to spot. All kids have trouble with math from time to time, but kids with dyscalculia struggle a lot more than other kids the same age. Dyscalculia isn't the same as math anxiety, but kids with dyscalculia often have strong emotions around math. They might get upset or frustrated when playing board games, for example. | [94] |
 | C28 | Understood says common signs of dyscalculia include trouble with: grasping the meaning of quantities or ideas like biggest vs. smallest; understanding that the numeral 5, the word five and five items all mean the same thing; remembering math facts, like times tables; counting money or making change; estimating time; judging speed or distance; understanding the logic behind math; and holding numbers in their head while solving problems. | [91] |
 | C29 | Possible signs in preschool, from Understood's checklist: trouble learning to count, skipping over numbers long after other kids the same age can remember numbers in the right order; not seeming to understand what counting means (when asked for five blocks, handing over a large group of blocks instead of counting them out); trouble recognizing patterns, like smallest to largest; trouble understanding number symbols, like connecting “7” and the word seven; and trouble connecting a number to a group of objects, like knowing that “3” goes with three cookies. | [94] |
 | C30 | Possible signs in grade school, from Understood's checklist: trouble learning and recalling basic math facts, like 2 + 4 = 6; still using fingers to count instead of more advanced strategies, like mental math; trouble identifying math signs like + and − and using them the right way; a tough time understanding math phrases like greater than and less than; and trouble with place value, often putting numbers in the wrong column. | [94] |
@@ -1324,6 +1324,35 @@ Results: 13 confirmed, 1 corrected (C1), 0 not confirmed. Each was checked word 
 - simulations.html:73 "the same hesitation many people with dyscalculia experience every day": no fact supports "hesitation", "many" or "every day". Closest in a saved copy, not recorded: [21] line 218, "They need much more time than persons without dyscalculia to solve problems" (group-level; Lorenzo to decide if it should be drafted as a fact).
 - sim :38 "And unlike you, they cannot reset and try again with a clear head" and "constant numerical confusion builds into something heavier": no source.
 - Sources: all citations right ([21] for C1 and part of C35; [23] C5; [88] C9; [91] C10–C12, C28, C33, C35, C38; [94] C27, C30–C32).
+
+
+### Dyscalculia: board games and time to solve problems (December 16, 2026; checked against sources December 16, 2026: 1 confirmed, 1 corrected, 0 not confirmed)
+
+Lorenzo's batch 3 decisions (December 16, 2026), for sim-dyscalculia.html and simulations.html:73 ("hesitation"). Drafted from saved copies: [94] docs/sources/Understood-signs-of-dyscalculia-at-different-ages.txt (plain download, December 10, 2026) and [21] docs/sources/Haberstroh-2019-dyscalculia-PMC6440373-browser.txt (browser copy, December 10, 2026).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| C27 (added sentence) | C27 now ends: "They might get upset or frustrated when playing board games, for example." | [94] |
+| C47 | A 2019 summary of the German clinical guideline says people with dyscalculia have major difficulties in all areas of arithmetic and in processing numbers and quantities, and that they need much more time than people without dyscalculia to solve math problems. This describes the group, not every person. | [21] |
+
+Source sentences:
+- C27 [94]: "Dyscalculia isn’t the same as math anxiety. But kids with dyscalculia often have strong emotions around math. They might get upset or frustrated when playing board games, for example."
+- C47 [21], "Manifestations and diagnosis": "Persons with dyscalculia have major difficulties in all areas of arithmetic (basic arithmetic operations, fact retrieval, word problems) (table 1) and in the processing of numbers and quantities. They need much more time than persons without dyscalculia to solve problems."
+
+Notes for the check:
+- C47: on the page, credit it as "a 2019 summary of the German clinical guideline" (Lorenzo). The paragraph points to Table 1, a meta-analysis comparing persons with and without dyscalculia, so it's a group-level finding; check whether Table 1 includes a time or speed measure and, if so, its effect size.
+- C47 overlaps C1 ("marked, persistent problems with basic arithmetic") and C35 (visuospatial working memory, inhibition; the next sentence in [21]). C47 adds only the time finding and the "all areas of arithmetic" wording.
+- C47 supports "people with dyscalculia need much more time to solve math problems" (fact-check: "math" added), not "hesitation" as a feeling.
+
+Gaps: none.
+
+Notes from the fact-check (December 16, 2026):
+- C27 (added sentence) confirmed ([94] saved copy line 13, word for word: "They might get upset or frustrated when playing board games, for example."). It follows "kids with dyscalculia often have strong emotions around math" in the same paragraph, so it belongs with that sentence. Hedge is "might"; scope is kids. Fits C31 ("avoiding ... games that involve math"); no conflict.
+- C47 corrected: "to solve problems" changed to "to solve math problems". In [21] (line 218) the sentence sits in a paragraph about arithmetic, and the time evidence in Table 1 is for math tasks only. Table 1 (line 220–242, meta-analysis, persons with vs. without dyscalculia, Hedges' g; "Response time" = "time needed for problem-solving"): Mathematics 0.84 (SE 0.21); basic arithmetic operations (math facts fluency) 0.84 (SE 0.15); numerical and quantitative processing 0.64 (SE 0.16). The non-math "Processing speed" row has a response-time effect of only 0.28 (SE 0.27), so the source does not support slower problem-solving in general.
+- C47 quotes match [21] line 218 word for word: "major difficulties in all areas of arithmetic (basic arithmetic operations, fact retrieval, word problems) (table 1) and in the processing of numbers and quantities. They need much more time than persons without dyscalculia to solve problems." "Major difficulties" and "much more time" are the article's own words, not stronger. The article cites Table 1 (its own guideline meta-analysis), not a single outside study; the time sentence has no separate citation.
+- C47 scope: group-level, from the meta-analysis comparing groups ("This describes the group, not every person" is our gloss, which Table 1's design supports; the article itself does not say it). "Persons" covers children, adolescents and adults.
+- C47 credit "a 2019 summary of the German clinical guideline" is fair: Dtsch Arztebl Int 2019;116(7):107–114 (line 8), presenting "the world's first evidence- and consensus-based S3 guideline on the diagnosis and treatment of dyscalculia" (AWMF No. 028-046) from 20 societies (line 66).
+- C47 overlaps C1 and C35 without conflict. The saved copy's run-together text ("dyscalculia(the analysis", "performanceby onself") is in the Table 1 caption and a row label, not in quoted text.
 
 
 ## Other learning differences

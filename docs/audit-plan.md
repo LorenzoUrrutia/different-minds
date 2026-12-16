@@ -876,7 +876,7 @@ the next batch. Nothing on the pages changes.
      item): a 2019 study using newer tests found it in most of the children
      with ADHD it looked at. If the 89% figure is ever used, it names one
      study of 55 children and the authors' "if replicated".
-- [ ] Batch 3: dyscalculia simulation and reflection (simulations.html:73–77,
+- [x] Batch 3: dyscalculia simulation and reflection (simulations.html:73–77,
   sim-dyscalculia.html:38, index.html:75). C5, C10–C12, C35 have saved
   copies. [23] blocks plain requests; only the pasted abstract is saved,
   so read the article in Chrome if C5's detail is needed. /research-facts
@@ -929,6 +929,28 @@ the next batch. Nothing on the pages changes.
   problems" as a fact, the nearest support for "hesitation"? (3) keep the
   C1 citation change? (4) most of sim-dyscalculia.html:38 and
   simulations.html:73 gets rewritten to the facts' strength or cut.
+  Decided (Lorenzo, December 16, 2026):
+  1. C27 gets the rest of [94]'s sentence ("They might get upset or
+     frustrated when playing board games, for example"), through the
+     fact-checker.
+  2. [21]'s "They need much more time than persons without dyscalculia to
+     solve problems" drafted as C47, credited on the page to "a 2019
+     summary of the German clinical guideline", through the fact-checker.
+  3. C1 keeps the study names (pages still credit [21]). When Lorenzo says
+     not to change a fact, nobody changes it; problems are reported.
+  4. Rebuild notes for sim-dyscalculia.html:38 and simulations.html:73:
+     keep the check-splitting example at C33's strength ("may");
+     embarrassment credited to Ansari (C44); avoidance at C31/C44/C46's
+     strength. Cut "anxiety around anything involving numbers" (conflicts
+     with C5, C27), "fear of looking incompetent" and every "every". Never
+     merge dyscalculia with math anxiety. Tags: cut "Number instability";
+     keep "Quantity sense" (C10, C28) and "Symbol confusion" only as
+     trouble identifying signs like + and −. index.html:75: cut "that most
+     people take for granted".
+     Flag (Claude, December 16, 2026): C33 lists "figuring out tips", not
+     splitting a check; no source read says "split the check". Waiting on
+     Lorenzo: use "figuring out a tip" at C33's strength, or find a source
+     for splitting a check.
 - [ ] Batch 4: home page framing (index.html:41, :42, :47, :107 and the
   site title). /research-facts for "learning disabilities affect millions"
   (a preferred source for a US count) or drop it. Waits on decision 2.
