@@ -599,9 +599,14 @@ on the pages changes.
   the "If they can say it" card uses G40 ([26]) and G41 ([110], as one of
   NICHD's listed signs); the "laptop" card uses G11 and G13r; sources [28],
   [30], [32] come off the page.
-- [ ] Batch 2: dysgraphia causes and diagnosis, G16–G39 ([26], [46], [47],
+- [x] Batch 2: dysgraphia causes and diagnosis, G16–G39 ([26], [46], [47],
   [48]). Re-check against saved copies; G19–G25 stay labeled as written
   expression disorder.
+  Checked December 15, 2026 against saved copies: 20 confirmed, 3 corrected
+  (G26: children and teens, ages 3–21; G27: "may" result in referral; G39:
+  assessment tools for diagnosing dysgraphia). The page doesn't use G26, G27
+  or G39 yet. Conflicts listed for Lorenzo in facts.md (motor vs orthographic
+  coding, already decided December 8; G34 vs G3; how strongly it co-occurs).
 - [ ] Batch 3: speech and language, L1–L12 ([34], [36]) and L6 ([35]
   through the browser). Record the study names for L5 and L7.
 - [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with

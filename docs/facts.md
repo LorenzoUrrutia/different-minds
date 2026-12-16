@@ -1324,8 +1324,8 @@ Scope warning: [46] is about written language disorders in general, and its fact
 | ID | Fact | Source |
 | --- | --- | --- |
 | G21 | Dysgraphia often occurs along with ADHD and other learning differences, such as dyslexia, written expression disorder and expressive language disorder. Because of this, Understood says it's important for kids to have a full evaluation at school to see if something else is going on. These school evaluations are free. | [26] |
-| G26 | Speech-language pathologists have a direct role in diagnosing reading and writing disorders. A screening can show that someone may need a full assessment, but a screening does not give a diagnosis. | [46] |
-| G27 | If handwriting observed during a screening suggests possible motor or motor-programming problems, ASHA lists referral for assessment by a physical therapist and/or an occupational therapist as a screening outcome. | [46] |
+| G26 | Speech-language pathologists have a direct role in diagnosing reading and writing disorders. A screening can show that a child or teen may need a full assessment, but a screening does not give a diagnosis. | [46] |
+| G27 | If handwriting observed during a screening of written language skills suggests possible motor or motor-programming problems, ASHA lists referral for assessment by a physical therapist and/or an occupational therapist as a possible screening outcome. | [46] |
 
 #### Related: written expression disorder
 
@@ -1380,7 +1380,7 @@ Version check: [48] is newer than the December 2008 fact sheet [25]. [48] shows 
 | G36 | Many schools offer students with dysgraphia accommodations in testing and teaching. The IDA says these students also need ongoing, explicit teaching in handwriting, spelling and composition. | [48] |
 | G37 | Federal law names written expression as an area a learning disability can affect, but it doesn't clearly identify the handwriting and spelling problems behind dysgraphia. Some tests of written expression aren't scored for handwriting or spelling, which masks the nature of the disability in dysgraphia. A student's content or ideas may not be impaired. | [48] |
 | G38 | The IDA says teachers mistakenly assume that if a student is bright and can't write, it's because the student isn't trying. | [48] |
-| G39 | There are research-supported tools for assessing the handwriting problems in dysgraphia. The IDA says a thorough assessment of handwriting and related skills is important, to plan specialized teaching in all weak skills that may be interfering with the student's learning of written language. | [48] |
+| G39 | There are research-supported assessment tools for diagnosing dysgraphia. The IDA says a thorough assessment of handwriting and related skills is important, to plan specialized teaching in all weak skills that may be interfering with the student's learning of written language. | [48] |
 
 Not used from [48]:
 - Stimulant medication for children with dysgraphia and ADHD (medication is on the "Claims to avoid" list).
@@ -1491,6 +1491,72 @@ Checked December 15, 2026 by the fact-checker against the saved copies [26] and 
 
 Conflict for Lorenzo (not resolved here):
 - G41 ([110], NICHD, last reviewed 2018, citing a 2017 Understood page) vs G2 ([26], Understood, published 2019): NICHD lists "Trouble writing down ideas" (and "Trouble writing down thoughts in a logical sequence") as signs of dysgraphia. [26] says "Trouble expressing your thoughts in writing isn't formally recognized as part of dysgraphia." Different organizations, so the newer-version rule doesn't apply directly. On the myth card, G41's sign should be presented as NICHD's list, not as a definition of dysgraphia.
+
+### Dysgraphia re-audit batch 2: G16–G39 (December 15, 2026; checked against sources December 15, 2026)
+
+Re-audit of the December 8 facts on causes and diagnosis against saved copies in docs/sources/:
+- [26] Understood-what-is-dysgraphia.txt
+- [46] ASHA-written-language-disorders.txt (saved December 15, 2026)
+- [47] Understood-what-is-written-expression-disorder.txt (saved December 15, 2026)
+- [48] IDA-Understanding-Dysgraphia-browser.txt (browser excerpts, saved December 12, 2026)
+
+On December 8 these were checked against the live pages and Lorenzo's paste of [48], not against saved copies. G28 stays not used (no prevalence numbers for this topic). G19 and G22–G25 stay labeled as written expression disorder.
+
+| ID | Where to look in the saved copy | Source |
+| --- | --- | --- |
+| G16 | "people use fine motor skills for holding writing tools. They use gross motor skills for holding their arm in the right position. And they use motor planning for forming and spacing letters." / "Having trouble with motor skills has a direct effect on transcription." | [26] |
+| G17 | "Kids who have these challenges may be diagnosed with developmental coordination disorder (DCD). You may also hear the term dyspraxia." | [26] |
+| G18 | "Developmental handwriting difficulties are associated with deficits in orthographic coding ... (McCloskey & Rapp, 2017)." / "Handwriting is not only a motor skill; it is also a written language skill" | [46] |
+| G20 | "A written language disorder may occur in the presence of other conditions, such as the following:" and the six-item list. | [46] |
+| G21 | "Dysgraphia often occurs along with ADHD and learning differences. These include dyslexia, written expression disorder, and expressive language disorder. So, it's important for kids to have a full evaluation at school to see if something else is going on. These evaluations are free." | [26] |
+| G26 | "Speech-language pathologists (SLPs) play a critical and direct role ... in the diagnosis, assessment, and treatment of written language disorders" / "Screening indicates the potential need for further assessment but does not result in a diagnosis." | [46] |
+| G27 | "referral for assessments by a physical therapist and/or an occupational therapist if observations of handwriting during screening suggest possible motor or motor programming problems" | [46] |
+| G19 | "Written expression disorder is caused by differences in the brain." / "Many people with written expression disorder also have other forms of neurodivergence, like dyslexia or ADHD." | [47] |
+| G22 | "The formal diagnosis is "specific learning disorder with impairment in writing."" / "The only way to know if someone has written expression challenges is to have a full evaluation." | [47] |
+| G23 | "Evaluators use a series of tests to look at writing skills. They also test for strengths and challenges in other areas." and the list of four professionals. | [47] |
+| G24 | "People can be tested for writing challenges at any age. ... Adults typically have them done privately. The tests are different for kids and adults." / "Certain professionals do private evaluations. But they can be very costly." | [47] |
+| G25 | "Parents can request that the school evaluate their child. School evaluations are free." | [47] |
+| G29–G39 | The IDA sentences on definition, causes, co-occurrence, why diagnosis matters (including accommodations), reversals, public schools, research-supported assessment tools and the summary. | [48] |
+
+Notes for the check:
+- G16 leaves out gross motor skills (holding the arm), which [26] also names. Leaving it out doesn't change the meaning.
+- G26: [46] says SLPs play "a critical and direct role", and it covers written language disorders "including dyslexia". G26 says "reading and writing disorders". [46] defines written language disorders as "disorders of reading and writing" and lists "Diagnosing disorders of reading and writing—including dyslexia" as an SLP role. Its scope is children aged 3–21.
+- G24: [47] says "typically", and G24 says "usually".
+- [47]'s prevalence: the article text says "between 8 and 15 percent"; a blurb on the same page (outside the main text, so not in the saved copy) still says "as many as 1 in 6". The "not used" note above stands. (Fact-check: the "1 in 6" blurb can't be checked against the saved copy.)
+- [48]: the saved copy is excerpts. If a G29–G39 sentence isn't in it, say so; don't confirm it from the December 8 paste.
+
+#### Notes from the fact-check
+
+Checked December 15, 2026 by the fact-checker against the saved copies [26], [46], [47] and [48] in docs/sources/. No web fetching. 23 facts checked (G16, G17, G18, G20, G21, G26, G27, G19, G22, G23, G24, G25, G29–G39; G28 stays not used): 20 confirmed, 3 corrected, 0 not confirmed. Every [48] sentence that G29–G39 rest on is in the saved excerpts, so none is marked "not re-checked". The corrected wording is in the tables above.
+
+Corrected:
+- G26: "someone may need a full assessment" changed to "a child or teen". [46]'s scope is "preschool and school-age children (3–21 years old)".
+- G27: "as a screening outcome" changed to "as a possible screening outcome" ([46]: "Screening may result in"), and "a screening" changed to "a screening of written language skills" so the fact names what the screening is for ([46]: "Screening of written language skills is conducted if a reading or writing disorder is suspected").
+- G39: "research-supported tools for assessing the handwriting problems in dysgraphia" changed to "research-supported assessment tools for diagnosing dysgraphia". The saved copy has only the question "Are there research-supported assessment tools for diagnosing dysgraphia?" and "Yes."; the tool list isn't saved, so the narrower wording couldn't be checked.
+
+Confirmed with notes:
+- G16: [26] says "these challenges"/"motor skills" in general (fine motor, gross motor, motor planning). G16 names two of the three; the meaning holds.
+- G18: [46] says "developmental handwriting difficulties", not dysgraphia. The cited study's title is "Developmental dysgraphia", but [46]'s own text doesn't use the word, so G18 must not say dysgraphia.
+- G20: [46] says "such as the following", so the list isn't complete. "ASHA lists" says no more.
+- G24: [47] adds right after "they can be very costly": "In some cases, there are ways to get private evaluations for free or at a low cost." G24 says "can be", so it's accurate, but the page could add this.
+- G32: "described earlier" in [48] points to the teaching activities, which aren't in the saved copy. The sentence itself is.
+- G33: [48] writes "selective language impairment, SLI" (not "specific"). G33 says only "SLI", which is safe.
+
+Other checks:
+- "Where to look" column: every quote matches the saved copies. The G29–G39 row listed "sections" including "accommodations", but [48] has no accommodations section (that sentence is under "Why is diagnosis ... important?") and the row left out the assessment-tools question that G39 rests on. Fixed.
+- Notes for the check: the G16, G24 and [48] notes match the saved copies. The G26 note was right; the SLP-role sentence and the 3–21 age scope were added. The [47] "1 in 6" blurb is outside the saved copy and couldn't be checked; marked.
+- Sources [46] and [47]: URLs and dates match the header lines. [46]: "(n.d.)" matches ASHA's suggested citation; McCloskey & Rapp (2017) and Katusic et al. (2009) are in its reference list. [47]: Gail Belsky, Karen Wilson, PhD, published January 31, 2020, modified January 12, 2024 all match. [47]'s saved copy has no title line, so its title couldn't be checked against the copy (the URL slug fits).
+- Outside this batch, not re-checked: the "Not used from [48]" note that the tool editions are from 2007 can't be checked, because the tool list isn't in the saved copy.
+
+Scope flags (labels unchanged):
+- G20 ([46], written language disorders) sits in the dysgraphia "Causes" table, but it is about co-occurring conditions, not causes. Its label is right; on the site, keep it clearly as ASHA on written language disorders.
+- G18, G26 and G27 ([46]) sit in the dysgraphia tables. G18 is about "developmental handwriting difficulties", G26 about "reading and writing disorders" (ASHA's own term for written language disorders), and G27 now names the written language screening. None says dysgraphia; keep it that way.
+- G24 says only "writing challenges" (as [47] does). It's in the labeled written expression part, but on its own it could be read as about dysgraphia. Keep it inside the labeled written expression part.
+
+Conflicts for Lorenzo (not resolved here):
+- Causes, motor vs orthographic: G30/G31 ([48]: orthographic coding; children with dysgraphia "do not have primary developmental motor disorder") and G18 ([46]: handwriting difficulties associated with orthographic coding; "not only a motor skill") vs G4/G16/G17 ([26]: "often caused by trouble with motor skills"; may be diagnosed with DCD). Already decided December 8 (present both views); listed again because the saved copies confirm both sides.
+- G34 ([48]: "dysgraphia is a specific learning disability that can be diagnosed and treated") vs G3 ([26]: "Dysgraphia is no longer an official diagnosis in the DSM"). Not a direct contradiction (G3 also says it falls under "specific learning disorder"), but "can be diagnosed" could be read against "no longer an official diagnosis".
+- Strength of co-occurrence: G34 ([48]: children with dysgraphia "usually have other problems such as difficulty with written expression") vs G10/G21 ([26]: dysgraphia "often occurs along with" written expression disorder and others) vs G33 ([48]: "may occur alone or with dyslexia..."). "Usually" is stronger than "often", and G33 is weaker.
 
 ### Speech and language disorders
 
@@ -1700,8 +1766,8 @@ Checked but not cited
 
 Links added and articles read December 8, 2026.
 
-46. ASHA Practice Portal, Written Language Disorders (n.d.). https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/ (Fact-checked December 8, 2026: the passages for G18, G20, G26, G27 and G28 were found on the page, including the Roles and Responsibilities and Assessment > Screening sections, and McCloskey & Rapp 2017 and Katusic et al. 2009 are in the reference list. The rest of the Assessment section wasn't checked line by line.)
-47. Understood, What is written expression disorder? Gail Belsky, reviewed by Karen Wilson, PhD; updated January 12, 2024. https://www.understood.org/en/articles/what-is-written-expression-disorder
+46. ASHA Practice Portal, Written Language Disorders (n.d.). https://www.asha.org/practice-portal/clinical-topics/written-language-disorders/ (Fact-checked December 8, 2026: the passages for G18, G20, G26, G27 and G28 were found on the page, including the Roles and Responsibilities and Assessment > Screening sections, and McCloskey & Rapp 2017 and Katusic et al. 2009 are in the reference list. The rest of the Assessment section wasn't checked line by line.) Saved copy: docs/sources/ASHA-written-language-disorders.txt, December 15, 2026.
+47. Understood, What is written expression disorder? Gail Belsky, reviewed by Karen Wilson, PhD; updated January 12, 2024. https://www.understood.org/en/articles/what-is-written-expression-disorder (Published January 31, 2020 (page data). Saved copy: docs/sources/Understood-what-is-written-expression-disorder.txt, December 15, 2026.)
 
 48. International Dyslexia Association, Understanding Dysgraphia (current web version; no date shown, references up to 2011). https://dyslexiaida.org/understanding-dysgraphia/ The site blocks automated access, so Lorenzo opened the page in his browser and pasted the text on December 8, 2026. Lorenzo confirmed this is the URL he copied. (Fact-checked December 8, 2026 against Lorenzo's paste; re-checked December 12, 2026 against a saved browser copy of excerpts, docs/sources/IDA-Understanding-Dysgraphia-browser.txt. Plain requests still return 403.)
 
