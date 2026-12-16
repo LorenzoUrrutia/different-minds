@@ -13,7 +13,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [x] Dyslexia facts and pages (dyslexia, dyslexia-eval, dyslexia-spectrum)
 - [x] Dyscalculia facts and pages (dyscalculia, dyscalculia-eval, dyscalculia-symptoms)
 - [x] Shared facts (S1–S5 and the open questions; batches 4000c99, 9bf5fbc, fd51c00, 159fbcb, 071115c, dc96282, 8509d04, c0be2dd, 6ba108f)
-- [ ] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences
+- [x] Re-audit with the current fact-checker: dysgraphia, speech-language, processing-speed, other-learning-differences (batches 1–4 in docs/audit-plan.md; last commits 9e74680, 7b9d904, d8d6994)
 - [ ] Simulation pages: simulations, sim-adhd, sim-dyslexia, sim-dyscalculia
 - [ ] Reflection pages: reflection-adhd, reflection-dyslexia
 - [ ] Home page: index
@@ -29,6 +29,7 @@ For each page: list every factual claim, check whether it matches a checked fact
   - The lead runs design-review, accessibility-review and npm test on every page before anything is committed. Lorenzo reviews before commit, as usual.
   - Watch usage: each worker uses its own share of the limit. Record how fast it used the limit, what broke, and whether it was worth it, then decide whether to use teams for the rest of Phase 3.
   - Never push from a worker; the push hook and permission rules still apply.
+- [ ] Required fix: rebuild the dyslexia simulation as a decoding mode (slow, effortful reading with an unfamiliar letter-sound system), built from checked facts (D49, D63–D65). Moved from Phase 6 on December 16, 2026 (Lorenzo): the current visual-instability and b/d p/q swap version shows what checked facts call a misconception (dyslexia is not a vision problem; "reads backwards" is a myth). Design it with Lorenzo first; don't build until then. Replace the Harry Potter, The House on Mango Street and Beloved passages with original or public-domain text.
 - [ ] Update pages from checked facts: ADHD first, check the result, fix the skill if needed, then the rest
 
 ## Phase 4: Ship
@@ -46,4 +47,4 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Class discussion simulation (processing speed, language), with an add-simulation skill
 - [ ] Dysgraphia handwriting simulation
 - [ ] Look for independent research (not advocacy) on whether structured literacy helps all readers.
-- [ ] Older simulation improvements: shared baseline and results flow, ADHD answer checking, dyslexia decoding mode, dyscalculia everyday tasks and reflection page, consistent intensity names, redesigned reflections
+- [ ] Older simulation improvements: shared baseline and results flow, ADHD answer checking, dyscalculia everyday tasks and reflection page, consistent intensity names, redesigned reflections

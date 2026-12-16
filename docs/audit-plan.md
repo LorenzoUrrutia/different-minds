@@ -867,6 +867,26 @@ the next batch. Nothing on the pages changes.
 5. reflection-adhd.html and reflection-dyslexia.html repeat the reflection
    on the simulation pages at greater length. Which one stays?
 
+### Decided (Lorenzo, December 16, 2026)
+1. Dyslexia simulation: rebuild it around decoding (slow, effortful reading
+   with an unfamiliar letter-sound system), built from checked facts (D49,
+   D63–D65). The visual-instability and b/d p/q swap version goes. Moved
+   to Phase 3 of docs/roadmap.md as a required fix. Design it with Lorenzo
+   first; not built yet. Batch 1 still records the page notes; its
+   /research-facts step serves the new design.
+2. "Learning disabilities" becomes "learning differences" in the site title
+   and index.html:41 when the pages are rebuilt. CLAUDE.md (Writing for the
+   site) now says: never call ADHD a learning disability.
+3. Reflection pages keep their "imagine" paragraphs, rewritten at group
+   level (e.g. "some days", "it can last into adulthood"), with every claim
+   matched to a checked fact.
+4. The Harry Potter, The House on Mango Street and Beloved passages are
+   replaced with original or public-domain text in the rebuild.
+5. Each simulation page keeps a short reflection that links to the full
+   reflection page. The full version lives only on the reflection page.
+6. "Learning disabilities affect millions" (index.html:47): batch 4 looks
+   for a preferred source; if none, it's cut.
+
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.

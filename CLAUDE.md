@@ -10,6 +10,7 @@ or an unapproved quote does more damage than a missing feature.
   Plain language, short sentences, define terms the first time.
 - Respectful and strengths-based, never pitying. Say "students with dyslexia",
   not "dyslexics" or "sufferers".
+- Never call ADHD a learning disability.
 - Simulations are approximations. Every simulation page says so.
 
 ## Writing style (no AI-sounding text)
