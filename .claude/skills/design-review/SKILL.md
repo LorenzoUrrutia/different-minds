@@ -17,6 +17,10 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - Numbered markers (01/02/03) unless the content is truly a sequence.
 - Fade-in-on-scroll sections and hover-lift on every card.
 - Near-black `#111` instead of real black; monospace for small labels.
+- Tailwind default colors (for example `#7c3aed`, violet-600) and a set of equally bright rainbow shades, one per topic.
+- Clip-art illustration formula: the same thick black outline and flat fill on everything, objects in white circle badges, very literal objects.
+- Thick black outlines on buttons, cards and sections; pill-shaped buttons and chips everywhere.
+- The default hero: headline on the left, illustration on the right, two pill buttons underneath; a row of pill chips as "on this page" links.
 
 ## 2. Principles
 - Design choices come from the subject: learning differences, reading, attention, numbers, students, teachers, parents and classmates.
