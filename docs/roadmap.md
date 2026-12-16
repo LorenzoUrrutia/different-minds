@@ -22,6 +22,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Design: choose a visual direction and write it into the design-review skill
 - [ ] Build the topic-page skill
 - [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
+  - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
   - Only after the topic-page skill exists and every fact for the pages is checked. Workers rewrite pages from checked facts; they never research or add facts.
   - Before enabling, check the current Claude Code docs for how agent teams are turned on and how they work (the feature was experimental; don't rely on old blog posts).
   - Start small: one lead and 2–3 workers, one page each (e.g. dysgraphia, speech-language, processing speed). Each worker follows the topic-page skill and CLAUDE.md.
