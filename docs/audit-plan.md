@@ -687,6 +687,186 @@ on the pages changes.
   Update December 15, 2026: [35] was read in Chrome and L6 confirmed, so
   that condition is met; :57 can keep L6 when the pages are rebuilt.
 
+## Simulations, reflections and the home page
+
+Planned December 15, 2026 (plan only; nothing checked yet). Pages:
+index.html, simulations.html, sim-adhd.html, sim-dyslexia.html,
+sim-dyscalculia.html, reflection-adhd.html, reflection-dyslexia.html. None
+of them cites a source. The simulation scripts (js/sim-*.js) hold task text
+(word problems, notifications, book passages), not claims, so they aren't
+listed claim by claim.
+
+### Facts and their sources
+Access checked December 15, 2026 with a plain request (no browser
+identity). "Loads" means HTTP 200 with no bot-check text.
+| Facts used below | Source | Access | Saved copy |
+| --- | --- | --- | --- |
+| D55 | [9] IDA Dyslexia Basics (Reading Rockets) | Loads | Yes |
+| D63 | [82] Understood, 7 common myths about dyslexia | Loads | Yes |
+| D64 | [83] Understood, vision therapy and dyslexia | Loads | Yes |
+| D65 | [84] HealthyChildren.org (AAP) | Loads | Yes |
+| D45 | [76] NICHD, What are reading disorders? | Loads | Yes |
+| D49 | [1b] Catts et al. 2026, Annals of Dyslexia | Loads | Yes |
+| D69, D11 | [1c] IDA, explanation of the 2025 definition; [1] IDA definition | 403 (both) | Yes |
+| A4 | [6] CDC MMWR 73(40), adults | Loads | No |
+| A29, A31 | [50] CDC About ADHD; [51] NIMH ADHD | Loads | No |
+| A34 | [55] NIMH, What You Need to Know | Loads | No |
+| A46 | [60] Understood, hyperfocus | Loads | No |
+| A47 | [58] Understood, ADHD myths | Loads | No |
+| A57, A59 | [64], [65] Understood, executive function | Loads | No |
+| A62 | [66] Kofler et al. 2019 (PMC) | Loads (article text, no check page) | No |
+| C10, C11, C12, C35 | [91] Understood, What is dyscalculia? | Loads | Yes |
+| C35 | [21] Haberstroh & Schulte-Körne 2019 (PMC) | Loads (article text) | Yes |
+| C5 | [23] Devine et al. 2018 (core.ac.uk PDF) | 403 with bot-check text | Abstract pasted by Lorenzo |
+
+### Page claims
+Key as in the other topics: Matches, Partly, Conflicts, None.
+
+index.html
+- :28 "built to build empathy": not a factual claim.
+- :41 "three commonly misunderstood learning disabilities: ADHD, Dyslexia,
+  and Dyscalculia": Conflicts for ADHD. A29 calls ADHD a neurodevelopmental
+  disorder; A31 says it often co-occurs with learning disorders. "Commonly
+  misunderstood": None. The site title "Understanding Learning
+  Disabilities" (every page) has the same problem.
+- :42 "help people experience what it's like to navigate the world with a
+  learning disability": None, and against CLAUDE.md (simulations are
+  approximations). Also uses "navigate" figuratively.
+- :47 "Learning disabilities affect millions of people": None (A4 is US
+  adults with ADHD only). "Assuming someone with ADHD is just 'not trying'"
+  as a misconception: Matches (A47). "Dyslexia means reversed letters" as a
+  misconception: Partly (D55 is about "read backwards"; G32 is dysgraphia).
+- :48 "myth-busting quizzes": not a factual claim.
+- :59 ADHD "three types", "attention, impulse control, and daily life":
+  Partly (A34 "three types" from NIMH; A57 daily life). Use the CDC/NIMH
+  names as already decided for the type pages.
+- :63 dyslexia's "neurological roots": Partly (D45 brain differences;
+  D18 no brain-based markers for diagnosis). "Spectrum": the dyslexia audit
+  covers dyslexia-spectrum.html.
+- :75 dyscalculia affects "number sense, math reasoning, and everyday
+  tasks": Partly (C10).
+- :79, :91, :95 descriptions of the other pages: Matches their content.
+- :107 simulations "simulate what it's like to read, focus, or do math with
+  each condition": Partly; "each condition" is wrong (three simulations,
+  six topics) and "what it's like" overstates an approximation.
+
+simulations.html
+- :31 "designed to model how ADHD, Dyslexia, and Dyscalculia can affect
+  learning": Partly (approximation wording is fine).
+- :41 ADHD "distractions that mirror the cognitive challenges of ADHD, from
+  fragmented working memory to competing impulses"; :43–45 tags: Partly.
+  A62: executive dysfunction is found in only some children with ADHD
+  (most earlier estimates 33%–50%), so "the cognitive challenges of ADHD"
+  can't be working memory for everyone.
+- :57 dyslexia "letters shift, crowd, and blur, simulating the visual
+  instability many people with dyslexia experience"; :59–61 tags (visual
+  crowding, letter movement, text distortion): Conflicts. D63–D65: dyslexia
+  is not a vision problem; D64: it's a problem with language. D49: in
+  alphabetic languages phonological deficits are more influential than
+  visual ones. D69 lists visual processing only as one of a range of other
+  difficulties that "can be associated" with dyslexia.
+- :73 dyscalculia "the same hesitation many people with dyscalculia
+  experience every day"; :75–77 tags: None for "the same ... every day";
+  "quantity sense" Partly (C10).
+
+sim-adhd.html
+- :14 describes the activity: not a factual claim.
+- :60 "challenges come from internal attention regulation differences and
+  everyday environments": Partly. A46/A47: ADHD makes it hard to direct
+  attention and comes from brain differences. "Regulate" vs "direct": the
+  ADHD myth cards were already moved to "direct" (Then list). "Everyday
+  environments" as a cause: None. Says it's a simplified representation:
+  OK.
+
+sim-dyslexia.html
+- :14 "On the Strong setting, some letters are also swapped with their
+  mirror images, b with d and p with q": Conflicts. It shows the misconception index.html:47
+  calls a myth (D55). Book passages (js/sim-dyslexia.js:22–46) are from
+  Harry Potter, The House on Mango Street and Beloved: not a fact issue
+  (see decisions).
+- :53 "visual instability that some people with dyslexia experience";
+  "difficulties with visual processing and letter recognition can make it
+  seem inconsistent": Conflicts with D63–D65 and D49 as above; Partly with
+  D69 (visual processing as one possible associated difficulty).
+
+sim-dyscalculia.html
+- :12 describes the activity (Roman numerals, changing symbols, drifting
+  dots): not a factual claim.
+- :38 "For many people with dyscalculia that is every math class, every
+  bill to pay": None. "Builds into ... an anxiety around anything involving
+  numbers, a fear of looking incompetent ..., an avoidance": Partly. C5:
+  children with dyscalculia were twice as likely to have high math anxiety,
+  but 77% of children with high math anxiety had typical math performance;
+  fear of looking incompetent and avoidance: None. "Differences in how the
+  brain processes numerical information": Partly (C11, C12). Says it's a
+  simplified representation: OK.
+
+reflection-adhd.html (the long version of sim-adhd.html:60)
+- :28 "recreating the exhausting mental juggle that people with ADHD
+  experience every day": Conflicts with A62 (only some have executive
+  function problems). "That is what people with ADHD experience for their
+  whole lives": Conflicts. A4: ADHD "can last into adulthood"; no fact says
+  it always lasts a lifetime. "Constantly distracted and forget important
+  information": None at that strength (A40 symptom lists use "often").
+
+reflection-dyslexia.html (the long version of sim-dyslexia.html:53)
+- :29 "letters swapping places and words blurring together. People with
+  dyslexia face these challenges every day": Conflicts (D55, D63–D65).
+  "A nervousness ... around reading out loud, a fear of looking slow, an
+  anxiety": None (D11's note mentions emotional problems; not this). "Can
+  make it feel exactly like it does": Conflicts. Also uses "It is important
+  to note" (banned phrase).
+
+Not facts, but noted for the rebuild: the reflection pages speak for
+everyone with the condition ("every day", "every book", "unlike you"),
+which the site avoids elsewhere ("numbers describe groups, not
+individuals"). The "Hear from people with ..." links go to Real Voices,
+where the approval rules apply.
+
+### Batches
+Same process as the other topics: save each source to docs/sources/,
+re-check the facts with the fact-checker, bring results to Lorenzo before
+the next batch. Nothing on the pages changes.
+- [ ] Batch 1: dyslexia simulation framing (simulations.html:57–61,
+  sim-dyslexia.html:14 and :53, reflection-dyslexia.html:29, index.html:47
+  and :63). Facts D45, D49, D55, D63–D65, D69 already have saved copies and
+  were checked December 10–11; confirm the page notes above against them.
+  /research-facts on what reading is like for students with dyslexia
+  (decoding, slow and effortful reading) from a preferred source, so the
+  simulation has something accurate to stand on. Waits on decision 1.
+- [ ] Batch 2: ADHD simulation and reflection (simulations.html:41–45,
+  sim-adhd.html:60, reflection-adhd.html:28, index.html:47 and :59). Save
+  [6], [51], [55], [58], [60], [64], [65], [66] (all load) and re-check A4,
+  A29, A31, A34, A46, A47, A57, A59, A62 against the saved copies.
+- [ ] Batch 3: dyscalculia simulation and reflection (simulations.html:73–77,
+  sim-dyscalculia.html:38, index.html:75). C5, C10–C12, C35 have saved
+  copies. [23] blocks plain requests; only the pasted abstract is saved,
+  so read the article in Chrome if C5's detail is needed. /research-facts
+  for math anxiety and avoidance in dyscalculia if the reflection keeps
+  them.
+- [ ] Batch 4: home page framing (index.html:41, :42, :47, :107 and the
+  site title). /research-facts for "learning disabilities affect millions"
+  (a preferred source for a US count) or drop it. Waits on decision 2.
+
+### Open for Lorenzo
+1. The dyslexia simulation shows visual instability and mirror-letter
+   swaps, which checked facts call a misconception (D55, D63–D65). Rebuild
+   it around reading and decoding (the roadmap already lists a "dyslexia
+   decoding mode"), or keep it with a caveat that names the conflict?
+   Changing a simulation is your call.
+2. The site title and index.html:41 call ADHD a learning disability. A29
+   and A31 say it is a neurodevelopmental disorder that often co-occurs with
+   learning disorders. Rename or reword ("learning differences" is the
+   wording other pages already use)?
+3. Reflection pages: keep the second-person "imagine" paragraphs with
+   softer, group-level wording, or cut them to the simulation's own short
+   reflection? Most of their claims are None or Conflicts.
+4. The dyslexia simulation quotes passages from Harry Potter, The House on
+   Mango Street and Beloved (several sentences each). Not a fact issue,
+   but worth deciding whether to switch to original or public-domain text.
+5. reflection-adhd.html and reflection-dyslexia.html repeat the reflection
+   on the simulation pages at greater length. Which one stays?
+
 ## Then
 - [ ] Audit dyslexia, dyscalculia, shared facts and the November 18 sections the same way.
 - [ ] Build the topic-page skill and update the pages, ADHD first.
