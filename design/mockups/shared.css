@@ -1,0 +1,72 @@
+/* Shared base for the adhd.html design mockups (December 16, 2026).
+   Colors are copied from style.css :root; nothing new is added.
+   Not loaded by any real page. */
+:root {
+  --bg-main: #ffffff;
+  --text-primary: #2D2520;
+  --text-secondary: #5F5550;
+  --link-color: #4a6ca8;
+  --link-hover-color: #36588f;
+  --nav-link-color: #1f3f7a;
+  --border-subtle: rgba(0,0,0,0.08);
+  --max-width: 1100px;
+  --spacing-section: 1.5rem;
+  --spacing-card: 2rem;
+  --spacing-content: 2.5rem;
+  --color-adhd: #087571;
+  --color-dyslexia: #7c3aed;
+  --color-dyscalculia: #9a5207;
+  --color-dysgraphia: #2B5DA8;
+  --color-speech-language: #A8325E;
+  --color-processing-speed: #4E6B1F;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg-main); color: var(--text-primary);
+       font-family: var(--serif); font-size: 1.125rem; line-height: 1.7;
+       overflow-wrap: break-word; }
+/* No automatic hyphenation: split words are harder to decode. */
+a { color: var(--link-color); text-underline-offset: 0.2em; }
+a:hover { color: var(--link-hover-color); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--nav-link-color); outline-offset: 2px; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { font-size: 1.75rem; margin: 0 0 1rem; }
+h3 { font-size: 1.2rem; margin: 0 0 0.35rem; }
+p { margin: 0 0 1rem; }
+
+.mock-banner { margin: 0; padding: 0.5rem var(--spacing-section); font-family: var(--sans);
+  font-size: 0.9rem; color: var(--text-secondary); border-bottom: 1px solid var(--border-subtle); }
+
+.site-head { border-bottom: 1px solid var(--border-subtle); }
+.topnav { max-width: var(--max-width); margin: 0 auto; padding: 0.75rem var(--spacing-section);
+  display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-family: var(--sans); font-size: 1rem; }
+.topnav a { color: var(--nav-link-color); text-decoration: none; padding: 0.25rem 0; }
+.topnav a:hover { text-decoration: underline; }
+.topnav a[aria-current="page"] { font-weight: 700; text-decoration: underline;
+  text-decoration-thickness: 3px; text-decoration-color: var(--color-adhd); }
+
+section { margin: 0 0 var(--spacing-content); scroll-margin-top: 1rem; }
+.lede { font-size: 1.25rem; color: var(--text-secondary); max-width: 40em; }
+.more a { font-weight: 600; }
+.cite { font-size: 0.85em; }
+
+.types { list-style: none; margin: 0; padding: 0; }
+.causes dt { font-weight: 700; margin-top: 1rem; }
+.causes dd { margin: 0.25rem 0 0; }
+
+.myth-count { font-family: var(--sans); font-size: 0.95rem; color: var(--text-secondary); margin: 0 0 0.5rem; }
+.myth-statement { font-size: 1.5rem; font-weight: 700; margin: 0 0 1.25rem; }
+.myth-choices { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.myth-choices button { font: inherit; font-family: var(--sans); font-size: 1.05rem; min-height: 44px;
+  padding: 0.5rem 1.25rem; border: 2px solid var(--color-adhd); background: var(--bg-main);
+  color: var(--text-primary); border-radius: 6px; cursor: pointer; }
+.myth-choices button:hover { background: var(--color-adhd); color: #ffffff; }
+.mock-note { font-family: var(--sans); font-size: 0.9rem; color: var(--text-secondary); margin-top: 1rem; }
+
+.sources { padding-left: 0; list-style: none; font-size: 0.95rem; }
+.sources li { margin-bottom: 0.5rem; overflow-wrap: anywhere; }
+
+.on-page h2 { font-size: 1.05rem; font-family: var(--sans); margin: 0 0 0.5rem; }
+.on-page ul { margin: 0; padding: 0; list-style: none; font-family: var(--sans); font-size: 1rem; }
+.on-page li { margin: 0.25rem 0; }

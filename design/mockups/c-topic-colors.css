@@ -1,0 +1,32 @@
+/* Direction C: topic colors as signposts.
+   Source: the site covers six learning differences, and parents and
+   teachers often move between them. Each topic keeps its own color
+   everywhere, always next to its name, so the color helps but never
+   carries the meaning alone. Georgia, as on the current site. */
+@import url("shared.css");
+
+/* Topic list: every topic name with a bar in its color underneath. The
+   current page is bold, filled and marked aria-current, not only colored. */
+.topic-nav ul { max-width: var(--max-width); margin: 0 auto; padding: 0.75rem var(--spacing-section) 0;
+  list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: var(--sans); font-size: 1rem; }
+.topic-nav a { display: block; padding: 0.35rem 0.75rem; color: var(--text-primary); text-decoration: none;
+  border-bottom: 5px solid var(--c); }
+.topic-nav a:hover { text-decoration: underline; }
+.topic-nav a[aria-current="page"] { background: var(--c); color: #ffffff; font-weight: 700; }
+.t-adhd { --c: var(--color-adhd); }
+.t-dyslexia { --c: var(--color-dyslexia); }
+.t-dyscalculia { --c: var(--color-dyscalculia); }
+.t-dysgraphia { --c: var(--color-dysgraphia); }
+.t-speech-language { --c: var(--color-speech-language); }
+.t-processing-speed { --c: var(--color-processing-speed); }
+
+/* The one bold place: a full-width band in the ADHD color. */
+.hero { background: var(--color-adhd); color: #ffffff; margin-top: 0.75rem; }
+.hero-inner { max-width: 38em; margin: 0 auto; padding: var(--spacing-content) var(--spacing-section); }
+.hero h1 { font-size: 3.25rem; margin: 0 0 0.5rem; }
+.hero .lede { color: #ffffff; margin: 0; }
+
+.column { max-width: 38em; margin: 0 auto; padding: var(--spacing-content) var(--spacing-section); }
+/* Removed in review: a teal left border on each type. It repeated the hero color without adding meaning. */
+.types li { margin-bottom: 1.25rem; }
+@media (max-width: 600px) { .hero h1 { font-size: 2.25rem; } }

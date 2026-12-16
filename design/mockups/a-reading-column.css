@@ -1,0 +1,25 @@
+/* Direction A: one reading column.
+   Source: reading. A line of about 65 characters is easier to track from the
+   end of one line to the start of the next, which matters for readers with
+   dyslexia and for anyone whose attention drifts. One column, no side boxes.
+   The two files differ only in body font: Georgia vs. system sans-serif. */
+@import url("shared.css");
+body.font-sans { font-family: var(--sans); }
+body.font-georgia { font-family: var(--serif); }
+
+.column { max-width: 38em; margin: 0 auto; padding: var(--spacing-content) var(--spacing-section); }
+
+/* The one bold place: the title, marked with a thick ADHD-color bar, the
+   same color the page has in the topic list elsewhere on the site. */
+.title { border-left: 8px solid var(--color-adhd); padding-left: 1.25rem; margin-bottom: var(--spacing-card); }
+.title h1 { font-size: 3rem; margin: 0 0 0.5rem; }
+.title .lede { margin: 0; }
+
+/* Contents list: lets a parent go straight to "Diagnosis" without reading
+   everything first. Plain list, wraps on phones. */
+.on-page { margin-bottom: var(--spacing-content); }
+.on-page ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+
+.types li { margin-bottom: 1.25rem; }
+.myth { padding-top: 0.5rem; }
+@media (max-width: 600px) { .title h1 { font-size: 2.25rem; } }

@@ -1,0 +1,32 @@
+/* Direction B: keep your place.
+   Source: attention. A contents list stays on screen beside the text on
+   wide screens, so a reader who looks away (or gets pulled away, as in a
+   classroom) can see where they are and jump back. System sans-serif
+   throughout, like a school handout or screen. */
+@import url("shared.css");
+body { font-family: var(--sans); font-size: 1.1rem; }
+
+.layout { max-width: var(--max-width); margin: 0 auto; padding: var(--spacing-content) var(--spacing-section);
+  display: grid; grid-template-columns: 13rem minmax(0, 40em); gap: var(--spacing-content); }
+.side .on-page { position: sticky; top: 1.5rem; border-left: 3px solid var(--border-subtle); padding-left: 1rem; }
+
+.title h1 { font-size: 2.75rem; margin: 0 0 0.5rem; }
+.title { margin-bottom: var(--spacing-content); }
+
+/* The three types sit side by side: they are three versions of one
+   condition, so a reader compares them across. The ADHD-color top line
+   ties them together; the headings carry the meaning, not the color. */
+.types { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: var(--spacing-section); }
+.types li { border-top: 4px solid var(--color-adhd); padding-top: 0.75rem; }
+
+/* The one bold place: the myth-or-fact exercise, like a sorting task on the
+   board. Large statement, large answer buttons. */
+.myth { border: 2px solid var(--color-adhd); border-radius: 8px; padding: var(--spacing-card); }
+.myth-statement { font-size: 1.9rem; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .side .on-page { position: static; margin-bottom: var(--spacing-content); }
+  .title h1 { font-size: 2.25rem; }
+  .myth { padding: var(--spacing-section); }
+}
