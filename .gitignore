@@ -4,3 +4,4 @@ playwright-report/
 .DS_Store
 screenshots/
 docs/sources/
+.claude/hooks/__pycache__/
