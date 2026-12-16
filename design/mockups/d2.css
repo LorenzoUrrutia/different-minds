@@ -1,0 +1,285 @@
+/* Second-round mockups (December 16, 2026): d2-*.html. Not loaded by any real page.
+   Lorenzo's feedback on round one: no Tailwind defaults, no equal rainbow,
+   no clip-art outlines or circle badges, no thick black outlines, no pills
+   everywhere, no default hero. Layout and scroll order are kept.
+
+   Approved: Atkinson Hyperlegible Next (self-hosted from /fonts), topic tints,
+   spacing steps --s1 (0.5rem), --s2 (1rem) and --s6 (4rem).
+   Palettes A, B and C are proposals: new colors, not in style.css. Every pair
+   is checked for WCAG AA and against Tailwind's default colors. */
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("../../fonts/AtkinsonHyperlegibleNext-Variable.ttf") format("truetype");
+  font-weight: 200 800; font-display: swap;
+}
+:root {
+  --ink: #2D2520;            /* style.css --text-primary */
+  --ink-2: #5F5550;          /* style.css --text-secondary */
+  --font: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --s1: 0.5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2rem; --s5: 2.5rem; --s6: 4rem;
+  --r: 6px;                  /* buttons, small things */
+  --r-card: 10px;            /* cards and panels */
+  --max: 1100px;
+}
+
+/* ---------- Palettes: each sets --main and, per topic, the fill (--X), the
+   text on that fill (--X-on), a tint (--X-tint) and a line/text color that
+   works on white (--X-line). */
+/* A: one main color; topic colors only as small accents. */
+.pal-a { --main: #1E4A5F; --on-main: #ffffff; --main-tint: #ebeff1; --tile-style: a;
+  --adhd: #A65E12; --dyslexia: #5A4FA0; --dyscalculia: #2C7564; --dysgraphia: #3A68A8; --speech-language: #A8455A; --processing-speed: #5F7424;
+  --adhd-on: #fff; --dyslexia-on: #fff; --dyscalculia-on: #fff; --dysgraphia-on: #fff; --speech-language-on: #fff; --processing-speed-on: #fff;
+  --adhd-line: var(--adhd); --dyslexia-line: var(--dyslexia); --dyscalculia-line: var(--dyscalculia);
+  --dysgraphia-line: var(--dysgraphia); --speech-language-line: var(--speech-language); --processing-speed-line: var(--processing-speed); }
+/* B: one main color with softer, natural topic colors. */
+.pal-b { --main: #2A3B57; --on-main: #ffffff; --main-tint: #eaebee;
+  --adhd: #F1DFA8; --dyslexia: #DED5EE; --dyscalculia: #EFCDB8; --dysgraphia: #D2E2EF; --speech-language: #F1D0D6; --processing-speed: #D7E3C1;
+  --adhd-on: var(--ink); --dyslexia-on: var(--ink); --dyscalculia-on: var(--ink); --dysgraphia-on: var(--ink); --speech-language-on: var(--ink); --processing-speed-on: var(--ink);
+  --adhd-line: #6E5208; --dyslexia-line: #54467A; --dyscalculia-line: #83432A; --dysgraphia-line: #2C5779; --speech-language-line: #86364A; --processing-speed-line: #455A20; }
+/* C: classroom objects. Chalkboard green, pencil yellow, notebook blue,
+   wooden ruler, red pen, eraser pink, globe teal. */
+.pal-c { --main: #2E4A3E; --on-main: #ffffff; --main-tint: #eaedec;
+  --adhd: #F2C230; --dyslexia: #2F5E95; --dyscalculia: #C99054; --dysgraphia: #B4372D; --speech-language: #EAA5AB; --processing-speed: #2B716D;
+  --adhd-on: var(--ink); --dyslexia-on: #fff; --dyscalculia-on: var(--ink); --dysgraphia-on: #fff; --speech-language-on: var(--ink); --processing-speed-on: #fff;
+  --adhd-line: #856b1a; --dyslexia-line: var(--dyslexia); --dyscalculia-line: #6f4f2e; --dysgraphia-line: var(--dysgraphia); --speech-language-line: #815b5e; --processing-speed-line: var(--processing-speed); }
+
+/* A topic element picks its four colors. */
+.tp-adhd { --c: var(--adhd); --c-on: var(--adhd-on); --c-line: var(--adhd-line); }
+.tp-dyslexia { --c: var(--dyslexia); --c-on: var(--dyslexia-on); --c-line: var(--dyslexia-line); }
+.tp-dyscalculia { --c: var(--dyscalculia); --c-on: var(--dyscalculia-on); --c-line: var(--dyscalculia-line); }
+.tp-dysgraphia { --c: var(--dysgraphia); --c-on: var(--dysgraphia-on); --c-line: var(--dysgraphia-line); }
+.tp-speech-language { --c: var(--speech-language); --c-on: var(--speech-language-on); --c-line: var(--speech-language-line); }
+.tp-processing-speed { --c: var(--processing-speed); --c-on: var(--processing-speed-on); --c-line: var(--processing-speed-line); }
+.tp-adhd, .tp-dyslexia, .tp-dyscalculia, .tp-dysgraphia, .tp-speech-language, .tp-processing-speed {
+  --c-tint: color-mix(in srgb, var(--c) 16%, white); }
+.pal-b .tp-adhd, .pal-b .tp-dyslexia, .pal-b .tp-dyscalculia, .pal-b .tp-dysgraphia,
+.pal-b .tp-speech-language, .pal-b .tp-processing-speed { --c-tint: color-mix(in srgb, var(--c) 55%, white); }
+
+/* ---------- Base */
+* { box-sizing: border-box; }
+html { scroll-padding-top: var(--s2); }
+body { margin: 0; color: var(--ink); background: #ffffff; font-family: var(--font);
+  font-size: 1.125rem; line-height: 1.6; overflow-wrap: break-word; }
+svg { max-width: 100%; }
+a { color: var(--main); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+a:focus-visible, button:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 3px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 var(--s2); font-weight: 800; }
+h1 { font-size: clamp(2.4rem, 4vw + 1.2rem, 4.25rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem); }
+h3 { font-size: 1.25rem; font-weight: 700; }
+p { margin: 0 0 var(--s2); max-width: 65ch; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--s3); }
+@media (max-width: 40rem) { .wrap { padding: 0 clamp(12px, 4vw, 24px); } }
+.band { padding: var(--s6) 0; }
+.band--tint { background: var(--main-tint); }
+.band--topic { background: var(--c-tint); }
+.cite { font-size: 0.85em; white-space: nowrap; }
+.note { font-size: 1rem; color: var(--ink-2); }
+.skip { position: absolute; left: var(--s1); top: -100px; background: #fff; color: var(--main); padding: var(--s1) var(--s2); z-index: 10; font-weight: 700; }
+.skip:focus { top: var(--s1); }
+
+/* Sheet chrome: labels for the comparison sheets, not part of the design. */
+.mock-banner { margin: 0; padding: var(--s1) var(--s3); background: #ffffff; color: var(--ink); font-size: 0.95rem;
+  border-bottom: 1px solid #d9d6d3; }
+.sheet-label { max-width: var(--max); margin: 0 auto; padding: var(--s4) var(--s3) var(--s2); }
+.sheet-label h2 { margin-bottom: var(--s1); }
+.sheet-label p { color: var(--ink-2); margin: 0; }
+.sheet-gap { height: var(--s6); background: #ffffff; border-top: 1px solid #d9d6d3; }
+
+/* ---------- Top navigation */
+.site-head { background: #ffffff; border-bottom: 1px solid color-mix(in srgb, var(--main) 18%, white); }
+.topnav { max-width: var(--max); margin: 0 auto; padding: var(--s1) var(--s3); display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s3); }
+.brand { font-weight: 800; color: var(--main); text-decoration: none; margin-right: auto; padding: var(--s1) 0; }
+.topnav a:not(.brand) { color: var(--main); font-weight: 600; text-decoration: none; padding: var(--s1) 0; }
+.topnav a:not(.brand):hover { text-decoration: underline; }
+.topnav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; }
+
+/* ---------- Buttons: solid, small corners (style 1, used on the pages) */
+.btn { display: inline-block; max-width: 100%; min-height: 44px; padding: 0.6rem 1.1rem; border-radius: var(--r);
+  background: var(--main); color: var(--on-main); font-weight: 700; text-decoration: none; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.btn:hover { text-decoration: underline; }
+.btn--soft { background: color-mix(in srgb, var(--main) 12%, white); color: var(--main); }
+.btn--on-dark { background: #ffffff; color: var(--main); }
+.textlink { font-weight: 700; }
+
+/* ---------- Hero: big image under the headline */
+.hero { background: var(--main); color: var(--on-main); padding: var(--s5) 0 0; }
+.hero a { color: var(--on-main); }
+.hero .btn--on-dark { color: var(--main); }
+.hero .lede { font-size: 1.3rem; max-width: 38ch; }
+.hero .h1like { max-width: 15ch; font-size: clamp(2.4rem, 4vw + 1.2rem, 4.25rem); letter-spacing: -0.01em; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin: var(--s3) 0 var(--s5); }
+.hero-image { margin: 0 0 calc(-1 * var(--s6)); position: relative; }
+.hero-image svg, .hero-image img { display: block; width: 100%; height: auto; border-radius: var(--r-card); }
+.hero-image figcaption { font-size: 0.95rem; color: var(--ink-2); padding-top: var(--s1); }
+.hero:not(.hero--topic) + .band { padding-top: calc(var(--s6) * 2); }
+.shot { background: #ffffff; padding: 10px; border-radius: 14px; }
+.shot img { border-radius: 8px; }
+
+/* Topic page hero: topic fill, text in the topic's "on" color */
+.hero--topic { background: var(--c); color: var(--c-on); padding-bottom: var(--s5); }
+.hero--topic a { color: var(--c-on); }
+.hero--topic h1 { font-size: clamp(3rem, 7vw + 1rem, 6rem); margin-bottom: var(--s1); }
+.hero-strip { display: block; width: 100%; height: auto; margin-top: var(--s4); }
+.on-page { margin-top: var(--s3); }
+.on-page h2 { font-size: 1.05rem; margin: 0 0 var(--s1); }
+.on-page ul { list-style: none; margin: 0; padding: 0; columns: 2 12rem; column-gap: var(--s4); max-width: 34rem; }
+.on-page li { padding: 0.15rem 0; }
+.on-page a { font-weight: 700; }
+
+/* ---------- Topic tiles */
+.tiles { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.tile { position: relative; border-radius: var(--r-card); padding: var(--s3); display: flex; flex-direction: column; }
+.tile .spot { width: 76px; height: 76px; margin-bottom: var(--s2); }
+.tile h3 { font-size: 1.5rem; margin-bottom: var(--s1); }
+.tile h3 a { text-decoration: none; color: inherit; }
+.tile h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-card); }
+.tile:hover h3 a { text-decoration: underline; }
+.tile h3 a:focus-visible { outline: none; }
+.tile:has(a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+.tile p { margin: 0; }
+/* A: white tile, a short topic-colored rule, the spot in the topic color. */
+.pal-a .tile { background: #ffffff; color: var(--ink); box-shadow: inset 0 6px 0 var(--c); padding-top: calc(var(--s3) + 6px); }
+.pal-a .tile h3 { color: var(--main); }
+.pal-a .tile .spot { color: var(--c-line); --spot-fill: color-mix(in srgb, var(--c) 22%, white); }
+/* B: soft natural fill, dark text, the spot in the deep shade. */
+.pal-b .tile { background: var(--c); color: var(--ink); }
+.pal-b .tile h3 { color: var(--c-line); }
+.pal-b .tile .spot { color: var(--c-line); --spot-fill: rgba(255, 255, 255, 0.75); }
+/* C: the object color as the fill, text in whichever of white or ink passes. */
+.pal-c .tile { background: var(--c); color: var(--c-on); }
+.pal-c .tile .spot { color: var(--c-on); --spot-fill: color-mix(in srgb, var(--c-on) 28%, var(--c)); }
+
+/* ---------- Simulation cards (layout kept from round one) */
+.sims { list-style: none; margin: var(--s4) 0 var(--s3); padding: 0; display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.sim { background: var(--c-tint); border-radius: var(--r-card); padding: var(--s3); display: flex; flex-direction: column; }
+.sim .spot { width: 64px; height: 64px; color: var(--c-line); --spot-fill: color-mix(in srgb, var(--c) 40%, white); margin-bottom: var(--s1); }
+.sim .btn { margin-top: auto; text-align: center; }
+
+/* ---------- Spot illustrations: marks in currentColor with varied line
+   weight, fills in --spot-fill. No outlines, no badges, no people. */
+.spot { display: block; }
+
+/* ---------- Did you know? */
+.dyk { background: var(--c-tint); border-radius: var(--r-card); padding: var(--s3); margin: var(--s4) 0; max-width: 46rem; }
+.pal-c .tp-adhd .dyk, .pal-c .dyk.tp-adhd { background: color-mix(in srgb, var(--adhd) 30%, white); }
+.dyk h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+.dyk p { margin: 0; font-size: 1.2rem; }
+.ratio { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s2); }
+.ratio .sq { width: 20px; height: 20px; border-radius: 3px; background: #ffffff; box-shadow: inset 0 0 0 2px var(--c-line); }
+.ratio .sq.on { background: var(--c-line); }
+
+/* ---------- Link cards, types, causes */
+.link-card { display: flex; gap: var(--s2); align-items: center; background: var(--c-tint); border-radius: var(--r-card);
+  padding: var(--s2) var(--s3); max-width: 46rem; margin-top: var(--s3); }
+.band--topic .link-card { background: #ffffff; }
+.link-card .spot { width: 48px; height: 48px; flex: none; color: var(--c-line); --spot-fill: color-mix(in srgb, var(--c) 40%, white); }
+.link-card p { margin: 0; }
+.link-card a { font-weight: 700; }
+.types { list-style: none; margin: var(--s3) 0 0; padding: 0; display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.types li { background: #ffffff; border-radius: var(--r-card); padding: var(--s3); }
+.types p { margin: 0; }
+.causes { display: grid; gap: var(--s4) var(--s3); margin: var(--s3) 0 0;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.causes dt { font-weight: 800; font-size: 1.2rem; margin-bottom: var(--s1); padding-top: var(--s1);
+  border-top: 4px solid var(--c); }
+.causes dd { margin: 0; }
+
+/* ---------- Myth or fact: one card at a time */
+.deck { max-width: 40rem; margin-top: var(--s3); }
+.deck-count { font-weight: 700; color: var(--ink-2); margin: 0 0 var(--s1); }
+.flip { perspective: 1200px; }
+.flip[hidden] { display: none; }
+.flip-inner { transition: transform 0.18s ease-in; }
+.flip.is-turning .flip-inner { transform: rotateY(90deg); }
+.face { border-radius: var(--r-card); padding: var(--s4); display: flex; flex-direction: column; min-height: 13rem; min-width: 0; }
+.face[hidden] { display: none; }
+.front { background: var(--c); color: var(--c-on); }
+.back { background: #ffffff; box-shadow: inset 0 0 0 2px var(--c-line); }
+.statement { font-size: 1.7rem; font-weight: 800; line-height: 1.25; }
+.ask { font-weight: 700; margin: auto 0 var(--s1); }
+.choices { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.choices button { font: inherit; font-weight: 700; min-height: 44px; padding: 0.5rem 1.1rem; border: 0; border-radius: var(--r);
+  background: #ffffff; color: var(--ink); cursor: pointer; }
+.choices button:hover { text-decoration: underline; }
+.verdict { font-size: 1.5rem; font-weight: 800; margin-bottom: 0.25rem; }
+.picked { color: var(--ink-2); font-size: 1rem; }
+.again { align-self: flex-start; margin-top: auto; }
+.deck-nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
+.deck-nav .btn[disabled] { opacity: 0.45; cursor: not-allowed; text-decoration: none; }
+@media (max-width: 40rem) { .face { padding: clamp(12px, 4vw, 24px); } .tile, .sim, .dyk, .link-card, .types li { padding: clamp(12px, 4vw, 24px); } }
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner { transition: none; }
+}
+
+/* ---------- Simulation banner */
+.sim-banner { display: grid; gap: var(--s3); align-items: center; background: #ffffff; border-radius: var(--r-card); padding: var(--s4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.sim-banner img { width: 100%; height: auto; border-radius: var(--r); }
+
+/* ---------- Read more: version 1, cards at the end */
+.reads { list-style: none; margin: var(--s3) 0 0; padding: 0; display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.read { background: var(--c-tint); border-radius: var(--r-card); padding: var(--s3); }
+.read .who { margin: 0 0 var(--s1); color: var(--ink-2); font-size: 1rem; }
+.read a { font-weight: 700; overflow-wrap: anywhere; }
+.read p:last-child { margin: 0; }
+
+/* ---------- Read more: version 2, a sidebar beside the article on desktop.
+   Sections keep their full-width bands; the sidebar sits in its own column
+   above them. On phones it follows the article. */
+.with-aside { position: relative; }
+@media (min-width: 64rem) {
+  .with-aside > section > .wrap { padding-right: calc(18rem + var(--s5) + var(--s3)); }
+  .with-aside > .aside { position: absolute; top: 0; bottom: 0; width: 18rem;
+    right: max(var(--s3), calc((100% - var(--max)) / 2 + var(--s3))); padding: var(--s6) 0; }
+  .with-aside > .aside .aside-inner { position: sticky; top: var(--s3); }
+}
+@media (max-width: 63.99rem) {
+  .with-aside > .aside { padding: var(--s5) clamp(12px, 4vw, 24px); }
+}
+.aside-inner { background: var(--c); color: var(--c-on); border-radius: var(--r-card); padding: var(--s3); }
+.aside-inner h2 { font-size: 1.4rem; }
+.aside-inner ul { list-style: none; margin: 0; padding: 0; }
+.aside-inner li { padding: var(--s2) 0; border-top: 2px solid color-mix(in srgb, var(--c-on) 35%, var(--c)); }
+.aside-inner a { color: var(--c-on); font-weight: 700; overflow-wrap: anywhere; }
+.aside-inner .who { display: block; font-size: 0.95rem; }
+
+/* ---------- Footer: every page, grouped (structure kept) */
+.site-foot { background: var(--main); color: var(--on-main); padding: var(--s6) 0 var(--s5); }
+.site-foot a { color: var(--on-main); }
+.foot-grid { display: grid; gap: var(--s4) var(--s3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.site-foot h2 { font-size: 1.25rem; margin-bottom: var(--s1); }
+.site-foot h3 { font-size: 1rem; margin: var(--s2) 0 0.25rem; }
+.site-foot ul { list-style: none; margin: 0; padding: 0; }
+.site-foot li a { display: inline-block; padding: 0.2rem 0; }
+.foot-note { max-width: none; margin-top: var(--s5); padding-top: var(--s3); border-top: 1px solid color-mix(in srgb, var(--on-main) 40%, var(--main)); font-size: 1rem; }
+
+/* ---------- Button and card styles sheet */
+.styles { display: grid; gap: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.style-col > h2 { font-size: 1.4rem; margin-bottom: var(--s1); }
+.style-col > p.why { color: var(--ink-2); font-size: 1rem; }
+.style-col .demo { display: grid; gap: var(--s3); }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+/* Style 2: fewer boxes. Spacing, a short topic rule and tinted sections do the grouping. */
+.s2 .item { padding-top: var(--s2); border-top: 4px solid var(--c); }
+.s2 .item h3 { margin-bottom: 0.25rem; }
+.s2 .tintblock { background: var(--main-tint); padding: var(--s3); border-radius: 0; }
+.btn--line { background: transparent; color: var(--main); padding-left: 0; padding-right: 0; text-decoration: underline; text-decoration-thickness: 2px; }
+/* Style 3: school folders. A colored tab carries the topic name; the body is a tint. */
+.folder { position: relative; margin-top: 1.9rem; }
+.folder .tab { position: absolute; left: 0; bottom: 100%; background: var(--c); color: var(--c-on); font-weight: 700; font-size: 0.95rem;
+  padding: 0.2rem 0.9rem; border-radius: var(--r) var(--r) 0 0; }
+.folder .body { background: var(--c-tint); border-radius: 0 var(--r-card) var(--r-card) var(--r-card); padding: var(--s3); border-top: 4px solid var(--c); }
+.btn--key { border-radius: var(--r); box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--main) 70%, black); padding-bottom: calc(0.6rem + 4px); }
+.btn--key.btn--soft { box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--main) 30%, white); }
+
+/* ---------- Palette sheet */
+.swatches { list-style: none; margin: var(--s2) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s2); font-size: 0.95rem; }
+.swatches li { display: flex; align-items: center; gap: 0.4rem; }
+.swatches .sw { width: 1.4rem; height: 1.4rem; border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(45, 37, 32, 0.25); }
