@@ -1230,7 +1230,7 @@ Added November 18, 2026, and checked the same day against each source article. E
 
 - **Dysgraphia** is a learning disability.
 - **Developmental language disorder (DLD)** is a communication disorder.
-- **Slow processing speed** is a challenge that often comes with ADHD (see P2). Don't present it as a diagnosis on its own.
+- **Slow processing speed** is a challenge that often comes with ADHD (see P2). Don't present slow processing speed as a diagnosis on its own. Don't state that it isn't one unless a checked fact says so. P4 (may not be enough on its own to qualify for an IEP) is the closest checked fact.
 
 Navigation: one "Other learning differences" link to a short page listing the three.
 
@@ -1621,7 +1621,7 @@ Once the page is live, L7 can also go with the overlap facts in [Shared facts](#
 | Myth | Related facts |
 | --- | --- |
 | "Speech and language are the same thing." | L1, L2 |
-| "Kids grow out of it." | L13 and L14 (both sides: many late talkers reach the normal range by 3–5; children with a spoken language disorder may make gains after intervention but typically don't catch up to their peers), L8. Not L3 (a definition). L13 and L14 checked against [34] on December 15, 2026 (L13 confirmed, L14 corrected). |
+| "Kids grow out of it." | L13 always paired with L15 (assess early and check regularly; L15 checked against [34] on December 15, 2026: corrected, see that section's notes), and L14 (both sides: many late talkers reach the normal range by 3–5; children with a spoken language disorder may make gains after intervention but typically don't catch up to their peers), L8. Not L3 (a definition). L13 and L14 checked against [34] on December 15, 2026 (L13 confirmed, L14 corrected). |
 | "It only affects talking." (It also affects reading and writing.) | L7, L10 |
 
 Left off for now (no supporting fact): "Quiet in class means they don't understand."
@@ -1721,6 +1721,43 @@ Notes from the fact-check (December 15, 2026):
 - Spelling: [34]'s text has "Rice & Hoffmann, 2015" and its reference list "Hoffman, L."; L14 uses the reference list spelling. Confirmed.
 - Myth table row updated: "pending the fact-check" removed, and the L14 summary now says children "may make gains after intervention but typically don't catch up to their peers", to keep [34]'s intervention context. The rest of the row (many late talkers, 3–5, L8 as support, not L3) matches the facts.
 - Conflicts with existing facts: none. L8 ("may last across the life span") fits L14. A38 (ADHD), D8 and D65 (dyslexia) and G41 (dysgraphia) are "don't outgrow" facts about other conditions and don't conflict. But note that L13/L14 are hedged ("many", "typically"), unlike D8/D65's flat "lifelong"/"will not outgrow". Speech and language cards shouldn't copy the dyslexia wording.
+
+### Speech and language: assess early (December 15, 2026; checked against sources December 15, 2026: 0 confirmed, 1 corrected, 0 not confirmed)
+
+Drafted from the saved copy of [34] (docs/sources/ASHA-spoken-language-disorders.txt) to pair with L13 on the "Kids grow out of it" card, so the card never reads as "wait and see" (Lorenzo, December 15, 2026).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| L15 | Because of the risk that language disorders pose, ASHA's guidance for clinicians says it is "essential" to assess a child's language skills early and to keep checking them at key stages of school, such as preschool; kindergarten, second grade and third grade; early middle school; and high school. Checking and assessing language skills regularly is especially important when a child has several risk factors, such as a family history of language problems, chronic otitis media, cognitive delay, social communication difficulties or environmental risks. | [34] |
+
+Source sentences ([34], saved copy, Considerations for Diagnosis > Early Identification, line 250–251; this comes right after L13's "Not all children with early language delay (late talkers)..." sentence):
+- "However, given the risk that language disorders pose, it is essential to assess a child’s language skills early and to monitor these skills periodically at critical educational stages (e.g., preschool; kindergarten, second grade, and third grade; early middle school; and high school)."
+- "It is especially important to periodically monitor and assess language skills if multiple risk factors are present, such as a family history of language problems, chronic otitis media, cognitive delay, social communication difficulties, and environmental risks (Paradise et al., 2000; Paul, 1996; Paul et al., 2018)."
+
+Notes for the check:
+- [34] is ASHA's Practice Portal, written for clinicians. The draft said "ASHA says" so the advice is credited, not stated as a rule for families. (Fact-check: now "ASHA's guidance for clinicians says".)
+- "Carry real risks" stands for "given the risk that language disorders pose"; check that it isn't stronger than [34].
+- The draft glossed "chronic otitis media" as "frequent ear infections". (Fact-check: gloss removed; it isn't in [34], and a plain definition would need its own source.)
+- The second sentence's studies (Paradise et al., 2000; Paul, 1996; Paul et al., 2018) were not read.
+
+Myths:
+- "Kids grow out of it.": L15 goes with L13 on the card. Whenever the card says many late talkers reach the normal range (L13), it also says ASHA's guidance for clinicians calls early assessment and regular checks essential (L15). Don't tie L15's "risk" to L9's depression and anxiety; [34] doesn't link them.
+
+Gaps: none.
+
+Notes from the fact-check (December 15, 2026):
+- Checked against the saved copy only (docs/sources/ASHA-spoken-language-disorders.txt, lines 250–251); the web page was not opened. Both quoted source sentences match the saved copy word for word, including the curly apostrophe in "child’s".
+- L15: Corrected. Changes:
+  - "Because language disorders carry real risks" changed to "Because of the risk that language disorders pose". [34] names "the risk" without saying how big it is; "real risks" added emphasis [34] doesn't have.
+  - "ASHA says" changed to "ASHA's guidance for clinicians says". ASHA did write [34], so crediting ASHA is accurate, but the page is a Practice Portal page for clinicians (its own text says "clinicians use..."). Without that, the site could read as ASHA telling parents what to do.
+  - The colon before the stages list changed to "such as". [34] gives the stages as examples ("e.g."), so the list shouldn't read as the full set. The stages themselves are complete and in [34]'s order (preschool; kindergarten, second grade, and third grade; early middle school; high school).
+  - "Regular checks matter most when..." changed to "Checking and assessing language skills regularly is especially important when...". [34] says "especially important", not "most", and says "monitor and assess", not only monitor.
+  - "frequent ear infections (chronic otitis media)" changed to "chronic otitis media". [34] doesn't define the term anywhere in the saved copy, so the gloss came from outside the source. And "chronic" means long-lasting, not "frequent": "frequent ear infections" describes something different. A plain-language definition needs its own source (for example a NIDCD page). Lorenzo to decide.
+  - Kept: "essential" (exact word, quoted); "key stages of school" for "critical educational stages"; "keep checking them" for "monitor these skills periodically"; "several" for "multiple"; the five risk factors, complete and in [34]'s order.
+- Cited studies: [34] cites Paradise et al. (2000), Paul (1996) and Paul et al. (2018) for the risk-factor sentence. They weren't read. The first sentence (assess early, critical stages) cites no study; it is ASHA's own guidance.
+- Scope: [34] covers spoken language disorders in children 3 to 21 who use oral communication. "Early" here means early within that range. The sentence just before it (L13) says diagnosis is hard before about age 3. For younger late talkers [34] points to its Late Language Emergence page, which wasn't checked.
+- Conflicts with existing facts: none. L15 comes right after L13's sentence in [34] ("However, ...") and fits it: L13 says many late talkers catch up, L15 says check anyway. It fits L14 (typically don't catch up) and L9 (risk of depression and anxiety). It doesn't say what "the risk" is, so the card shouldn't link L15 to L9's risks as if [34] made that link here.
+- Myth table row updated: "L15 pending the fact-check" replaced with the result.
 
 ### Slow processing speed
 
@@ -1832,6 +1869,7 @@ Notes from the fact-check (December 15, 2026):
 - Myth table: "Slow means not smart." (P5) fits. "Just hurry up." (P1, P9) fits: P1 says people need a lot of time, P9 that suddenly not keeping up can make them freeze up with anxiety. "Timers help everyone." (P14) fits only if the card keeps the hedges: [41] says a timer "helps some kids keep focused" and "often" makes "many" kids with slow processing speed anxious. The card must not say timers are bad for all kids with slow processing speed.
 - Conflicts with existing facts: none. C38 ([91], dyscalculia) says "simple tools like calculators and timers can help with everyday challenges". That is about dyscalculia and doesn't contradict P14 (which itself says timers help some kids), but the "Timers help everyone." card and the dyscalculia page shouldn't sit side by side without that context. D69 ([1c]) lists "speed of processing" among difficulties that can be associated with dyslexia; it doesn't conflict with P2, which is only about ADHD.
 - For Lorenzo: the guidance at the top of Other learning differences ("Don't present it as a diagnosis on its own", and "Claims to avoid: Slow processing speed as a diagnosis on its own (see P2)") isn't something P2 says. P2 says only that it often co-occurs with ADHD, and the "isn't usually a stand-alone diagnosis" claim is Not confirmed. The guidance is a reasonable editorial choice, but no checked fact backs it. P4 (may not be enough on its own for an IEP) is the closest support.
+  Decided (Lorenzo, December 15, 2026): the saved copies of [39]–[43] were searched for a sentence saying this directly; none does. Both notes reworded to: "Don't present slow processing speed as a diagnosis on its own. Don't state that it isn't one unless a checked fact says so. P4 (may not be enough on its own to qualify for an IEP) is the closest checked fact."
 
 ### Notes for the build
 
@@ -1848,7 +1886,7 @@ Notes from the fact-check (December 15, 2026):
 - A "dyslexic advantage" or ADHD "superpower" as a general rule. Some people have real strengths, but the research is mixed. Share individual stories from Voices instead.
 - Specific medication names or doses.
 - Any statistic without a source number from this file.
-- Slow processing speed as a diagnosis on its own (see P2).
+- Don't present slow processing speed as a diagnosis on its own. Don't state that it isn't one unless a checked fact says so. P4 (may not be enough on its own to qualify for an IEP) is the closest checked fact.
 - Anything listed under "Not confirmed" in Other learning differences.
 
 ---

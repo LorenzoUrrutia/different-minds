@@ -640,7 +640,13 @@ on the pages changes.
   "many" and "typically", and don't call L14 a DLD-only fact. Open for
   Lorenzo: [34]'s line that it is "essential to assess a child's language
   skills early" isn't a fact yet, so the card mustn't read as "wait and see".
-- [ ] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
+  Decided (Lorenzo, December 15, 2026): added as L15 from [34], checked
+  December 15, 2026 (corrected: "the risk that language disorders pose",
+  credited to ASHA's guidance for clinicians, stages given as examples,
+  "chronic otitis media" with no plain gloss unless a source for one is
+  added). The card always pairs L13 with L15. "Early" means early within
+  [34]'s ages 3–21, not before age 3.
+- [x] Batch 4: slow processing speed, P1–P14 ([39]–[42]; [43] with
   tools/pdf-to-text).
   Checked December 15, 2026 against saved copies (all five by plain
   download, no bot check; [43] through tools/pdf-to-text, no run-together
@@ -656,10 +662,22 @@ on the pages changes.
     timer to see how long homework takes, so no card should say timers are
     ruled out. The myth card at :119 keeps "some" and "many ... often".
   - :57 P8: keep [42]'s point that zoning out is about pace, not focus.
-  Open for Lorenzo: facts.md says not to present slow processing speed as
-  a diagnosis on its own (top of Other learning differences, and Claims to
-  avoid). No checked fact says that; P4 (may not be enough on its own for
-  an IEP) is the closest. Keep it as an editorial choice, or reword it.
+  "Not a diagnosis on its own" (Lorenzo, December 15, 2026): the saved
+  copies of [39]–[43] were searched and no sentence says this directly.
+  Both notes in facts.md (top of Other learning differences, and Claims to
+  avoid) now say: don't present slow processing speed as a diagnosis on
+  its own, don't state that it isn't one unless a checked fact says so; P4
+  is the closest checked fact.
+  Page-change notes (Lorenzo, December 15, 2026), for the rebuild:
+  - processing-speed.html timer card (:119) and :81: keep "some" kids and
+    "many ... often" anxious, as in P14. Don't say timers never help or
+    that [41] rules them out.
+  - processing-speed.html:57 P8: the child zones out because they can't
+    keep up with the pace, not because of a focus problem. Keep that.
+  - speech-language.html:57 L6 (and anywhere [35] is used): McGregor's
+    review is "admittedly United States–centric, with some attention paid
+    to the United Kingdom". Don't present her numbers on underserved
+    children as worldwide.
 
 ### Decided (Lorenzo, December 12, 2026)
 - Batch 1 looks for preferred sources for all five ⚠ dysgraphia facts
