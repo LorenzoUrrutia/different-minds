@@ -286,6 +286,7 @@ before the `design.css` commit, and on the final `adhd.html`. The last two ran
 |---|---|---|
 | What is ADHD | "Most earlier estimates suggested it affects about a third to half of children with ADHD." | A62 [66] |
 | What is ADHD | "The National Institute of Mental Health says that in some adults, symptoms become less severe and get in the way less." The next sentence now starts "ADHD often comes with", not "It". | A67 [55] |
+| "Girls can have ADHD" card | "Boys are diagnosed about twice as often, and girls tend to show less hyperactivity. Understood says girls are more likely to be overlooked, and that researchers believe boys and girls have ADHD at similar rates. The American Academy of Pediatrics says the gap appears to be mainly because ADHD is more common in boys, though less hyperactivity in girls may explain part of it." | A49 [58], A50 [57], A54 [8b] |
 | Diagnosis, third paragraph, first sentence | Your approved wording | A8 [8] |
 | Diagnosis, third paragraph, second sentence | "The guideline also recommends getting information from the child or teen, using rating scales, and ruling out other conditions that can cause similar symptoms." | A8 [8] |
 
@@ -370,4 +371,11 @@ only the abbreviation.
 4. **Commit `adhd.html`: done,** together with this report.
 5. **Adults' symptoms (open item 5): done.** The fact is A67 [55], confirmed by
    the fact-checker. You approved the sentence now in What is ADHD.
-6. Open items 4, 6 and 7 above are still open. The roadmap's A56 note is updated.
+6. **Phone card height (open item 4): shortened.** The "Girls can have ADHD"
+   explanation went from 84 words to 64, so every card on a 390px phone is now
+   492px tall, not 578px. The next longest card needs 463px. The fact-checker
+   supports all three sentences; [57] was checked against facts.md only.
+   The roadmap note uses A43 for Understood's "can be missed" point. The card
+   now uses A49 [58], girls are "more likely to be overlooked", which is shorter
+   and directly about girls.
+7. Open items 6 and 7 above are still open. The roadmap's A56 note is updated.
