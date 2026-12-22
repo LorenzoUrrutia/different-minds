@@ -45,7 +45,7 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - List the tells found and fixed, anything off-system that was fixed, decorations removed for having no reason, and anything that needs the owner's decision.
 
 ## Design system
-Taken from the final mockups (`design/mockups/final.css` and `final-*.html`). Real pages still use `style.css` until the owner approves moving them. The owner picked a color per topic, so that is not a tell here.
+Taken from the final mockups (`design/mockups/final.css` and `final-*.html`). Rebuilt pages use `design.css`, and pages not rebuilt yet use `style.css`. The owner picked a color per topic, so that is not a tell here.
 
 ### Colors
 | Variable | Hex | Use |
