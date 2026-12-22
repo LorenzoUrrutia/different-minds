@@ -1,0 +1,249 @@
+# ADHD page rebuild report
+
+December 22, 2026. First real run of `/topic-page adhd`, plus the fixes from
+Lorenzo's review. Nothing is committed.
+
+## Result
+- `adhd.html` is rebuilt in the approved design, with all five review fixes in.
+- `npm test`: exit 0, 159 passed. It was 149 before the rebuild.
+- Changed files: `adhd.html`, `docs/roadmap.md`, this report,
+  `.claude/skills/design-review/SKILL.md`, `tests/myth-fact.spec.js`,
+  `tests/smoke.spec.js` and the new `tests/deck.spec.js`.
+
+## Review fixes
+1. **Girls card.** Shortened to 85 words, using your wording with two changes
+   (below).
+2. **Overdiagnosis card.** Now reads: "Dr. James Best, who chaired a child and
+   young people's health group in 2021, said..." There is no saved copy of the
+   newsGP article, so this uses only fact A13 and the date in the [11b] source
+   entry. The Read more line for [11b] still says "newsGP (RACGP)", because
+   that is the publisher's name in facts.md.
+3. **Causes.** The parent training sentence is gone. [63] is no longer cited, so
+   it is off Read more. The roadmap now notes that A56 needs a place on a
+   treatment or support page.
+4. **Types.** "There are three types of ADHD. The CDC calls them
+   presentations." The paragraph now cites [54] only, since it no longer
+   mentions NIMH.
+5. **Title.** "ADHD | Different Minds".
+
+Where your wording went further than the facts, and what I changed:
+- "inattentive children" became "children with inattentive ADHD". Fact A43 is
+  about children with ADHD.
+- "are more likely to go undiagnosed" became "studies show ... are more likely
+  to go undiagnosed". A43 says Understood reports this as what studies show.
+
+I also changed "Dr James Best, then chair of" to the wording in fix 2. The card
+gives no year, so "then" pointed to nothing.
+
+### Other pages' titles
+Yes, they need the same change. None of the other 23 pages uses "Different
+Minds". I changed none of them.
+
+| Current pattern | Pages |
+|---|---|
+| "... \| Understanding Learning Disabilities" | index, simulations, real-voices, other-learning-differences, dysgraphia, speech-language, processing-speed, sim-adhd, sim-dyslexia, sim-dyscalculia |
+| "... \| ADHD" (or Dyslexia, Dyscalculia) | adhd-inattentive, adhd-hyperactive-impulsive, adhd-combined, adhd-eval, dyslexia-eval, dyscalculia-eval |
+| No site name | dyslexia, dyslexia-spectrum, dyscalculia, dyscalculia-symptoms, executive-function, reflection-adhd, reflection-dyslexia |
+
+`sim-adhd.html` is the one to fix first: "ADHD Simulation | Understanding
+Learning Disabilities" files ADHD under learning disabilities, which CLAUDE.md
+rules out.
+
+## Still open: needs your decision
+1. **Diagnosis, third paragraph.** Your review didn't mention this, so it is
+   unchanged. The page says "the CDC tells health care providers" to collect
+   reports. The saved CDC page shows these steps are the American Academy of
+   Pediatrics' guideline, and it says "mental health workers involved with their
+   care". Fact A8 drops both points. Suggested wording, after A8 is updated:
+   "For children and teens ages 4 to 18, the CDC says the American Academy of
+   Pediatrics' guideline recommends that health care providers get reports from
+   parents or guardians, school staff and any mental health workers involved in
+   the child's care. Providers also get information from the child or teen, use
+   rating scales, and rule out other conditions that can cause similar
+   symptoms. [8]"
+2. **A note in facts.md looks wrong.** The boys and girls note says Understood
+   doesn't tie girls being missed to hyperactivity "in so many words". The saved
+   copy of [58] (line 39) does: "Part of the reason is that ADHD can look
+   different in boys than in girls. Girls tend to have less trouble with
+   hyperactivity..." The card is still accurate, but it reads as if only the AAP
+   makes the link.
+3. **What helps.** facts.md has checked treatment and school support facts
+   (A14 to A16, A56). The page has no section for them. Should it?
+4. **Phone card height.** Every card takes the height of the longest one. On a
+   390px phone that is now 578px, against 405px in the mockup.
+5. **Adults' symptoms.** Your December 16 note allows saying some adults'
+   symptoms become less severe (NIMH). It has no numbered fact row, so it isn't
+   on the page. Add one?
+6. **[11b] is a ⚠ source.**
+7. **Optional additions:** the symptom counts (A6) in Diagnosis, and the video
+   game example (A45) on the hyperfocus card.
+8. "Earlier studies found it" (your wording) is a little firmer than A62's
+   "Most earlier estimates suggested".
+
+## Sections
+Built: hero, what is ADHD, types, causes, diagnosis, myth or fact, simulation,
+read more. All fit the skill's order.
+
+Not built: what it isn't, signs, effects on school and life, what helps. Neither
+the old page nor the mockup had them. My first report called these gaps, but
+facts exist for at least signs (A39, A42) and what helps.
+
+## "Then" notes
+| Note | Status |
+|---|---|
+| Name three presentations without ranking them | Applied |
+| Girls card with both sources' views | Applied, then shortened |
+| Myth card rewording ("direct" not "regulate", no "significantly") | Applied |
+| Fuller executive function wording (with "children") | Applied |
+| Parenting line in Causes | Applied, without the parent training sentence |
+| Laws note, subpage notes | Not about this page |
+| December 16 decision: credit "often lasts into adulthood" to [50] and [55] | Applied, after the fact-checker found I had missed it |
+
+## Old claims and content removed
+- The "Learning Disability" label.
+- "Affecting focus, impulse control, and daily functioning" and "impacts how the
+  brain functions".
+- The unqualified executive function claim.
+- "Most common type".
+- "Primarily influenced by genetic and neurodevelopmental factors" and "highly
+  heritable, runs in families".
+- The dopamine and norepinephrine paragraph.
+- Premature birth and low birth weight.
+- The old diagnosis wording about patterns over time, interviews and records.
+- The old overdiagnosis claims ("both overdiagnosis and underdiagnosis happen",
+  "especially in milder cases", "underdiagnosed in many groups").
+- "Not a character flaw", "regulating attention consistently" and
+  "significantly impact".
+- "Click here to learn more" links.
+
+## Sources
+Cited and listed: 5, 8, 8b, 10, 11, 11b (⚠), 49, 50, 51, 54, 55, 57, 58, 59,
+60, 62, 64, 66. [7] and [63] are not on the page. [11] uses the PMC8042533 link
+from facts.md.
+
+## Differences from design/mockups/final-adhd.html
+| Where | Difference | Reason |
+|---|---|---|
+| Top | No mockup banner | Skill |
+| Title | "ADHD \| Different Minds" | Review fix 5 |
+| Hero | Cites [50][51], not [50] | The fact's row lists both |
+| What is ADHD | First sentence cites [50][55] | December 16 decision |
+| What is ADHD | Longer executive function text, definition in its own paragraph | Your wording |
+| Types intro | New first two sentences, [54] only | Review fix 4 |
+| Types intro | "Their type can change too" became "a person's presentation may change too" | The fact says "may" |
+| Hyperactive-impulsive | "They may interrupt others a lot, and it is hard for them to wait their turn." | The fact's hedging |
+| Causes | New two-sentence parenting paragraph above the columns | "Then" note; below the columns it would sit with no space |
+| Genes | Adds the one-third figure and the rare single-change case | A11 |
+| Brain development | Adds "Understood says" and a sentence on ongoing research | Credit; so it doesn't read as a proven cause |
+| Other risks | Adds other pregnancy factors and child health conditions | A28 |
+| Diagnosis | Fuller criteria and evaluation wording | A7, A8 |
+| Diagnosis box | Adds "ages 3 to 17" | A5 |
+| Overdiagnosis card | New description of Dr. Best | Credit; review fix 2 |
+| Girls card | Rewritten | "Then" note; review fix 1 |
+| Grow-out-of-it card | Full criteria wording, including "or lower its quality" | A7 |
+| Read more | Full titles for [5], [51], [55]; adds [57], [62] | facts.md, roadmap |
+
+Not visible: `aria-label="Source n"` on citations, `class="reads sources-list"`
+on the list, `design.css`, and `js/site.js`, `js/menu.js` and `js/deck.js` in
+place of the mockup's inline scripts.
+
+## Test changes
+Only the changes approved in the roadmap:
+- `tests/myth-fact.spec.js`: took `adhd.html` out of the old quiz loop, rewrote
+  the two overdiagnosis tests for the new card deck, replaced the third-answer
+  test with "every card has all three buttons", and required at least one card
+  in the 200% text test.
+- `tests/smoke.spec.js`: the reduced-motion link tests read the target from the
+  clicked link.
+- `tests/deck.spec.js`: new, 12 tests.
+
+No other test failed, and the review fixes needed no test changes. "Every card
+has all three buttons" now exists in two files because the roadmap asked for
+both. The roadmap still says these changes are "Not made yet", and still lists
+[63] for Read more.
+
+## Checks
+- **Fact-checker, full page** (first round, changed no files): no wrong numbers
+  and nothing from "Not confirmed" or "Claims to avoid". I fixed its wording and
+  citation findings, except open item 1. Those first-round fixes have not been
+  run through it again.
+- **Fact-checker, review fixes:** all four changed passages supported. It found
+  the missing "studies show" and the unanchored "then". I fixed both and it
+  passed the two edited sentences.
+- **Not fully verified:** [11b], [54], [57] and [62] have no saved copy, so
+  their sentences were checked against facts.md only. The same is true of [10],
+  [11], [49], [59] and [63] from the first round. No real screen reader was used.
+- **Accessibility:** axe found nothing at 1440px or 390px after answering a
+  card. No sideways scroll, including at 200% text at 1440, 390 and 360px. All
+  93 tab stops have visible focus. The phone menu was checked by hand in the
+  first round; the header hasn't changed since.
+- **Known problem:** at 200% text on a 390px phone,
+  "deficit/hyperactivity" and "neurodevelopmental" break in the middle of a word
+  in the hero. The fix belongs in `design.css` (probably `hyphens: auto`,
+  untested), so I didn't make it.
+- **Design review:** nothing off-system; only `design.css` is used.
+- **Links:** every link into and out of the page lands, including `#what-is`,
+  `#types`, `#diagnosis` and `#quiz`. Only design mockups link to `#quiz`. No
+  ids need to change.
+- **Shared changes needed:** the hyphenation fix above.
+
+## Screenshots
+In `screenshots/`, retaken after the fixes, same names:
+- `adhd-rebuilt-1440.png`
+- `adhd-rebuilt-390.png`
+- `adhd-rebuilt-390-200text.png`
+- `adhd-rebuilt-card3-answer-1440.png`
+- `adhd-rebuilt-card3-answer-390.png`
+
+## Where the topic-page skill fell short
+The skill is not edited. Each row is a place where it was unclear, missing
+something or left me to guess.
+
+### Reading
+| Problem | Exact change |
+|---|---|
+| I missed a "Decided" item in the audit plan. | §1: "`docs/audit-plan.md`: the topic's sections, every 'Decided' list, and every note under 'Then' that names this page, this topic or all pages." |
+| The roadmap held required rebuild notes, but §1 doesn't list it. It only appears in §9, after the page is written. | §1, add: "`docs/roadmap.md`: any rebuild notes and approved test changes for this topic." |
+| The notes under the facts.md tables limit how facts can be worded. §1 doesn't mention them. | §1: "the topic's section and every note under its tables" |
+| facts.md differed from its saved source (A8), and one note looks wrong. | §3, add: "If facts.md and a saved copy disagree, don't edit facts.md. Report it and ask." |
+
+### What goes on the page
+| Problem | Exact change |
+|---|---|
+| Facts exist for sections that neither the old page nor the mockup has. I guessed: don't build them. | §2, add: "Build the sections the current page or the mockup has. If facts.md could support another, list its fact numbers in the report and ask." |
+| A note put a treatment fact in Causes. | §2, add: "Every sentence must answer its section's question (no treatment in Causes). If a note asks for one that doesn't, ask." |
+| Nothing says where a note's new sentence goes. | §2, add: "Put it in the section the note names, before any list or columns. If the shared CSS has no spacing there, say so." |
+| I shortened facts and lost part of a credit, and one edit widened who the sentence was about. | §3, add: "When shortening, keep every layer of credit ('Understood says studies show') and describe people as the fact does ('children with inattentive ADHD', not 'inattentive children')." |
+| Naming two organizations' words for one thing added nothing. | §3, add: "Use the common word and at most one official term." |
+| An acronym and an unexplained group reached the page. | §3, add: "Don't use an organization's acronym in body text. Describe it in plain words using only facts.md and saved copies, and report it if they don't say enough." |
+| "Then" had no year to point to, and "Dr" was in Australian style. | §3, add: "Give the year when a sentence reports a past role or opinion. Use US spelling and style ('Dr.'), except inside quotes and titles." |
+| Nothing limits card length, and one long card made every card tall. | §5, add: "Keep each explanation under about 90 words. The longest one sets the height of every card." |
+| The skill says to keep the current title. | §2 page shell: replace "keep the current page's `<title>`" with "set `<title>` to '<Topic> \| Different Minds'". |
+
+### Sources
+| Problem | Exact change |
+|---|---|
+| A fact's row can list a source that doesn't support the sentence. | §4: "Cite the numbers in the fact's row that support that sentence, checked against the quotes under the table. A 'Then' or 'Decided' note that names sources wins." |
+| Which year to list. | §4, add: "Use the latest reviewed or modified year in the Sources entry, otherwise the publication year." |
+| Which article title to use. | §4: "Link text is the article's full title in sentence case, subtitle included." |
+
+### Tests and checks
+| Problem | Exact change |
+|---|---|
+| "Never edit tests" doesn't cover the main session. | §8 and §9.2, add: "If you are the main session and docs/roadmap.md lists approved test changes, make exactly those." |
+| Later pages will need the same test changes, and the skill doesn't say which. | §9.2, add: "Expect two: add the page to `rebuilt` in `tests/deck.spec.js` and remove it from the loop in `tests/myth-fact.spec.js`. List any card tests of its own." |
+| What to do with fact-checker findings. | §9.1, add: "Fix findings that stay within facts.md, report the rest, then run it again on the changed sentences." |
+| The fact-checker can't convert PDFs. | §9.1, add: "If the page cites a PDF, run tools/pdf-to-text first and give it the output file." |
+| Some sources have no saved copy, so "checked" means less for them. | §9.1, add: "Ask it to list the sources with no saved copy, and repeat that list in the report." |
+| Screenshot names are not set. | §9.4: "`screenshots/<topic>-rebuilt-1440.png`, `-390.png`, `-390-200text.png`, and one answered card at each width." |
+| Where the report goes. | §10, add: "Write it to `docs/<topic>-rebuild-report.md`." |
+| Nothing asks for a list of new wording, which is what needs review. | §10, add: "Every sentence that differs from the current page and the mockup, with the reason." |
+
+### Likely to matter on the next pages
+These didn't come up for ADHD, because it had a mockup.
+
+| Problem | Exact change |
+|---|---|
+| The hero's text lines are ADHD's own decoration, but the shell copies the ADHD hero. | §2, add: "Leave out the text lines on other topics." |
+| Only ADHD has a simulation picture in `img/`. | §2, add: "If the topic has a simulation and no `img/sim-<topic>.png`, take a screenshot of it and add it." |
+| Nothing says which number goes in a "Did you know?" box. | §2, add: "Use the Design system's rule: one checked number a reader should remember, at most once per section. Name your choice in the report." |
