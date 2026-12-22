@@ -53,14 +53,16 @@ for (const motion of ['reduce', 'no-preference']) {
       };
     });
     await page.goto('/adhd.html');
-    await page.locator('#what-is a.cite').first().click();
+    const cite = page.locator('#what-is a.cite').first();
+    const target = String(await cite.getAttribute('href'));
+    await cite.click();
     // @ts-ignore
     const calls = await page.evaluate(() => window.__scrollCalls);
     expect(calls).toEqual([motion === 'reduce' ? 'auto' : 'smooth']);
     if (motion === 'reduce') {
       // No animation: the source is already in view right after the click.
-      await expect(page.locator('#source-5')).toBeInViewport();
+      await expect(page.locator(target)).toBeInViewport();
     }
-    await expect(page.locator('#source-5')).toBeFocused();
+    await expect(page.locator(target)).toBeFocused();
   });
 }
