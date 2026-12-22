@@ -34,7 +34,7 @@ const MAX_TOASTS = 3;
 const toastMessages = [
   "Group chat: Are we sitting together at lunch?",
   "Reminder: Math homework due tonight",
-  "Google Classroom: New assignment posted",
+  "Class website: New assignment posted",
   "Text from Mom: What time is practice over?",
   "Team chat: Quizlet link for vocab quiz",
   "School app: Bus route delayed 10 minutes",
