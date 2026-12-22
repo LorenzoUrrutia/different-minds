@@ -4,7 +4,7 @@
 const { test, expect } = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
 
-const rebuilt = ['adhd.html'];
+const rebuilt = ['adhd.html', 'dyslexia.html', 'dyscalculia.html', 'dysgraphia.html', 'speech-language.html', 'processing-speed.html'];
 
 /** @param {import('@playwright/test').Page} page */
 const shownCard = (page) => page.locator('.deck .flip:not([hidden])');
@@ -68,6 +68,8 @@ for (const file of rebuilt) {
         await page.keyboard.press('Enter');
         const verdict = card.locator('.verdict');
         await expect(verdict).toBeFocused();
+        // The answered card's front can't be reached any more.
+        await expect(card.locator('[data-choice]').first()).toBeHidden();
         await expect(verdict).toHaveText(/^It's (a myth|a fact|complicated)\.$/);
         await expect(verdict).toHaveAccessibleDescription(/^You chose: Fact\. /);
         const description = await verdict.evaluate((v) =>

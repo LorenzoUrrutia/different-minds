@@ -34,10 +34,11 @@ test('the hub links to each topic page with descriptive link text', async ({ pag
 for (const [file] of topics) {
   test(`${file}: every Myth/Fact card is a myth answered from cited facts`, async ({ page }) => {
     await page.goto(`/${file}`);
-    const cards = page.locator('.myth-fact-card');
+    const cards = page.locator('.deck .flip');
     expect(await cards.count()).toBeGreaterThan(0);
-    for (const expl of await cards.evaluateAll((cs) => cs.map((c) => c.getAttribute('data-explanation') || ''))) {
-      expect(expl, 'explanation cites a source').toMatch(/\[\d+[a-z]?\]/);
+    for (const card of await cards.all()) {
+      await expect(card.locator('.verdict')).toHaveText("It's a myth.");
+      expect(await card.locator('.face.back > p').textContent(), 'explanation cites a source').toMatch(/\[\d+[a-z]?\]/);
     }
   });
 }
@@ -46,11 +47,11 @@ test('the DLD pictures match the ASHA figures and have text alternatives', async
   await page.goto('/speech-language.html');
   const young = page.getByRole('img', { name: /aged 4 to 6/ });
   const ten = page.getByRole('img', { name: /aged 10/ });
-  await expect(young.locator('.dld-cell--filled')).toHaveCount(8);
-  await expect(ten.locator('.dld-cell--filled')).toHaveCount(6);
-  await expect(young.locator('.dld-cell')).toHaveCount(100);
-  await expect(page.locator('.dld-figure')).toContainText('7.58% to 8.5%');
-  await expect(page.locator('.dld-figure')).toContainText('6.4%');
+  await expect(young.locator('.sq.on')).toHaveCount(8);
+  await expect(ten.locator('.sq.on')).toHaveCount(6);
+  await expect(young.locator('.sq')).toHaveCount(100);
+  await expect(page.locator('figure.hundreds')).toContainText('7.58% to 8.5%');
+  await expect(page.locator('figure.hundreds')).toContainText('6.4%');
 });
 
 test('the home page links to every topic with descriptive link text', async ({ page }) => {
