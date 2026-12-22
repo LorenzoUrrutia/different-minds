@@ -356,7 +356,7 @@ Suggested card (corrected): "ADHD is overdiagnosed." Answer: **It's debated.** A
 | ID | Fact | Source |
 | --- | --- | --- |
 | A14 | For preschoolers (ages 4–5), the first treatment the American Academy of Pediatrics (AAP) recommends is evidence-based parent training in behavior management and/or behavioral classroom interventions, if available. | [9b] |
-| A15 | For ages 6–11, the AAP recommends FDA-approved medication along with parent training and/or classroom behavioral interventions (preferably both). For teens, it recommends medication with the teen's agreement, and encourages training or behavioral interventions if available. | [9b] |
+| A15 | Corrected December 22, 2026: For ages 6–11, the AAP recommends FDA-approved medication along with parent training and/or classroom behavioral interventions (preferably both). For teens (ages 12–17), it recommends FDA-approved medication with the teen's agreement, and encourages evidence-based training interventions and/or behavioral interventions, if available. | [9b] |
 | A16 | For school-age children and teens (6–17), the AAP says educational interventions and individual supports (school environment, class placement, instructional placement and behavioral supports) are a necessary part of any treatment plan, and often include an IEP or 504 plan. | [9b] |
 
 Don't give medical advice or name specific medications on the site. Point readers to their doctor.
