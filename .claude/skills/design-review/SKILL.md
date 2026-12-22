@@ -90,7 +90,7 @@ One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round e
 
 ### Heroes
 - Home hero: navy, white headline, one white button ("Choose a learning difference"), one underlined text link ("Try a simulation"). No picture. Use only on the home page.
-- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. ADHD adds a strip of text lines with highlights (attention).
+- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. So does an h2 or a card statement with a long word Chrome can't hyphenate, such as "Developmental" or "dysgraphia". ADHD adds a strip of text lines with highlights (attention).
 
 ### Topic tiles
 White card with a flat, straight 6px topic bar across the top (square top corners, 10px bottom corners), drawing, topic name in navy, short summary that starts with "Learn" and says only what the page covers. The whole tile is one link. Three per row on desktop, one on phones. No folder tabs. Use to choose a topic. On the home page the tiles come directly under the hero.

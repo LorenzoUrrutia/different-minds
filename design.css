@@ -56,8 +56,8 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 .cite { font-size: 0.85em; white-space: nowrap; }
 .note { font-size: 1rem; color: var(--ink-2); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.skip { position: absolute; left: var(--s1); top: -100px; background: var(--white); padding: var(--s1) var(--s2); z-index: 10; font-weight: 700; }
-.skip:focus { top: var(--s1); }
+.skip { position: absolute; left: var(--s1); top: 0; transform: translateY(-110%); background: var(--white); padding: var(--s1) var(--s2); z-index: 10; font-weight: 700; }
+.skip:focus { top: var(--s1); transform: none; }
 
 /* ---------- Header and footer: navy on every page */
 .site-head { border-bottom: 1px solid var(--navy-line); }
@@ -107,9 +107,14 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
    The width is in em, so text at normal size never changes. */
 main[data-topic] .wrap { container-type: inline-size; }
 @container (max-width: 12em) {
-  .hero--topic .lede, main[data-topic] :is(h2, h3) { hyphens: auto; hyphenate-limit-chars: 12 5 8; }
-  /* A name with a long word ("Dyscalculia") shrinks to fit its line instead of splitting. */
+  .hero--topic .lede, .read a { hyphens: auto; hyphenate-limit-chars: 12 5 8; }
+  .hero--topic .on-page h2, .face .statement, .face .verdict, main[data-topic] :is(h2, h3) { hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+  /* Chrome doesn't hyphenate capitalized words or names like "dysgraphia". A page title, heading or
+     card statement with a long one gets class="long-name" and shrinks to fit instead of splitting. */
   .hero--topic h1.long-name { font-size: min(3rem, 17cqi); }
+  main[data-topic] h2.long-name { font-size: min(1.6rem, 13cqi); }
+  .face .statement.long-name { font-size: min(2rem, 14cqi); }
+  .read a { font-size: min(1em, 8.5cqi); }
 }
 .on-page { margin-top: var(--s3); }
 .on-page h2 { font-size: 1.05rem; margin: 0 0 var(--s1); }
@@ -206,7 +211,7 @@ main[data-topic] .wrap { container-type: inline-size; }
   background: var(--topic-strong); color: var(--topic-on); border-radius: var(--r-card); padding: var(--s4); }
 .face[hidden] { display: flex; }
 .face p { max-width: 75ch; }
-.face .statement { font-size: clamp(2rem, 4vw + 0.5rem, 3.5rem); font-weight: 800; line-height: 1.15; max-width: 24ch; margin: 0; overflow-wrap: anywhere; hyphens: auto; }
+.face .statement { font-size: clamp(2rem, 4vw + 0.5rem, 3.5rem); font-weight: 800; line-height: 1.15; max-width: 24ch; margin: 0; overflow-wrap: anywhere; }
 .choices { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: auto; padding-top: var(--s3); }
 .face button { font: inherit; font-weight: 700; min-height: 44px; min-width: 6rem; padding: 0.6rem 1.2rem; border: 0; border-radius: var(--r);
   background: var(--white); color: var(--ink); cursor: pointer; }
@@ -217,7 +222,7 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .result { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s2); margin-bottom: var(--s1); }
 .result p { margin: 0; min-width: 0; }
 .result { max-width: 100%; }
-.verdict { font-size: 1.8rem; font-weight: 800; overflow-wrap: anywhere; hyphens: auto; }
+.verdict { font-size: 1.8rem; font-weight: 800; overflow-wrap: anywhere; }
 /* the hidden longest answer holds the space, so choosing never changes the height */
 .picked { display: grid; font-size: 1rem; min-width: 0; }
 .picked p { grid-area: 1 / 1; }
