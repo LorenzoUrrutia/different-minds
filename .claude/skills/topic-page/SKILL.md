@@ -12,43 +12,68 @@ One run rebuilds one main page (`<topic>.html`). Subpages (types, evaluation,
 executive function) are not part of it. CLAUDE.md applies to everything here.
 "Ask" means ask Lorenzo, or report to whoever gave you the task and wait.
 
-## 0. Before starting
-`design.css`, `js/deck.js` and `js/menu.js` must exist. If one is missing, stop
-and report it.
+## Who does what
+Several page workers may run at once in this folder, sharing one test server.
+A session that runs this skill on its own does both jobs.
+
+### Page worker
+- Edit only `<topic>.html`, this topic's images in `img/`, its screenshots in
+  `screenshots/` and `docs/<topic>-rebuild-report.md`. Put scratch files in a
+  temp folder outside the project.
+- Never run a git command that changes anything. Never edit the roadmap, tests,
+  `design.css`, `style.css`, `js/`, other docs or pages, or `design/mockups/`.
+  If the page needs a shared change, describe it in the report and don't work
+  around it in the page.
+- Don't run `npm test` or start agents. Check your own page (section 8).
+- Never start or stop the server. It is at `http://127.0.0.1:4173/`; if it
+  isn't answering, ask.
+- Write the report (section 10). The page isn't done until the main session has
+  run its checks.
+
+### Main session
+- Before starting workers: `design.css`, `js/deck.js` and `js/menu.js` exist,
+  and `npx http-server -p 4173 -c-1 -s .` is running in the background. Leave
+  it running until every worker has finished. `npm test` reuses it.
+- After the workers finish, run section 9 for every page.
+- Make the test changes `docs/roadmap.md` lists as approved, and make shared
+  changes only after Lorenzo agrees.
+- Don't commit a page until Lorenzo has reviewed it.
 
 ## 1. Read first
-- `docs/facts.md`: the topic's section, "How to use this file", "Claims to
-  avoid" and the matching entries under "Sources".
-- `docs/audit-plan.md`: the topic's sections and every note under "Then" that
-  names this page, this topic or all pages.
+- `docs/facts.md`: the topic's section with every note under its tables, "How
+  to use this file", "Claims to avoid" and the matching "Sources" entries.
+- `docs/audit-plan.md`: the topic's sections, every "Decided" list, and every
+  note under "Then" that names this page, this topic or all pages.
+- `docs/roadmap.md`: rebuild notes and approved test changes for this topic.
 - The current `<topic>.html`.
 - "Design system" in `.claude/skills/design-review/SKILL.md`.
-- `design/mockups/final-adhd.html` and `final-home.html`.
+- `design/mockups/final-adhd.html` and `final-home.html`. They show the design,
+  not approved wording: facts.md and the "Then" notes win.
 
-The mockups show the design. Their wording is not approved copy: where it
-differs from facts.md or a "Then" note, follow facts.md and the note.
-
-## 2. Page order
+## 2. Page order and content
 1. Hero: topic name, one definition with its source, "On this page"
 2. What is it (`what-is`)
-3. What it isn't, if the page has it (`what-it-isnt`)
-4. Types or profiles, if any (`types`)
-5. Signs, if any (`signs`)
+3. What it isn't (`what-it-isnt`)
+4. Types or profiles (`types`)
+5. Signs (`signs`)
 6. Causes (`causes`)
 7. Diagnosis (`diagnosis`)
-8. How it affects school and life, if the page has it (`effects`)
-9. What helps or Getting support, if any (`what-helps`)
+8. How it affects school and life (`effects`)
+9. What helps or Getting support (`what-helps`)
 10. Myth or fact (`quiz`)
-11. Simulation, if any (`sim`), saying it is an approximation
+11. Simulation (`sim`)
 12. Read more (`sources`)
 
-- Every section needs checked facts. Leave out any section with none and report
-  it as a gap. Never fill a gap from memory.
+- Build the sections the current page has (for ADHD, also the mockup's). Leave
+  out any with no checked facts and report it. If facts.md could support a
+  section the page doesn't have, list its fact numbers and ask.
 - If the current page has a section that doesn't fit this order (such as
-  "Speech or language?" or "Feelings and anxiety"), keep it. Put it where you
-  think it fits, and say where and why in the report.
-- A "Then" note that removes or renames a section beats this order. For
-  example, the dyslexia profiles go away.
+  "Speech or language?"), keep it, place it where it fits, and say where and
+  why. A "Then" note that removes or renames a section beats this order.
+- Every sentence answers its section's question (no treatment in Causes). If a
+  note asks for one that doesn't, leave it out and ask.
+- A new sentence from a note goes in the section the note names, before any
+  list or columns. If the shared CSS has no spacing there, say so.
 
 ### Page shell
 Start from the header, footer and section markup in `final-adhd.html`, then:
@@ -56,36 +81,52 @@ Start from the header, footer and section markup in `final-adhd.html`, then:
 - Load `design.css` instead of `final.css`.
 - Replace the inline scripts with `js/site.js`, `js/menu.js` and, if the page
   has myth cards, `js/deck.js`, at the end of `<body>`.
-- Set `data-topic` on `<main>`, and keep the current page's `<title>`.
-- Images go in `img/`. The ADHD simulation picture is `img/sim-adhd.png`.
+- Set `data-topic` on `<main>`, and `<title>` to "<Topic> | Different Minds".
+- The strip of text lines in the hero is ADHD only.
+- Images go in `img/`. If the topic has a simulation and no
+  `img/sim-<topic>.png`, screenshot the simulation and add it.
+- Pick any "Did you know?" number by the Design system's rule, and name your
+  choice in the report.
 
-## 3. Facts
-- Use only facts listed in the facts.md tables. Never use "Not confirmed",
-  "Pending", "Gaps" or "Claims to avoid" items.
-- Plain language, but keep numbers and hedging words exactly ("often",
-  "about", "may", "some people propose"). Keep the credit when a fact or note
-  names who says it.
+## 3. Facts and wording
+- Use only facts in the facts.md tables, never "Gaps" or "Claims to avoid".
+- Keep numbers and hedging words exactly ("often", "about", "may", "some
+  people propose").
+- When shortening, keep every layer of credit ("Understood says studies show")
+  and describe people as the fact does ("children with inattentive ADHD", not
+  "inattentive children").
+- Use the common word and at most one official term.
+- CDC is fine as it is. Write other organizations' names in full. Describe a
+  person or group in plain words using only facts.md and saved copies; if they
+  don't say enough, report it.
+- Give the year when a sentence reports a past role or opinion. Use US spelling
+  and style ("Dr."), except in quotes and titles.
 - Apply every "Then" note for this page.
-- If two notes conflict, a note conflicts with a fact, or a fact you need is
-  missing, stop and ask.
+- If notes or facts conflict, a fact you need is missing, or facts.md and a
+  saved copy in `docs/sources/` disagree, don't go beyond the facts. Report it
+  and ask.
 
-## 4. Source numbers
-The number on the page is the number in facts.md, letter suffix included.
-Never renumber.
-- Cite every number in the fact's row, unless a note says which one to use:
+## 4. Sources
+- The number on the page is the number in facts.md, letter suffix included.
+  Never renumber.
+- Cite the numbers in the fact's row that support that sentence, checked
+  against the quotes under the table. A "Then" or "Decided" note that names
+  sources wins.
   `<a class="cite" href="#source-11b" aria-label="Source 11b">[11b]</a>`
-- Read more lists exactly the numbers cited on the page, including inside myth
-  cards, in order (8, 8b, 10):
+- Read more lists exactly the numbers cited on the page, myth cards included,
+  in order (8, 8b, 10):
   `<ul class="reads sources-list">` with `<li class="read" id="source-11b">`
-- Organization, year and URL come from the facts.md "Sources" entry. The link
-  text is the article's name.
+- Organization and URL come from the "Sources" entry. The year is its latest
+  reviewed or modified year, otherwise the publication year. The link text is
+  the article's full title in sentence case, subtitle included.
 - Report every ⚠ source the page cites.
 
 ## 5. Myth cards
 - All three buttons (Myth, Fact, It's complicated) appear on every card, so the
   choices don't give away the answer.
 - Verdicts are "It's a myth.", "It's a fact." or "It's complicated."
-- Each explanation cites its sources.
+- Each explanation cites its sources and stays under about 90 words. The
+  longest one sets the height of every card.
 - Keep the current page's statements and answers unless a note changes them.
   Ask before adding or removing a card, or changing an answer.
 - Copy the card markup from `final-adhd.html`.
@@ -97,41 +138,48 @@ drawings are in `design/mockups/make_final.py`. No people, nothing copied.
 
 ## 7. Links and ids
 Keep existing section ids, even where they differ from section 2 (for example
-`dyscalculia.html#symptoms`). Before finishing, search the site for
-`<topic>.html#` and check each link lands. List any id or link that has to
+`dyscalculia.html#symptoms`). Search the site for links into the page and check
+each one lands, and check every link out of it. List any id or link that has to
 change.
 
-## 8. What you may edit
-You may edit `<topic>.html` and add image files for it in `img/`.
+## 8. Worker checks
+Run these on your page only. Scripts can use the project's Playwright and axe
+with `NODE_PATH="$PWD/node_modules" node <temp folder>/check.js`.
+- axe reports nothing at 1440px and 390px, also after answering a card.
+- Everything works by keyboard and focus is always visible.
+- No sideways scroll at 360px, or at 200% text, and no words cut mid-word.
+- Links (section 7).
+- design-review and accessibility-review, skipping their full test suite step.
+- Screenshots, then look at them: `screenshots/<topic>-rebuilt-1440.png`,
+  `-390.png`, `-390-200text.png`, and one answered card at each width
+  (`-card<n>-answer-1440.png`, `-390.png`).
+- Search `tests/` for the page's name and list the test changes it needs (file,
+  test name, what to change). Expect two: add the page to `rebuilt` in
+  `tests/deck.spec.js`, and remove it from the loop in
+  `tests/myth-fact.spec.js`. Never bend the page to pass an old test.
 
-Never edit tests. Don't touch `design.css`, `style.css`, `js/`, `tests/`,
-`docs/`, other pages or `design/mockups/`. If the page needs a shared change, describe it in your
-report and don't work around it in the page. The same applies to fixes the
-review skills suggest.
-
-## 9. Checks
-1. fact-checker agent on the page's text. Tell it to compare every sentence,
-   card and source entry with docs/facts.md, to report problems, and not to
-   change any file. If you can't start agents, report that this check is still
-   needed.
-2. `npm test`, judged by its exit code. Tests that still expect the old page
-   will fail. Never edit a test or bend the page to pass one. List each change
-   the page needs (file, test name, what to change). The main session makes
-   them after Lorenzo approves. `docs/roadmap.md` may already list approved
-   changes for this page; check your list against it.
-3. design-review and accessibility-review.
-4. Screenshots at 1440px and 390px in `screenshots/`. Look at them.
-
-Don't commit until Lorenzo has reviewed the page.
+## 9. Main session checks
+1. fact-checker agent on the page. Tell it to compare every sentence, card and
+   source entry with docs/facts.md, to start from the worker's fact numbers, to
+   list sources with no saved copy, to report problems, and not to change any
+   file. If the page cites a PDF, run `tools/pdf-to-text` first and give it the
+   output file. Fix findings that stay within facts.md, report those that need
+   facts.md to change, then run it again on the changed sentences. If you can't
+   start agents, report that this check is still needed.
+2. Make the approved test changes, then `npm test`. If a test fails that has no
+   approved change, report it.
+3. Add the results of both, and the sources with no saved copy, to the page's
+   report.
 
 ## 10. Report
-- Sections built, and gaps left out
-- Sections that didn't fit the page order, and where you put them
-- Test changes the page needs
+Write `docs/<topic>-rebuild-report.md`:
+- A table of every sentence on the page, cards and boxes included: the fact
+  numbers behind it and, if it differs from the current page or the mockup,
+  why.
+- Sections built, left out, or placed outside the page order
 - Each "Then" note: applied, or why not
 - Old claims and content removed
 - Sources cited, with ⚠ ones named
-- Ids or links that must change
-- Shared changes needed
+- Test changes, shared changes, and ids or links that must change
 - Results of each check, the screenshot names, and what you couldn't verify
 - Decisions Lorenzo needs to make
