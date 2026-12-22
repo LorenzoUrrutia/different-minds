@@ -1,0 +1,229 @@
+/* Styles for rebuilt pages. Pages not rebuilt yet use style.css.
+   A page or element sets its topic once with data-topic, and every color below follows.
+   The values are described in the Design system section of the design-review skill. */
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/AtkinsonHyperlegibleNext-Variable.ttf") format("truetype");
+  font-weight: 200 800; font-display: swap;
+}
+:root {
+  --ink: #2D2520;
+  --ink-2: #5F5550;
+  --white: #FFFFFF;
+  --navy: #2A3B57;
+  --navy-soft: #E4E7EE;   /* soft buttons */
+  --navy-tint: #EFF1F5;   /* section backgrounds on non-topic pages */
+  --navy-line: #C9CED9;   /* header rule */
+  --font: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --s1: 0.5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2rem; --s5: 2.5rem; --s6: 4rem;
+  --r: 6px;
+  --r-card: 10px;
+  --max: 1100px;
+}
+
+/* ---------- Topic colors: strong (heroes, myth cards, tile line), on (text on
+   strong), dark (text, links, rules, drawings), tint (section backgrounds). */
+[data-topic="adhd"]             { --topic-strong: #E2AE22; --topic-on: var(--ink);   --topic-dark: #6B4C00; --topic-tint: #F9E8B4; }
+[data-topic="dyslexia"]         { --topic-strong: #6B2D5C; --topic-on: var(--white); --topic-dark: #54204A; --topic-tint: #F1DFEA; }
+[data-topic="dyscalculia"]      { --topic-strong: #BF4A17; --topic-on: var(--white); --topic-dark: #8A3009; --topic-tint: #F9DCCB; }
+[data-topic="dysgraphia"]       { --topic-strong: #1D6C96; --topic-on: var(--white); --topic-dark: #134F70; --topic-tint: #D6E9F2; }
+[data-topic="speech-language"]  { --topic-strong: #EB949B; --topic-on: var(--ink);   --topic-dark: #8B2C3D; --topic-tint: #FBDFE1; }
+[data-topic="processing-speed"] { --topic-strong: #4A7332; --topic-on: var(--white); --topic-dark: #345421; --topic-tint: #E0EBD3; }
+
+/* ---------- Base */
+* { box-sizing: border-box; }
+html { scroll-padding-top: var(--s2); }
+body { margin: 0; color: var(--ink); background: var(--white); font-family: var(--font);
+  font-size: 1.125rem; line-height: 1.6; overflow-wrap: break-word; }
+svg, img { max-width: 100%; }
+a { color: var(--navy); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+main[data-topic] a:not(.btn) { color: var(--topic-dark); }
+a:focus-visible, button:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 var(--s2); font-weight: 800; }
+h1 { font-size: clamp(2.4rem, 4vw + 1.2rem, 4.25rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem); }
+h3 { font-size: 1.25rem; font-weight: 700; }
+p { margin: 0 0 var(--s2); max-width: 65ch; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--s3); }
+.band { padding: var(--s6) 0; }
+.band--navy-tint { background: var(--navy-tint); }
+.band--topic { background: var(--topic-tint); }
+.cite { font-size: 0.85em; white-space: nowrap; }
+.note { font-size: 1rem; color: var(--ink-2); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: var(--s1); top: -100px; background: var(--white); padding: var(--s1) var(--s2); z-index: 10; font-weight: 700; }
+.skip:focus { top: var(--s1); }
+
+/* ---------- Header and footer: navy on every page */
+.site-head { border-bottom: 1px solid var(--navy-line); }
+.topnav { max-width: var(--max); margin: 0 auto; padding: var(--s1) var(--s3); display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s3); }
+.topnav a { color: var(--navy); font-weight: 600; text-decoration: none; padding: var(--s1) 0; }
+.topnav a:hover { text-decoration: underline; }
+.topnav .brand { font-weight: 800; margin-right: auto; }
+.topnav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; }
+.nav-links { display: contents; }
+.topnav .menu-btn { display: none; align-items: center; gap: var(--s1); }
+.menu-btn::after { content: ""; width: 0.45em; height: 0.45em; border: solid; border-width: 0 2px 2px 0; transform: translateY(-0.12em) rotate(45deg); }
+.menu-btn[aria-expanded="true"]::after { transform: translateY(0.12em) rotate(-135deg); }
+.site-foot { background: var(--navy); color: var(--white); padding: var(--s6) 0 var(--s5); }
+.site-foot a { color: var(--white); }
+.site-foot a:focus-visible { outline-color: var(--white); }
+.foot-grid { display: grid; gap: var(--s4) var(--s3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.site-foot h2 { font-size: 1.25rem; margin-bottom: var(--s1); }
+.site-foot h3 { font-size: 1rem; margin: var(--s2) 0 0.25rem; }
+.site-foot ul { list-style: none; margin: 0; padding: 0; }
+.site-foot li a { display: inline-block; padding: 0.2rem 0; }
+.foot-note { max-width: none; margin: var(--s5) 0 0; padding-top: var(--s3); border-top: 1px solid var(--navy-line); font-size: 1rem; }
+
+/* ---------- Buttons: navy, 6px corners, at least 44px tall */
+.btn { display: inline-block; max-width: 100%; min-height: 44px; padding: 0.6rem 1.1rem; border: 0; border-radius: var(--r);
+  background: var(--navy); color: var(--white); font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; }
+.btn:hover { text-decoration: underline; }
+.btn--soft { background: var(--navy-soft); color: var(--navy); }
+.btn--white { background: var(--white); color: var(--navy); }
+.btn[aria-disabled="true"] { background: var(--white); color: var(--ink-2); box-shadow: inset 0 0 0 2px var(--navy-line); cursor: default; text-decoration: none; }
+
+/* ---------- Hero: home (navy, no picture) */
+.hero--home { background: var(--navy); color: var(--white); padding: var(--s6) 0; }
+.hero--home h1 { max-width: 18ch; }
+.hero--home .lede { font-size: 1.35rem; max-width: 44ch; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--s4); }
+.hero--home a:not(.btn) { color: var(--white); font-weight: 700; }
+.hero--home a:focus-visible { outline-color: var(--white); }
+
+/* ---------- Hero: topic pages (the topic's strong shade) */
+.hero--topic { background: var(--topic-strong); color: var(--topic-on); padding: var(--s5) 0; }
+main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
+.hero--topic a:focus-visible { outline-color: var(--topic-on); }
+.hero--topic h1 { font-size: clamp(3rem, 7vw + 1rem, 6rem); margin-bottom: var(--s1); }
+.hero--topic .lede { font-size: 1.3rem; max-width: 46ch; }
+.on-page { margin-top: var(--s3); }
+.on-page h2 { font-size: 1.05rem; margin: 0 0 var(--s1); }
+.on-page ul { list-style: none; margin: 0; padding: 0; columns: 2 12rem; column-gap: var(--s4); max-width: 34rem; }
+.on-page li { padding: 0.15rem 0; }
+.on-page a { font-weight: 700; }
+.hero-strip { display: block; width: 100%; height: auto; margin-top: var(--s4); }
+
+/* ---------- Topic tiles: white, topic line on top, three per row on desktop */
+.tiles { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.tile { position: relative; display: flex; flex-direction: column; background: var(--white); border-radius: 0 0 var(--r-card) var(--r-card);
+  padding: var(--s3); border-top: 6px solid var(--topic-strong); }
+.tile h3 { font-size: 1.5rem; margin-bottom: var(--s1); }
+.tile h3 a { color: var(--navy); text-decoration: none; }
+.tile h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-card); }
+.tile:hover h3 a { text-decoration: underline; }
+.tile h3 a:focus-visible { outline: none; }
+.tile:has(a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+.tile p { margin: 0; }
+
+/* ---------- Line illustrations (tiles, simulation cards, ADHD types and causes): dark shade lines, light fill */
+.spot { display: block; width: 76px; height: 76px; margin-bottom: var(--s2);
+  color: var(--topic-dark); --spot-fill: color-mix(in srgb, var(--topic-strong) 35%, var(--white)); }
+
+/* ---------- Home sections */
+.two-col { display: grid; gap: var(--s3) var(--s6); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.sim-feature { display: grid; gap: var(--s4); align-items: center; background: var(--topic-tint); border-radius: var(--r-card);
+  padding: var(--s4); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.sim-feature figure { margin: 0; }
+.sim-feature img, .sim-banner img { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--white); }
+.sim-feature h3 { font-size: 1.6rem; }
+.sims { list-style: none; margin: var(--s3) 0; padding: 0; display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.sim { display: flex; flex-direction: column; align-items: flex-start; background: var(--topic-tint); border-radius: var(--r-card); padding: var(--s4); }
+.sim .btn { margin-top: auto; }
+.paths { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: var(--s4) var(--s3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.paths > li { border-top: 4px solid var(--navy); padding-top: var(--s2); }
+.paths ul { list-style: none; margin: 0; padding: 0; }
+.paths ul a { display: inline-block; padding: 0.3rem 0; font-weight: 700; }
+
+/* ---------- Did you know? */
+.dyk { background: var(--topic-tint); border-radius: var(--r-card); padding: var(--s3); margin: var(--s4) 0; max-width: 46rem; }
+.band--topic .dyk, .band--topic .link-card { background: var(--white); }
+.dyk h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+.dyk p { margin: 0; font-size: 1.2rem; }
+.dyk .big { display: block; margin: var(--s1) 0; color: var(--topic-dark); font-size: clamp(2.8rem, 3vw + 1.8rem, 4.2rem); font-weight: 800; line-height: 1.05; }
+.dyk .whole { display: inline-block; }
+.split { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s3) var(--s6); }
+.split-main { flex: 3 1 26rem; min-width: 0; }
+.split-main > :last-child { margin-bottom: 0; }
+.split > .dyk { flex: 1 1 17rem; margin: 0; }
+.ratio { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s2); }
+.ratio .sq { width: 20px; height: 20px; border-radius: 3px; background: var(--white); box-shadow: inset 0 0 0 2px var(--topic-dark); }
+.ratio .sq.on { background: var(--topic-dark); }
+
+/* ---------- Link cards, types, causes */
+.link-card { background: var(--topic-tint); border-radius: var(--r-card);
+  padding: var(--s2) var(--s3); max-width: 46rem; margin-top: var(--s3); }
+.link-card p { margin: 0; }
+.link-card a { font-weight: 700; }
+.types, .causes { display: grid; gap: var(--s3); margin: var(--s4) 0 0; padding: 0; list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.types li { background: var(--white); border-radius: var(--r-card); padding: var(--s3); }
+.types p, .causes dd p { margin: 0; }
+.causes dt { font-weight: 800; font-size: 1.2rem; margin-bottom: var(--s1); padding-top: var(--s2); border-top: 4px solid var(--topic-dark); }
+.causes dd { margin: 0; }
+
+/* ---------- Myth or fact: one large card filled with the topic color */
+.deck { margin-top: var(--s3); }
+.deck-count { font-weight: 700; margin: 0 0 var(--s1); }
+/* Every card and both sides share one grid cell, so the card is always as tall
+   as the longest explanation and the page never jumps. */
+.stack, .flip-inner { display: grid; }
+.flip, .face { grid-area: 1 / 1; }
+.flip { display: grid; perspective: 1200px; }
+.flip[hidden], .face[hidden] { visibility: hidden; }
+.flip[hidden] { display: grid; }
+.flip-inner { transition: transform 0.18s ease-in; }
+.flip.is-turning .flip-inner { transform: rotateY(90deg); }
+.face { display: flex; flex-direction: column; align-items: flex-start; min-width: 0;
+  background: var(--topic-strong); color: var(--topic-on); border-radius: var(--r-card); padding: var(--s4); }
+.face[hidden] { display: flex; }
+.face p { max-width: 75ch; }
+.face .statement { font-size: clamp(2rem, 4vw + 0.5rem, 3.5rem); font-weight: 800; line-height: 1.15; max-width: 24ch; margin: 0; overflow-wrap: anywhere; hyphens: auto; }
+.choices { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: auto; padding-top: var(--s3); }
+.face button { font: inherit; font-weight: 700; min-height: 44px; min-width: 6rem; padding: 0.6rem 1.2rem; border: 0; border-radius: var(--r);
+  background: var(--white); color: var(--ink); cursor: pointer; }
+.face button:hover { text-decoration: underline; }
+.face button:focus-visible, .face .verdict:focus-visible { outline-color: var(--topic-on); }
+main[data-topic] .face a, .face a { color: var(--topic-on); }
+.face a:focus-visible { outline-color: var(--topic-on); }
+.result { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s2); margin-bottom: var(--s1); }
+.result p { margin: 0; min-width: 0; }
+.result { max-width: 100%; }
+.verdict { font-size: 1.8rem; font-weight: 800; overflow-wrap: anywhere; hyphens: auto; }
+/* the hidden longest answer holds the space, so choosing never changes the height */
+.picked { display: grid; font-size: 1rem; min-width: 0; }
+.picked p { grid-area: 1 / 1; }
+.picked .sizer { visibility: hidden; }
+.face .again { margin-top: auto; }
+.deck-nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
+
+/* ---------- Simulation banner (topic pages) */
+.sim-banner { display: grid; gap: var(--s4); align-items: center; background: var(--white); border-radius: var(--r-card); padding: var(--s4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+
+/* ---------- Read more at the end: a plain numbered list, two columns when there is room */
+.reads { list-style: none; margin: var(--s3) 0 0; padding: 0; columns: 2 24rem; column-gap: var(--s6); }
+.read { position: relative; break-inside: avoid; border-top: 1px solid var(--navy-line); padding: 0.6rem 0 0.6rem 3rem; }
+.read .num { position: absolute; left: 0; top: 0.6rem; }
+.read .who { margin: 0; color: var(--ink-2); font-size: 0.95rem; line-height: 1.4; }
+.read a { font-weight: 600; overflow-wrap: anywhere; }
+.read p:last-child { margin: 0; }
+
+@media (max-width: 40rem) {
+  .wrap { padding: 0 clamp(12px, 4vw, 24px); }
+  .band { padding: var(--s5) 0; }
+  .hero--home { padding: var(--s5) 0; }
+  .face, .sim-feature, .sim, .sim-banner, .dyk, .link-card, .types li { padding: clamp(12px, 4vw, 24px); }
+  .has-menu .menu-btn { display: inline-flex; }
+  .has-menu .nav-links { display: none; }
+  .has-menu .nav-links.is-open { display: flex; flex-direction: column; width: 100%; margin-top: var(--s1); }
+  .has-menu .nav-links a { display: flex; align-items: center; min-height: 44px; border-top: 1px solid var(--navy-line); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner { transition: none; }
+}
