@@ -615,6 +615,33 @@ Notes from the fact-check (December 22, 2026), checked against the saved copies 
 
 Myths: none of the current cards.
 
+### ADHD symptoms in adults (December 22, 2026; checked against sources December 22, 2026: 1 confirmed, 0 corrected, 0 not confirmed)
+
+Drafted December 22, 2026 at Lorenzo's request, from the saved copy of [55]. It gives a number to the point in Lorenzo's December 16, 2026 decision (docs/audit-plan.md): pages say ADHD "often lasts into adulthood" ([50], [55]), paired where there's room with this one.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A67 | The National Institute of Mental Health (NIMH) says ADHD symptoms often continue into the teen years and adulthood. Adults, including older adults, can show inattention, restlessness and impulsivity, although in some people those symptoms become less severe and less impairing. | [55] |
+
+Source sentences ([55]):
+- "Symptoms often continue into the teen years and adulthood."
+- "Adults, including older adults, can show inattention, restlessness, and impulsivity, although, in some people, those symptoms become less severe and less impairing."
+
+Notes for the check:
+- Keep "some people". Don't write that symptoms fade for most adults, that they go away, or that people outgrow ADHD.
+- "Less impairing" means the symptoms get in the way less. The source gives no number, age or reason.
+
+Gaps: how many adults this applies to.
+
+Notes from the fact-check (December 22, 2026), checked against the saved copy of [55] only:
+- A67 confirmed. Both source sentences are in the copy word for word, and "often", "can show" and "in some people" are kept.
+- Scope: the second sentence is about adults, so "some people" means some adults. "Those symptoms" means the three it names (inattention, restlessness and impulsivity), not every ADHD symptom.
+- The two sentences come from different sections: the first from "How is ADHD diagnosed?", the second from "Does ADHD look the same in everyone?", under "ADHD symptoms may change as a person gets older." They can sit together: both are about ADHD symptoms in adulthood, and A67 doesn't say one causes or explains the other.
+- The next source sentence says adults "may also be irritable, have a low tolerance for frustration and stress, or experience frequent or intense mood changes." So don't use A67 to suggest that ADHD is mild in adults.
+- Conflicts with existing facts: none. A4 ("can last") and A29 ("often lasts") are about ADHD lasting; A67 is about symptoms. A38 (children "do not just grow out of these behaviors") agrees, because less severe doesn't mean gone. [58] goes further ("some symptoms can lessen or disappear as they get older"); that is Understood's wording, so don't credit it to NIMH.
+
+Myths: none of the current cards.
+
 ## Dyslexia
 
 D1–D4, D6, D7, D9, D11, D16 checked against sources December 9, 2026. D5, D8, D10, D12, D14, D15 checked against sources (saved copies) December 10, 2026. D13 checked against sources (saved copies) December 10, 2026: corrected, and [19] replaced by [67].
