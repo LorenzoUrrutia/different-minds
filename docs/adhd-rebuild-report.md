@@ -251,9 +251,9 @@ These didn't come up for ADHD, because it had a mockup.
 ## Update
 
 December 22, 2026. This section replaces anything above that disagrees with it.
-Open items 1, 2, 3 and 8 and the hyphenation problem are done. The changes to
-`adhd.html`, its new screenshots and this section are not committed. Nothing
-was pushed.
+Open items 1, 2, 3 and 8 and the hyphenation problem are done. Lorenzo
+approved committing `adhd.html` and this report. The screenshots stay out of
+git (`.gitignore`). Nothing was pushed.
 
 ### Commits
 | Commit | What | Checked |
@@ -261,6 +261,7 @@ was pushed.
 | `5abaf04` | `docs/facts.md`: A8 and the boys and girls note | Both match the saved copies of [8] and [58] |
 | `f24242f` | Titles on 23 pages; `dyslexia-spectrum.html` is now "Dyslexia signs and symptoms" | Only the `<title>` line changed on each page |
 | `bc8c570` | `design.css`: long hero words at large text | See below |
+| `bc307f4` | `docs/facts.md`: A15 for teens | Matches the full text of [9b] |
 
 ### npm test
 Every run passed with exit code 0 and 159 tests: before the titles commit,
@@ -354,5 +355,6 @@ only the abbreviation.
    dyslexia. Should I look for checked definitions?
 3. **Saved copies of [9b] and [63].** Neither is in `docs/sources/`. Should I
    save both? [63] still needs a word-for-word check.
-4. **Commit `adhd.html`?** It waits for your review.
+4. **Commit `adhd.html`: done,** together with this report.
 5. Open items 4 to 7 above are still open. The roadmap also still says A56 needs
+   a place on a page; it now has one, in What helps.
