@@ -172,13 +172,20 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 /* ---------- Myth or fact: one large card filled with the topic color */
 .deck { margin-top: var(--s3); }
 .deck-count { font-weight: 700; margin: 0 0 var(--s1); }
-.flip { perspective: 1200px; }
-.flip[hidden], .face[hidden] { display: none; }
+/* Every card and both sides share one grid cell, so the card is always as tall
+   as the longest explanation and the page never jumps. */
+.stack, .flip-inner { display: grid; }
+.flip, .face { grid-area: 1 / 1; }
+.flip { display: grid; perspective: 1200px; }
+.flip[hidden], .face[hidden] { visibility: hidden; }
+.flip[hidden] { display: grid; }
 .flip-inner { transition: transform 0.18s ease-in; }
 .flip.is-turning .flip-inner { transform: rotateY(90deg); }
-.face { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; min-height: 20rem;
-  background: var(--topic-strong); color: var(--topic-on); border-radius: var(--r-card); padding: var(--s5); }
-.statement { font-size: clamp(1.6rem, 2vw + 1rem, 2.4rem); font-weight: 800; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
+.face { display: flex; flex-direction: column; align-items: flex-start; min-width: 0;
+  background: var(--topic-strong); color: var(--topic-on); border-radius: var(--r-card); padding: var(--s4); }
+.face[hidden] { display: flex; }
+.face p { max-width: 75ch; }
+.face .statement { font-size: clamp(2rem, 4vw + 0.5rem, 3.5rem); font-weight: 800; line-height: 1.15; max-width: 24ch; margin: 0; overflow-wrap: anywhere; hyphens: auto; }
 .choices { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: auto; padding-top: var(--s3); }
 .face button { font: inherit; font-weight: 700; min-height: 44px; min-width: 6rem; padding: 0.6rem 1.2rem; border: 0; border-radius: var(--r);
   background: var(--white); color: var(--ink); cursor: pointer; }
@@ -186,8 +193,14 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .face button:focus-visible, .face .verdict:focus-visible { outline-color: var(--topic-on); }
 main[data-topic] .face a, .face a { color: var(--topic-on); }
 .face a:focus-visible { outline-color: var(--topic-on); }
-.verdict { font-size: 1.8rem; font-weight: 800; margin-bottom: 0.25rem; }
-.picked { font-size: 1rem; }
+.result { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s2); margin-bottom: var(--s1); }
+.result p { margin: 0; min-width: 0; }
+.result { max-width: 100%; }
+.verdict { font-size: 1.8rem; font-weight: 800; overflow-wrap: anywhere; hyphens: auto; }
+/* the hidden longest answer holds the space, so choosing never changes the height */
+.picked { display: grid; font-size: 1rem; min-width: 0; }
+.picked p { grid-area: 1 / 1; }
+.picked .sizer { visibility: hidden; }
 .face .again { margin-top: auto; }
 .deck-nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
 
@@ -195,14 +208,13 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .sim-banner { display: grid; gap: var(--s4); align-items: center; background: var(--white); border-radius: var(--r-card); padding: var(--s4);
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 
-/* ---------- Read more at the end */
-.reads { list-style: none; margin: var(--s3) 0 0; padding: 0; display: grid; gap: var(--s3);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
-.read { background: var(--topic-tint, var(--navy-tint)); border-radius: var(--r-card); padding: var(--s3); }
-.read .who { margin: 0 0 var(--s1); color: var(--ink-2); font-size: 1rem; }
-.read a { font-weight: 700; overflow-wrap: anywhere; }
+/* ---------- Read more at the end: a plain numbered list, two columns when there is room */
+.reads { list-style: none; margin: var(--s3) 0 0; padding: 0; columns: 2 24rem; column-gap: var(--s6); }
+.read { position: relative; break-inside: avoid; border-top: 1px solid var(--navy-line); padding: 0.6rem 0 0.6rem 3rem; }
+.read .num { position: absolute; left: 0; top: 0.6rem; }
+.read .who { margin: 0; color: var(--ink-2); font-size: 0.95rem; line-height: 1.4; }
+.read a { font-weight: 600; overflow-wrap: anywhere; }
 .read p:last-child { margin: 0; }
-.band--navy-tint .read { background: var(--white); }
 
 /* ---------- Color check sheet */
 .check-hero { padding: var(--s4) 0; }
@@ -221,17 +233,10 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
   .band { padding: var(--s5) 0; }
   .hero--home { padding: var(--s5) 0; }
   .face, .sim-feature, .sim, .sim-banner, .dyk, .link-card, .types li { padding: clamp(12px, 4vw, 24px); }
-  .face { min-height: 18rem; }
   .has-menu .menu-btn { display: inline-flex; }
   .has-menu .nav-links { display: none; }
   .has-menu .nav-links.is-open { display: flex; flex-direction: column; width: 100%; margin-top: var(--s1); }
   .has-menu .nav-links a { display: flex; align-items: center; min-height: 44px; border-top: 1px solid var(--navy-line); }
-  /* sources: a compact numbered list instead of boxes */
-  .reads { display: block; }
-  .read, .band--navy-tint .read { position: relative; background: none; border-radius: 0; border-top: 1px solid var(--navy-line); padding: 0.6rem 0 0.6rem 3rem; }
-  .read .num { position: absolute; left: 0; top: 0.6rem; }
-  .read .who { margin: 0; font-size: 0.95rem; line-height: 1.4; }
-  .read a { font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) {
   .flip-inner { transition: none; }

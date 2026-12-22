@@ -77,11 +77,11 @@ SPOTS.update({
      + blobs(37, [(55, 73)], 4) + blobs(46, [(55, 67)], 4),
  # many small marks along a strand of DNA
  "genes": helix(),
- # the same four steps, reached later on the lower line
- "development": f'<path d="M4 32 H76 M4 72 H76" {S(1.5)}/>'
-     + "".join(f'<path d="M{a + 3.5} 34 L{b + 3.5} {70 - h}" {S(1.2)} {DASH}/>' for a, b, h in ((8, 8, 6), (22, 28, 11), (36, 48, 16), (50, 68, 21)))
-     + "".join(box(a, 31 - h, 7, h, CC, 1.5) for a, h in ((8, 6), (22, 11), (36, 16), (50, 21)))
-     + "".join(box(b, 71 - h, 7, h, FILLED, 1.5) for b, h in ((8, 6), (28, 11), (48, 16), (68, 21))),
+ # two matching winding paths; the marker on the top one is further along
+ "development": "".join(
+       f'<path d="M7 {y} C17 {y-16} 29 {y-16} 40 {y} S63 {y+16} 73 {y}" fill="none" stroke-width="11" stroke-linecap="round" style="stroke:var(--spot-fill)"/>'
+       f'<path d="M7 {y} C17 {y-16} 29 {y-16} 40 {y} S63 {y+16} 73 {y}" {S(2.5)}/>' for y in (20, 60))
+     + f'<circle cx="57.6" cy="32" r="7.5" {CC}/><circle cx="22.4" cy="48" r="7.5" {CC}/>',
  # four different things, joined by dashed lines to a dashed box
  "risks": "".join(f'<path d="M22 {y} L54 40" {S(1.5)} {DASH}/>' for y in (10, 30, 50, 70))
      + box(6, 4, 12, 12, CC, 2) + f'<path d="M12 23 L19 36 H5 Z" {CC}/><path d="M12 42 L20 50 L12 58 L4 50 Z" {CC}/>'
@@ -184,7 +184,7 @@ def reads(sources):
 
 # ------------------------------------------------------------- topics and tiles
 TILES = [
-    ("adhd", "adhd.html", "ADHD", "Learn what ADHD is, explore its three types, and understand how it affects attention, impulse control, and daily life."),
+    ("adhd", "adhd.html", "ADHD", "Learn what ADHD is, what its three types are, and how it affects daily life."),
     ("dyslexia", "dyslexia.html", "Dyslexia", "Learn what dyslexia is, what signs to look for in children and adults, and how it is diagnosed."),
     ("dyscalculia", "dyscalculia.html", "Dyscalculia", "Learn what dyscalculia is, what signs to look for at different ages, and how it is diagnosed."),
     ("dysgraphia", "dysgraphia.html", "Dysgraphia", "Learn what dysgraphia is, how to spot it, and what helps in class and at home."),
@@ -283,9 +283,9 @@ def deck():
     for i, (correct, st, expl) in enumerate(MYTHS):
         cards += f'''<div class="flip"{" hidden" if i else ""}><div class="flip-inner">
 <div class="face front"><p class="statement" id="m{i}">{st}</p>{choices(f"m{i}")}</div>
-<div class="face back" hidden><p class="verdict" tabindex="-1" aria-describedby="p{i} e{i}">{VERDICT[correct]}</p><p class="picked" id="p{i}"></p><p id="e{i}">{expl}</p><button type="button" class="again">Try this card again</button></div>
+<div class="face back" hidden><div class="result"><p class="verdict" tabindex="-1" aria-describedby="p{i} e{i}">{VERDICT[correct]}</p><div class="picked"><p id="p{i}"></p><p class="sizer" aria-hidden="true">You chose: {LABEL["complicated"]}.</p></div></div><p id="e{i}">{expl}</p><button type="button" class="again">Try this card again</button></div>
 </div></div>'''
-    return f'''<div class="deck"><p class="deck-count">Card 1 of {len(MYTHS)}</p>{cards}
+    return f'''<div class="deck"><p class="deck-count">Card 1 of {len(MYTHS)}</p><div class="stack">{cards}</div>
 <div class="deck-nav"><button type="button" class="btn btn--soft" data-step="-1" aria-disabled="true">Previous card</button><button type="button" class="btn" data-step="1">Next card</button></div>
 <p class="visually-hidden" role="status"></p></div>'''
 
@@ -320,7 +320,7 @@ DECK_JS = """<script>
     card.classList.add('is-turning'); setTimeout(swap, 180);
   }
   cards.forEach(function (card) {
-    var verdict = card.querySelector('.verdict'), picked = card.querySelector('.picked');
+    var verdict = card.querySelector('.verdict'), picked = card.querySelector('.picked p');
     card.querySelectorAll('[data-choice]').forEach(function (b) {
       b.addEventListener('click', function () {
         picked.textContent = 'You chose: ' + b.textContent + '.';
