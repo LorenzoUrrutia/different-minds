@@ -247,3 +247,112 @@ These didn't come up for ADHD, because it had a mockup.
 | The hero's text lines are ADHD's own decoration, but the shell copies the ADHD hero. | §2, add: "Leave out the text lines on other topics." |
 | Only ADHD has a simulation picture in `img/`. | §2, add: "If the topic has a simulation and no `img/sim-<topic>.png`, take a screenshot of it and add it." |
 | Nothing says which number goes in a "Did you know?" box. | §2, add: "Use the Design system's rule: one checked number a reader should remember, at most once per section. Name your choice in the report." |
+
+## Update
+
+December 22, 2026. This section replaces anything above that disagrees with it.
+Open items 1, 2, 3 and 8 and the hyphenation problem are done. The changes to
+`adhd.html`, its new screenshots and this section are not committed. Nothing
+was pushed.
+
+### Commits
+| Commit | What | Checked |
+|---|---|---|
+| `5abaf04` | `docs/facts.md`: A8 and the boys and girls note | Both match the saved copies of [8] and [58] |
+| `f24242f` | Titles on 23 pages; `dyslexia-spectrum.html` is now "Dyslexia signs and symptoms" | Only the `<title>` line changed on each page |
+| `bc8c570` | `design.css`: long hero words at large text | See below |
+
+### npm test
+Every run passed with exit code 0 and 159 tests: before the titles commit,
+before the `design.css` commit, and on the final `adhd.html`. The last two ran
+`npm test` as two halves at the same time (`--shard=1/2` and `--shard=2/2`,
+80 + 79 tests), each with its own exit code.
+
+### Hero fix
+- The words are too wide for the line at 200% on a 390px phone, so they still
+  split, but now with a hyphen: "deficit/hyper-activity" and
+  "neurodevel-opmental". Keeping them whole would mean smaller text.
+- Plain `hyphens: auto`, which I suggested above, also re-wrapped the hero at
+  normal text size. The rule now applies only when the hero is under 12em wide.
+- Before and after screenshots are pixel-identical at 100% text (1440, 768, 390
+  and 360px) and at 200% on 1440px. At 200% on 390px, nothing outside the intro
+  sentence moved.
+- Still there: a few long words in the Read more link titles break without a
+  hyphen at 200% ("hyperactivity" at 390px, four words at 360px).
+
+### Changed wording
+| Where | Now | Facts |
+|---|---|---|
+| What is ADHD | "Most earlier estimates suggested it affects about a third to half of children with ADHD." | A62 [66] |
+| Diagnosis, third paragraph, first sentence | Your approved wording | A8 [8] |
+| Diagnosis, third paragraph, second sentence | "The guideline also recommends getting information from the child or teen, using rating scales, and ruling out other conditions that can cause similar symptoms." | A8 [8] |
+
+The last one differs from the wording in open item 1. "Providers also get..."
+said what providers do, but A8 says what the guideline recommends.
+
+### What helps: full text
+| Part | Text | Facts |
+|---|---|---|
+| Intro | These are general recommendations from the American Academy of Pediatrics and the CDC, not advice for any one child. Families can talk with their child's doctor about treatment. | Framing; follows the note under A16 |
+| Intro | The CDC says behavior therapy is an effective treatment for ADHD that can improve a child's behavior, self-control and self-esteem. | A56 [63] |
+| Under 6 | For ages 4 to 5, the American Academy of Pediatrics recommends starting with evidence-based parent training in behavior management, behavioral classroom interventions, or both, if available. | A14 [9b] |
+| Under 6 | For children under 6, the CDC says parent training in behavior management is the recommended first choice of treatment. The CDC says it helps change problem behaviors by building parenting skills, improving the relationship between parents and their child, and helping children manage their own behaviors. | A56 [63] |
+| Ages 6 to 11 | The American Academy of Pediatrics recommends medication approved by the Food and Drug Administration (FDA), along with parent training, behavioral classroom interventions, or preferably both. | A15 [9b] |
+| Teens | For ages 12 to 17, the American Academy of Pediatrics recommends FDA-approved medication, with the teen's agreement. It also encourages evidence-based training interventions, behavioral interventions, or both, if available. | A15 [9b], corrected |
+| Help at school | For ages 6 to 17, the American Academy of Pediatrics says educational interventions and individual supports are a necessary part of any treatment plan. Supports include the school environment, class placement, instructional placement and behavioral supports. They often include an Individualized Education Program (IEP) or a 504 plan. | A16 [9b] |
+
+The full name of "IEP" comes from the saved copy of [8] and fact S5. A16 has
+only the abbreviation.
+
+### Layout
+- No new pattern and no new CSS. The four parts use `.two-col`, the two-column
+  layout with h3 headings from the home page mockup. It has no drawings.
+- The new section is white, so the ones after it switched: Myth or fact and Read
+  more are now tinted, and the simulation section is white. A white simulation
+  box would disappear there, so it uses the home page's tinted box
+  (`.sim-feature`). That class adds 2rem of space above the box.
+- `.two-col` adds no space above itself, so "Under 6" sits a little close to the
+  paragraph before it. Fixing that needs a change in `design.css`.
+- "On this page" links to the section. Read more gained [9b] and [63].
+
+### Fact-checker (report only, changed no files)
+- No wrong numbers and nothing without a fact behind it. The two age ranges are
+  separate and credited separately.
+- **Fixed:** the second Diagnosis sentence (above), the missing CDC credit on
+  "helps change problem behaviors", and "Supports cover", which read as a
+  complete list.
+- **Rechecked:** all three reworded sentences are supported.
+- **Teens:** it found that A15 left out the age range and "FDA-approved". Both are
+  corrected (decision 1).
+- **Sources disagree:** [8] is the CDC's summary of the same AAP guideline, and
+  it differs from [9b]. It says ages 4 to 6 and then 6 and up, so age 6 is in
+  both groups. It also recommends parent training or classroom interventions
+  along with medication for teens, where [9b] only encourages them. The page
+  follows [9b], the AAP's own statements.
+- **How sources were read:** [8] and [66] from saved copies. [9b] from its full
+  text, downloaded today: A14, corrected A15, A16 and every sentence citing it
+  are confirmed. [63] was read online as excerpts, not word for word. [53], the
+  full guideline, was blocked by a browser check and not used.
+
+### Other checks
+- axe: nothing at 1440px or 390px, also after answering a card.
+- No sideways scroll at 360px, or at 200% text on 360, 390 and 1440px.
+- All 102 tab stops show focus. Every same-page link lands, and every Read more
+  entry is cited.
+- Design review: no off-system colors, sizes or patterns.
+- Retaken with the same names: all five `screenshots/adhd-rebuilt-*.png`.
+- Not checked: a real screen reader, and browsers other than Chrome. Where the
+  hero words split can differ between browsers.
+
+### Decisions for Lorenzo
+1. **Teens: done.** You asked for A15 to be corrected. It now gives ages 12 to 17,
+   "FDA-approved" medication and "evidence-based" training, matching the full
+   text of [9b], and the Teens paragraph follows it. The A15 change is
+   committed by itself.
+2. **"504 plan" and "behavioral classroom interventions"** aren't explained on
+   the page. A14 to A16 don't define them. S5 describes 504 plans, but for
+   dyslexia. Should I look for checked definitions?
+3. **Saved copies of [9b] and [63].** Neither is in `docs/sources/`. Should I
+   save both? [63] still needs a word-for-word check.
+4. **Commit `adhd.html`?** It waits for your review.
+5. Open items 4 to 7 above are still open. The roadmap also still says A56 needs
