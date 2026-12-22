@@ -17,7 +17,7 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - Numbered markers (01/02/03) unless the content is truly a sequence.
 - Fade-in-on-scroll sections and hover-lift on every card.
 - Near-black `#111` instead of real black; monospace for small labels.
-- Tailwind default colors (for example `#7c3aed`, violet-600) and a set of equally bright rainbow shades, one per topic.
+- Tailwind default colors (for example `#7c3aed`, violet-600) and pure rainbow topic colors that are all equally bright, especially violet, electric blue, neon orange and hot pink.
 - Clip-art illustration formula: the same thick black outline and flat fill on everything, objects in white circle badges, very literal objects.
 - Thick black outlines on buttons, cards and sections; pill-shaped buttons and chips everywhere.
 - The default hero: headline on the left, illustration on the right, two pill buttons underneath; a row of pill chips as "on this page" links.
@@ -36,10 +36,81 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - Screenshot each changed page at desktop (1440px) and phone (390px) width and look at the screenshots, not just the code.
 - Go through every item in section 1 and name where it appears, or confirm it does not.
 - For each visible design choice (color, border, shape, layout), say which part of the subject it comes from. If the only reason is "it looks nice", remove it or replace it.
-- Check the system: every color is a topic color, a tint of one, or already in `style.css`; every illustration matches the one style; spacing comes from the scale. Name anything off-system and fix it, or ask the owner before adding it.
+- Check the system: every color, size and pattern is in the Design system section below (or already in `style.css` on pages not yet moved to it); every illustration matches the one style; spacing comes from the scale. Name anything off-system and fix it, or ask the owner before adding it.
 - For each decoration (illustration, tint, callout, motion), name its reason in the subject. If there isn't one, remove it and say what it was.
 - Motion only answers a person's action (flipping a card, opening a section) and is turned off under `prefers-reduced-motion`.
 - Check the copy: sentence case, no "click here", every link names its destination. Don't change facts, citations, simulation or reflection text while doing this; ask the owner instead.
 
 ## 4. Report
 - List the tells found and fixed, anything off-system that was fixed, decorations removed for having no reason, and anything that needs the owner's decision.
+
+## Design system
+Taken from the final mockups (`design/mockups/final.css` and `final-*.html`). Real pages still use `style.css` until the owner approves moving them. The owner picked a color per topic, so that is not a tell here.
+
+### Colors
+| Variable | Hex | Use |
+|---|---|---|
+| `--navy` | `#2A3B57` | Site color: home hero, footer, main buttons, nav, tile names, links and rules on pages with no topic |
+| `--navy-soft` | `#E4E7EE` | Soft button (Previous card) |
+| `--navy-tint` | `#EFF1F5` | Section and source backgrounds on pages with no topic |
+| `--navy-line` | `#C9CED9` | Header rule, footer rule, disabled button border |
+| `--ink` | `#2D2520` | Body text, headings, focus ring, text on mustard and pink |
+| `--ink-2` | `#5F5550` | Notes, source credits, disabled button text |
+| `--white` | `#FFFFFF` | Page background, tiles, cards, text on navy, plum, burnt orange, ink blue and leaf green |
+
+Each topic sets four variables once with `data-topic` on `<main>` or on the element.
+
+| Topic (`data-topic`) | `--topic-strong` | `--topic-on` | `--topic-dark` | `--topic-tint` |
+|---|---|---|---|---|
+| ADHD, mustard (`adhd`) | `#E2AE22` | ink | `#6B4C00` | `#F9E8B4` |
+| Dyslexia, plum (`dyslexia`) | `#6B2D5C` | white | `#54204A` | `#F1DFEA` |
+| Dyscalculia, burnt orange (`dyscalculia`) | `#BF4A17` | white | `#8A3009` | `#F9DCCB` |
+| Dysgraphia, ink blue (`dysgraphia`) | `#1D6C96` | white | `#134F70` | `#D6E9F2` |
+| Speech and language, eraser pink (`speech-language`) | `#EB949B` | ink | `#8B2C3D` | `#FBDFE1` |
+| Slow processing speed, leaf green (`processing-speed`) | `#4A7332` | white | `#345421` | `#E0EBD3` |
+
+- Strong: topic hero, myth card, tile top line. Text on it is `--topic-on`.
+- Dark: text, links, rules and drawing lines on white or on the tint.
+- Tint: section backgrounds. Drawings are filled with 35% strong mixed with white.
+- Never use the mustard or pink strong shade for text or icons on white, or behind white text.
+- Use these exact hexes. Don't brighten them or swap in other shades. If a pair fails contrast, tell the owner instead of changing it.
+- Always show the topic's name next to its color.
+
+### Font, type and spacing
+- Atkinson Hyperlegible Next (`fonts/`, self-hosted, variable 200 to 800).
+- Body `1.125rem`, line height 1.6. h1 `clamp(2.4rem, 4vw + 1.2rem, 4.25rem)`; topic hero h1 `clamp(3rem, 7vw + 1rem, 6rem)`; h2 `clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem)`; h3 `1.25rem`. h1 and h2 weight 800.
+- Spacing scale: `--s1` 0.5rem, `--s2` 1rem, `--s3` 1.5rem, `--s4` 2rem, `--s5` 2.5rem, `--s6` 4rem.
+- Corners: 6px buttons (`--r`), 10px cards (`--r-card`). Content width 1100px. Sections are `--s6` tall on desktop and `--s5` on phones.
+
+### Drawings
+One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round ends, filled shapes in the dark shade, light fill of 35% strong. Drawings are decorative (`aria-hidden`), and the words beside them say everything. No people, no clip-art brains, no icons in circles.
+- Tiles and simulation cards: lines of text, ten-frame and number line, handwriting on ruled lines, a speech bubble, dots that arrive one by one.
+- ADHD types: a checklist with the last task unfinished (inattentive), one speech bubble on top of another (hyperactive-impulsive, interrupting), half of each at the same size (combined).
+- ADHD causes: many small marks on a strand of DNA (genes), two matching winding paths, one above the other, with the marker further along on the top one (brain development: the same path at a different rate, never a chart), different shapes joined by dashed lines to one point (other possible risks).
+
+### Heroes
+- Home hero: navy, white headline, one white button ("Choose a learning difference"), one underlined text link ("Try a simulation"). No picture. Use only on the home page.
+- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. ADHD adds a strip of text lines with highlights (attention).
+
+### Topic tiles
+White card with a flat, straight 6px topic bar across the top (square top corners, 10px bottom corners), drawing, topic name in navy, short summary that starts with "Learn" and says only what the page covers. The whole tile is one link. Three per row on desktop, one on phones. No folder tabs. Use to choose a topic. On the home page the tiles come directly under the hero.
+
+### Buttons
+At least 44px tall, 6px corners, bold.
+- Navy with white text: the main action in a section.
+- Soft (`--navy-soft` with navy text): the secondary action, such as Previous card.
+- White with navy text: the main action on a navy background.
+- Disabled: white, `--ink-2` text, `--navy-line` border, `aria-disabled="true"` so focus stays put.
+- Myth card answers: white with ink text.
+
+### Did you know?
+A tinted box (white inside a tinted section) with an h3, one checked sentence and its citation, plus squares that show the ratio in the dark shade. The number itself ("1 in 9", "Nearly one-third") is large, in the dark shade, on its own line inside the sentence. On desktop the box sits to the right of the section text; on phones it goes below. Use for one number a reader should remember, at most once per section. Skip it if there is no number.
+
+### Myth or fact card
+One card filled with the strong color, the full content width, like the simulation box. "Card 1 of 5" above, the statement very large and bold (`clamp(2rem, 4vw + 0.5rem, 3.5rem)`), `--s4` padding, three white buttons (Myth, Fact, It's complicated), "Previous card" and "Next card" below. Every card and both sides hold one height, set by the longest explanation, so the page never jumps. An answer flips the card to the explanation and moves focus to the verdict; the card position is announced. No flip under `prefers-reduced-motion`. Use on topic pages for common beliefs that have checked answers.
+
+### Read more at the end
+The last section of a topic page, no sidebar. Numbered sources: number, organization and year, then a link named after the article. A plain list with a thin rule between entries and no boxes, in two columns when there is room and one on phones. Citations in the text link to these entries. The home page does the same under "Sources".
+
+### Phone menu
+At 40rem and narrower, the navigation links sit behind a soft "Menu" button under the same header. The button has `aria-expanded` and `aria-controls`, and a chevron that points down when closed and up when open. Enter or Space opens it, Tab moves into the links, Escape closes it and returns focus to the button. The links are one per row, at least 44px tall. Without JavaScript the button is hidden and all the links show. Use on every page.
