@@ -99,6 +99,12 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .hero--topic a:focus-visible { outline-color: var(--topic-on); }
 .hero--topic h1 { font-size: clamp(3rem, 7vw + 1rem, 6rem); margin-bottom: var(--s1); }
 .hero--topic .lede { font-size: 1.3rem; max-width: 46ch; }
+/* Enlarged text on a phone: a long word wider than the line breaks with a hyphen.
+   The width is in em, so text at normal size never changes. */
+.hero--topic .wrap { container-type: inline-size; }
+@container (max-width: 12em) {
+  .hero--topic .lede { hyphens: auto; hyphenate-limit-chars: 12 5 8; }
+}
 .on-page { margin-top: var(--s3); }
 .on-page h2 { font-size: 1.05rem; margin: 0 0 var(--s1); }
 .on-page ul { list-style: none; margin: 0; padding: 0; columns: 2 12rem; column-gap: var(--s4); max-width: 34rem; }
