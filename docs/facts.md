@@ -578,6 +578,43 @@ Notes from the fact-check (December 16, 2026)
 - A4: the abstract says "approximately one half" were diagnosed at 18 or older; the results give 55.9% ("More than one half"). A4's "about half" matches the abstract.
 
 
+### ADHD help at school: 504 plans and classroom behavior support (December 22, 2026; checked against sources December 22, 2026: 4 confirmed, 0 corrected, 0 not confirmed)
+
+Drafted December 22, 2026 at Lorenzo's request, to explain two terms in the "What helps" section of adhd.html ("504 plan" in A16, "behavioral classroom interventions" in A14 and A15).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A63 | The CDC says a Section 504 plan provides services and changes to the learning environment to meet the needs of the child as adequately as other students. It is part of Section 504 of the Rehabilitation Act of 1973. | [116] |
+| A64 | The CDC says individualized education programs (IEPs) and 504 plans can offer accommodations to help students manage their ADHD. Accommodations at school might include extra time on tests, breaks or time to move around, and changes to limit distraction. | [116] |
+| A65 | The CDC says behavioral classroom management is a teacher-led approach that helps students build positive classroom behaviors. It uses a reward system or a daily report card and helps reduce negative behaviors. | [116] |
+| A66 | The CDC lists behavioral interventions in the classroom as one thing behavior therapy for ADHD can include. | [63] |
+
+Source sentences:
+- A63: "Section 504 Plan" / "Provides services and changes to the learning environment to meet the needs of the child as adequately as other students and is part of Section 504 of the Rehabilitation Act." The year is from "Section 504 of the Rehabilitation Act of 1973", in the same section. [116]
+- A64: "IEPs and 504 plans can offer accommodations for students to help them manage their ADHD." / "Accommodations at school might include: Extra time and support on tests and assignments ... Allowing breaks or time to move around / Changes to the environment to limit distraction" [116]
+- A65: "Behavioral classroom management helps students build positive classroom behaviors. It uses a reward system or a daily report card and helps reduce negative behaviors." / "This teacher-led approach has been shown to influence student behavior in an effective way and increase academic engagement." [116]
+- A66: "Behavior therapy for ADHD can include: Behavior therapy with children, including training for parents / Behavioral interventions in the classroom" [63]
+
+Notes for the check:
+- A64's list is shortened on purpose, so keep "might include". The page also says "There is limited information on which types of accommodations are effective for children with ADHD." Don't write that the accommodations work.
+- A64 overlaps [55] ("Schools may provide accommodations through what is called a 504 Plan or, for children who qualify for special education services, an Individualized Education Plan (IEP)") and [8] ("a 504 plan that describes accommodations").
+- A63 overlaps S5, which is about students with dyslexia.
+
+Gaps:
+- No source read says that "behavioral classroom interventions" (the AAP's term, [9b]) and "behavioral classroom management" (the CDC's term, [116]) mean the same thing. A page can give the CDC's approach as one example, not as the definition of the AAP's term.
+- The U.S. Department of Education's page on Section 504 and free appropriate public education could not be read (403, December 22, 2026).
+
+Notes from the fact-check (December 22, 2026), checked against the saved copies of [116] and [63] only; no site was fetched:
+- A63 confirmed. Keep "as adequately as other students": it is the CDC's standard, and "to meet a child's needs" alone says more than the source. This describes what a 504 plan provides, not who gets one: the page says children with ADHD "may qualify" and that support "may depend on eligibility". In the saved copy the IEP and 504 descriptions follow both headings; this one is the 504 plan's because it names Section 504.
+- A64 confirmed. "Can offer" and "might include" are both kept. The source item is "Extra time and support on tests and assignments"; "extra time on tests" is a shortened part of it. The "limited information" sentence quoted above is followed by: "However, some evidence shows that setting clear expectations, providing immediate positive feedback, and communicating daily with parents through a daily report card can help." Use the two together.
+- A65 confirmed. "Helps" is the CDC's own word. The page adds that this strategy requires "trained staff—including teachers, counselors, or school psychologists—to follow a specific plan". For its statement that the strategy has "been shown to help students with ADHD", the CDC cites Evans et al. 2018 (not opened).
+- A66 confirmed ("can include"). The list covers behavior therapy for ADHD in general. For young children the same page says "Only therapy that focuses on training parents is recommended", so don't use A66 to say the CDC recommends classroom interventions for them.
+- First gap: right, for the saved copies searched. The closest wording is in [116], "The AAP recommends teacher-led behavior therapy for school-aged children with ADHD", and it calls behavioral classroom management "this teacher-led approach", but it never says the two terms mean the same thing.
+- Second gap: the 403 wasn't re-tested.
+- Conflicts with existing facts: none. A63 and A64 agree with A16, S5, [8] and [55]. S5 is about dyslexia and [103]'s wording, so don't merge it with A63.
+
+Myths: none of the current cards.
+
 ## Dyslexia
 
 D1–D4, D6, D7, D9, D11, D16 checked against sources December 9, 2026. D5, D8, D10, D12, D14, D15 checked against sources (saved copies) December 10, 2026. D13 checked against sources (saved copies) December 10, 2026: corrected, and [19] replaced by [67].
@@ -2349,6 +2386,7 @@ Links added and articles read December 8, 2026.
 113. Julie Rawe (expert review by Kim Greene, MA), What is decoding?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/decoding-what-it-is-and-how-it-works (Saved copy: docs/sources/Understood-what-is-decoding.txt, December 16, 2026.)
 114. Bob Cunningham, EdM, Why doesn't dyslexia go away after proper reading instruction?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/does-dyslexia-go-away (Saved copy: docs/sources/Understood-why-doesnt-dyslexia-go-away.txt, December 16, 2026.)
 115. Bob Cunningham, EdM, 8 reasons kids might read slowly, Understood, published October 16, 2019 (page data). https://www.understood.org/en/articles/8-reasons-kids-might-read-slowly (Saved copy: docs/sources/Understood-8-reasons-kids-read-slowly.txt, December 16, 2026.)
+116. CDC, ADHD in the Classroom. Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/treatment/classroom.html (Read December 22, 2026. Saved copy: docs/sources/CDC-ADHD-in-the-classroom.txt, December 22, 2026.)
 Could not be read (not cited):
 - Willcutt et al., Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review, 2005. https://pubmed.ncbi.nlm.nih.gov/15950006/ (cookie gate, December 8, 2026)
 - Understood, difference between executive functioning issues and ADHD. https://www.understood.org/en/learning-attention-issues/child-learning-disabilities/executive-functioning-issues/difference-between-executive-functioning-issues-and-adhd (404 Not Found, December 8, 2026; the page no longer exists at this address)
