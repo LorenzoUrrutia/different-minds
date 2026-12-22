@@ -50,6 +50,9 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 .band { padding: var(--s6) 0; }
 .band--navy-tint { background: var(--navy-tint); }
 .band--topic { background: var(--topic-tint); }
+.list { margin: 0 0 var(--s2); padding-left: var(--s3); max-width: 65ch; }
+.list li { margin-bottom: var(--s1); }
+.list li::marker { color: var(--topic-dark); }
 .cite { font-size: 0.85em; white-space: nowrap; }
 .note { font-size: 1rem; color: var(--ink-2); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -62,7 +65,8 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 .topnav a { color: var(--navy); font-weight: 600; text-decoration: none; padding: var(--s1) 0; }
 .topnav a:hover { text-decoration: underline; }
 .topnav .brand { font-weight: 800; margin-right: auto; }
-.topnav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; }
+/* "true" marks Other differences on the topic pages listed under it */
+.topnav a:is([aria-current="page"], [aria-current="true"]) { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; }
 .nav-links { display: contents; }
 .topnav .menu-btn { display: none; align-items: center; gap: var(--s1); }
 .menu-btn::after { content: ""; width: 0.45em; height: 0.45em; border: solid; border-width: 0 2px 2px 0; transform: translateY(-0.12em) rotate(45deg); }
@@ -101,9 +105,11 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .hero--topic .lede { font-size: 1.3rem; max-width: 46ch; }
 /* Enlarged text on a phone: a long word wider than the line breaks with a hyphen.
    The width is in em, so text at normal size never changes. */
-.hero--topic .wrap { container-type: inline-size; }
+main[data-topic] .wrap { container-type: inline-size; }
 @container (max-width: 12em) {
-  .hero--topic .lede { hyphens: auto; hyphenate-limit-chars: 12 5 8; }
+  .hero--topic .lede, main[data-topic] :is(h2, h3) { hyphens: auto; hyphenate-limit-chars: 12 5 8; }
+  /* A name with a long word ("Dyscalculia") shrinks to fit its line instead of splitting. */
+  .hero--topic h1.long-name { font-size: min(3rem, 17cqi); }
 }
 .on-page { margin-top: var(--s3); }
 .on-page h2 { font-size: 1.05rem; margin: 0 0 var(--s1); }
@@ -130,7 +136,7 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
   color: var(--topic-dark); --spot-fill: color-mix(in srgb, var(--topic-strong) 35%, var(--white)); }
 
 /* ---------- Home sections */
-.two-col { display: grid; gap: var(--s3) var(--s6); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.two-col { display: grid; gap: var(--s3) var(--s6); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 .sim-feature { display: grid; gap: var(--s4); align-items: center; background: var(--topic-tint); border-radius: var(--r-card);
   padding: var(--s4); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 .sim-feature figure { margin: 0; }
@@ -160,6 +166,17 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .ratio { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s2); }
 .ratio .sq { width: 20px; height: 20px; border-radius: 3px; background: var(--white); box-shadow: inset 0 0 0 2px var(--topic-dark); }
 .ratio .sq.on { background: var(--topic-dark); }
+
+/* ---------- 100 squares: how many children in every 100. Filled and empty squares
+   differ in fill, not only color. */
+.hundreds { margin: var(--s4) 0; }
+.hundreds-row { display: flex; flex-wrap: wrap; gap: var(--s4) var(--s6); }
+.hundreds-item { flex: 0 1 17rem; min-width: 0; }
+.hundreds-item p { margin: var(--s2) 0 0; font-weight: 700; }
+.hundred { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; max-width: 15rem; }
+.hundred .sq { aspect-ratio: 1; border-radius: 3px; background: var(--white); box-shadow: inset 0 0 0 2px var(--topic-dark); }
+.hundred .sq.on { background: var(--topic-dark); }
+.hundreds figcaption { margin-top: var(--s2); max-width: 65ch; font-size: 1rem; color: var(--ink-2); }
 
 /* ---------- Link cards, types, causes */
 .link-card { background: var(--topic-tint); border-radius: var(--r-card);
