@@ -107,7 +107,8 @@ Start from the header, footer and section markup in `final-adhd.html`, then:
   cites that source.
 - Any page that names IDEA, an IEP or a 504 plan has the note "This site isn't
   legal advice. Families can check with their school or a disability rights
-  organization." (`<p class="note">`), once, near the first of them.
+  organization." (`<p class="note">`), once, in the
+  section about support or evaluation where families would act on it.
 - CDC is fine as it is. Write other organizations' names in full. Describe a
   person or group in plain words using only facts.md and saved copies; if they
   don't say enough, report it.
