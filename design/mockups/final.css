@@ -23,12 +23,12 @@
 
 /* ---------- Topic colors: strong (heroes, myth cards, tile line), on (text on
    strong), dark (text, links, rules, drawings), tint (section backgrounds). */
-[data-topic="adhd"]             { --topic-strong: #F2C230; --topic-on: var(--ink);   --topic-dark: #755500; --topic-tint: #FDF2C9; }
-[data-topic="dyslexia"]         { --topic-strong: #7038B0; --topic-on: var(--white); --topic-dark: #532689; --topic-tint: #F2EAFC; }
-[data-topic="dyscalculia"]      { --topic-strong: #EE6C12; --topic-on: var(--ink);   --topic-dark: #97390A; --topic-tint: #FDE9DA; }
-[data-topic="dysgraphia"]       { --topic-strong: #1570D8; --topic-on: var(--white); --topic-dark: #0B4E9E; --topic-tint: #E3F0FD; }
-[data-topic="speech-language"]  { --topic-strong: #C4245C; --topic-on: var(--white); --topic-dark: #8F1542; --topic-tint: #FCE7EF; }
-[data-topic="processing-speed"] { --topic-strong: #1D7F3A; --topic-on: var(--white); --topic-dark: #135C29; --topic-tint: #E3F5E7; }
+[data-topic="adhd"]             { --topic-strong: #E2AE22; --topic-on: var(--ink);   --topic-dark: #6B4C00; --topic-tint: #F9E8B4; }
+[data-topic="dyslexia"]         { --topic-strong: #6B2D5C; --topic-on: var(--white); --topic-dark: #54204A; --topic-tint: #F1DFEA; }
+[data-topic="dyscalculia"]      { --topic-strong: #BF4A17; --topic-on: var(--white); --topic-dark: #8A3009; --topic-tint: #F9DCCB; }
+[data-topic="dysgraphia"]       { --topic-strong: #1D6C96; --topic-on: var(--white); --topic-dark: #134F70; --topic-tint: #D6E9F2; }
+[data-topic="speech-language"]  { --topic-strong: #EB949B; --topic-on: var(--ink);   --topic-dark: #8B2C3D; --topic-tint: #FBDFE1; }
+[data-topic="processing-speed"] { --topic-strong: #4A7332; --topic-on: var(--white); --topic-dark: #345421; --topic-tint: #E0EBD3; }
 
 /* ---------- Base */
 * { box-sizing: border-box; }
@@ -65,6 +65,10 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 .topnav a:hover { text-decoration: underline; }
 .topnav .brand { font-weight: 800; margin-right: auto; }
 .topnav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; }
+.nav-links { display: contents; }
+.topnav .menu-btn { display: none; align-items: center; gap: var(--s1); }
+.menu-btn::after { content: ""; width: 0.45em; height: 0.45em; border: solid; border-width: 0 2px 2px 0; transform: translateY(-0.12em) rotate(45deg); }
+.menu-btn[aria-expanded="true"]::after { transform: translateY(0.12em) rotate(-135deg); }
 .site-foot { background: var(--navy); color: var(--white); padding: var(--s6) 0 var(--s5); }
 .site-foot a { color: var(--white); }
 .site-foot a:focus-visible { outline-color: var(--white); }
@@ -107,8 +111,8 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 /* ---------- Topic tiles: white, topic line on top, three per row on desktop */
 .tiles { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: var(--s3);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
-.tile { position: relative; display: flex; flex-direction: column; background: var(--white); border-radius: var(--r-card);
-  padding: calc(var(--s3) + 6px) var(--s3) var(--s3); box-shadow: inset 0 6px 0 var(--topic-strong); }
+.tile { position: relative; display: flex; flex-direction: column; background: var(--white); border-radius: 0 0 var(--r-card) var(--r-card);
+  padding: var(--s3); border-top: 6px solid var(--topic-strong); }
 .tile h3 { font-size: 1.5rem; margin-bottom: var(--s1); }
 .tile h3 a { color: var(--navy); text-decoration: none; }
 .tile h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-card); }
@@ -117,7 +121,7 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .tile:has(a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
 .tile p { margin: 0; }
 
-/* ---------- Line illustrations (tiles and simulation cards): dark shade lines, light fill */
+/* ---------- Line illustrations (tiles, simulation cards, ADHD types and causes): dark shade lines, light fill */
 .spot { display: block; width: 76px; height: 76px; margin-bottom: var(--s2);
   color: var(--topic-dark); --spot-fill: color-mix(in srgb, var(--topic-strong) 35%, var(--white)); }
 
@@ -143,6 +147,12 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .band--topic .dyk, .band--topic .link-card { background: var(--white); }
 .dyk h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
 .dyk p { margin: 0; font-size: 1.2rem; }
+.dyk .big { display: block; margin: var(--s1) 0; color: var(--topic-dark); font-size: clamp(2.8rem, 3vw + 1.8rem, 4.2rem); font-weight: 800; line-height: 1.05; }
+.dyk .whole { display: inline-block; }
+.split { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s3) var(--s6); }
+.split-main { flex: 3 1 26rem; min-width: 0; }
+.split-main > :last-child { margin-bottom: 0; }
+.split > .dyk { flex: 1 1 17rem; margin: 0; }
 .ratio { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s2); }
 .ratio .sq { width: 20px; height: 20px; border-radius: 3px; background: var(--white); box-shadow: inset 0 0 0 2px var(--topic-dark); }
 .ratio .sq.on { background: var(--topic-dark); }
@@ -160,7 +170,7 @@ main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .causes dd { margin: 0; }
 
 /* ---------- Myth or fact: one large card filled with the topic color */
-.deck { max-width: 46rem; margin-top: var(--s3); }
+.deck { margin-top: var(--s3); }
 .deck-count { font-weight: 700; margin: 0 0 var(--s1); }
 .flip { perspective: 1200px; }
 .flip[hidden], .face[hidden] { display: none; }
@@ -192,6 +202,7 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .read .who { margin: 0 0 var(--s1); color: var(--ink-2); font-size: 1rem; }
 .read a { font-weight: 700; overflow-wrap: anywhere; }
 .read p:last-child { margin: 0; }
+.band--navy-tint .read { background: var(--white); }
 
 /* ---------- Color check sheet */
 .check-hero { padding: var(--s4) 0; }
@@ -209,8 +220,18 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
   .wrap { padding: 0 clamp(12px, 4vw, 24px); }
   .band { padding: var(--s5) 0; }
   .hero--home { padding: var(--s5) 0; }
-  .face, .sim-feature, .sim, .sim-banner, .dyk, .link-card, .types li, .read { padding: clamp(12px, 4vw, 24px); }
+  .face, .sim-feature, .sim, .sim-banner, .dyk, .link-card, .types li { padding: clamp(12px, 4vw, 24px); }
   .face { min-height: 18rem; }
+  .has-menu .menu-btn { display: inline-flex; }
+  .has-menu .nav-links { display: none; }
+  .has-menu .nav-links.is-open { display: flex; flex-direction: column; width: 100%; margin-top: var(--s1); }
+  .has-menu .nav-links a { display: flex; align-items: center; min-height: 44px; border-top: 1px solid var(--navy-line); }
+  /* sources: a compact numbered list instead of boxes */
+  .reads { display: block; }
+  .read, .band--navy-tint .read { position: relative; background: none; border-radius: 0; border-top: 1px solid var(--navy-line); padding: 0.6rem 0 0.6rem 3rem; }
+  .read .num { position: absolute; left: 0; top: 0.6rem; }
+  .read .who { margin: 0; font-size: 0.95rem; line-height: 1.4; }
+  .read a { font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) {
   .flip-inner { transition: none; }

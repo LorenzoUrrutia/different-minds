@@ -5,7 +5,7 @@ Usage: python3 design/mockups/make_final.py design/mockups
 Writes final-home.html, final-adhd.html and final-color-check.html.
 Facts come from docs/facts.md; [n] matches the source numbers there.
 """
-import sys, pathlib
+import math, sys, pathlib
 
 OUT = pathlib.Path(sys.argv[1])
 R = "../../"
@@ -41,6 +41,53 @@ SPOTS = {
          + f'<circle cx="70" cy="22" r="9" {F}/><circle cx="70" cy="22" r="4" {CC}/>',
 }
 
+# ------------------------------------------------------------- ADHD types and causes
+def box(x, y, w, h, extra="", r=3):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" {extra}/>'
+FILLED = F + ' stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"'
+DASH = 'stroke-dasharray="2 5"'
+
+def helix():
+    y = lambda x, sign: 40 + sign * 20 * math.sin(2 * math.pi * (x - 8) / 64)
+    strand = lambda sign: "M" + " L".join(f"{x} {y(x, sign):.1f}" for x in range(4, 77, 2))
+    rungs = "".join(f"M{x} {y(x, 1):.1f} L{x} {y(x, -1):.1f} " for x in (16, 24, 32, 48, 56, 64))
+    dots = "".join(f'<circle cx="{x}" cy="{y(x, sign):.1f}" r="4.5" {CC}/>'
+                   for x, sign in ((16, 1), (24, -1), (32, 1), (48, -1), (56, 1), (64, -1)))
+    return (f'<rect x="4" y="30" width="72" height="20" rx="3" {F}/><path d="{rungs}" {S(1.5)}/>'
+            f'<path d="{strand(1)}" {S(2.5)}/><path d="{strand(-1)}" {S(2.5)}/>{dots}')
+
+SPOTS.update({
+ # a list with the last task not finished
+ "inattentive": box(4, 53, 72, 20, F)
+     + "".join(box(8, y - 7, 14, 14, S(2.5)) for y in (16, 39, 63))
+     + f'<path d="M11 16 l3 4 l6 -8 M11 39 l3 4 l6 -8" {S(2.5)}/>'
+     + blobs(14, [(30, 72)]) + blobs(37, [(30, 66)]) + blobs(61, [(30, 44)])
+     + "".join(f'<circle cx="{x}" cy="63.5" r="{r}" {CC}/>' for x, r in ((51, 2.5), (59, 2), (66, 1.5))),
+ # a second speech bubble that starts on top of the first
+ "hyperactive": f'<path d="M8 6 H46 Q52 6 52 12 V32 Q52 38 46 38 H22 L12 47 L14 38 H8 Q2 38 2 32 V12 Q2 6 8 6 Z" {S(2.5)}/>'
+     + blobs(14, [(10, 42)]) + blobs(24, [(10, 26)])
+     + f'<path d="M34 25 H72 Q78 25 78 31 V60 Q78 66 72 66 H68 L70 76 L58 66 H34 Q28 66 28 60 V31 Q28 25 34 25 Z" {FILLED}/>'
+     + blobs(33, [(36, 70)]) + blobs(43, [(36, 66)]) + blobs(53, [(36, 56)]),
+ # half a checklist and half a pair of bubbles, the same size
+ "combined": box(2, 45, 36, 19, F)
+     + box(5, 19, 13, 13, S(2.5)) + box(5, 48, 13, 13, S(2.5))
+     + f'<path d="M8 25.5 l2.5 3 l5 -6.5" {S(2.5)}/>' + blobs(23, [(23, 36)]) + blobs(52, [(23, 30)])
+     + box(42, 17, 26, 20, S(2.5), 4)
+     + f'<path d="M54 30 H74 Q78 30 78 34 V54 Q78 58 74 58 H73 L75 66 L65 58 H54 Q50 58 50 54 V34 Q50 30 54 30 Z" {FILLED}/>'
+     + blobs(37, [(55, 73)], 4) + blobs(46, [(55, 67)], 4),
+ # many small marks along a strand of DNA
+ "genes": helix(),
+ # the same four steps, reached later on the lower line
+ "development": f'<path d="M4 32 H76 M4 72 H76" {S(1.5)}/>'
+     + "".join(f'<path d="M{a + 3.5} 34 L{b + 3.5} {70 - h}" {S(1.2)} {DASH}/>' for a, b, h in ((8, 8, 6), (22, 28, 11), (36, 48, 16), (50, 68, 21)))
+     + "".join(box(a, 31 - h, 7, h, CC, 1.5) for a, h in ((8, 6), (22, 11), (36, 16), (50, 21)))
+     + "".join(box(b, 71 - h, 7, h, FILLED, 1.5) for b, h in ((8, 6), (28, 11), (48, 16), (68, 21))),
+ # four different things, joined by dashed lines to a dashed box
+ "risks": "".join(f'<path d="M22 {y} L54 40" {S(1.5)} {DASH}/>' for y in (10, 30, 50, 70))
+     + box(6, 4, 12, 12, CC, 2) + f'<path d="M12 23 L19 36 H5 Z" {CC}/><path d="M12 42 L20 50 L12 58 L4 50 Z" {CC}/>'
+     + f'<path d="M8 63 H16 L20 70 L16 77 H8 L4 70 Z" {CC}/>' + box(54, 29, 22, 22, FILLED + " " + DASH, 4),
+})
+
 def spot(key):
     return f'<svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false">{SPOTS[key]}</svg>'
 
@@ -58,9 +105,24 @@ ADHD_STRIP = ('<svg class="hero-strip" viewBox="0 0 1100 120" aria-hidden="true"
 NAV = [("index.html", "About"), ("adhd.html", "ADHD"), ("dyslexia.html", "Dyslexia"), ("dyscalculia.html", "Dyscalculia"),
        ("other-learning-differences.html", "Other differences"), ("simulations.html", "Simulations"), ("real-voices.html", "Real Voices")]
 
+NAV_JS = """<script>
+// On phones the links sit behind a Menu button. Without JavaScript they just show.
+(function () {
+  var nav = document.querySelector('.topnav'), btn = nav.querySelector('.menu-btn'), list = nav.querySelector('.nav-links');
+  function set(open) { btn.setAttribute('aria-expanded', open); list.classList.toggle('is-open', open); }
+  nav.classList.add('has-menu'); btn.hidden = false;
+  btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+  nav.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); }
+  });
+})();
+</script>"""
+
 def nav(current):
     links = "".join(f'<a href="{R}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in NAV)
-    return f'<header class="site-head"><nav class="topnav" aria-label="Main"><a class="brand" href="{R}index.html">Different Minds</a>{links}</nav></header>'
+    return (f'<header class="site-head"><nav class="topnav" aria-label="Main"><a class="brand" href="{R}index.html">Different Minds</a>'
+            f'<button type="button" class="btn btn--soft menu-btn" aria-expanded="false" aria-controls="menu" hidden>Menu</button>'
+            f'<div class="nav-links" id="menu">{links}</div></nav></header>')
 
 FOOTER_GROUPS = [
     ("Learning differences", [
@@ -108,6 +170,7 @@ def page(title, banner, body, script="", chrome=True, current=""):
 {nav(current) if chrome else ""}
 {body}
 {footer() if chrome else ""}
+{NAV_JS if chrome else ""}
 {script}
 </body>
 </html>
@@ -117,15 +180,13 @@ def cite(*nums):
     return " ".join(f'<a class="cite" href="#source-{n}">[{n}]</a>' for n in nums)
 
 def reads(sources):
-    return "".join(f'<li class="read" id="source-{n}"><p class="who">[{n}] {who}</p><p><a href="{u}">{t}</a></p></li>' for n, who, u, t in sources)
+    return "".join(f'<li class="read" id="source-{n}"><p class="who"><span class="num">[{n}]</span> {who}</p><p><a href="{u}">{t}</a></p></li>' for n, who, u, t in sources)
 
 # ------------------------------------------------------------- topics and tiles
 TILES = [
     ("adhd", "adhd.html", "ADHD", "Learn what ADHD is, explore its three types, and understand how it affects attention, impulse control, and daily life."),
-    # Facts D1 and D8
-    ("dyslexia", "dyslexia.html", "Dyslexia", "A learning disability that affects reading words and spelling. It is lifelong, and with the right help many people learn to read and write well."),
-    # Fact C1
-    ("dyscalculia", "dyscalculia.html", "Dyscalculia", "Lasting trouble with basic arithmetic and math facts, such as the multiplication table."),
+    ("dyslexia", "dyslexia.html", "Dyslexia", "Learn what dyslexia is, what signs to look for in children and adults, and how it is diagnosed."),
+    ("dyscalculia", "dyscalculia.html", "Dyscalculia", "Learn what dyscalculia is, what signs to look for at different ages, and how it is diagnosed."),
     ("dysgraphia", "dysgraphia.html", "Dysgraphia", "Learn what dysgraphia is, how to spot it, and what helps in class and at home."),
     ("speech-language", "speech-language.html", "Speech and language disorders", "Learn the difference between speech and language, and what developmental language disorder looks like in school."),
     ("processing-speed", "processing-speed.html", "Slow processing speed", "Learn what slow processing speed is, how it shows up, and what helps."),
@@ -145,8 +206,13 @@ def home():
     return f'''<main id="main">
 <section class="hero--home" aria-labelledby="home-h"><div class="wrap">
 <h1 id="home-h">Understanding learning differences</h1>
-<p class="lede">An interactive guide to ADHD, dyslexia and dyscalculia, built to build empathy.</p>
+<p class="lede">Learn about six learning differences, and try simulations of three of them.</p>
 <div class="hero-actions"><a class="btn btn--white" href="#topics">Choose a learning difference</a><a href="#sims">Try a simulation</a></div>
+</div></section>
+
+<section class="band band--navy-tint" id="topics" aria-labelledby="topics-h"><div class="wrap">
+<h2 id="topics-h">Choose a learning difference</h2>
+<ul class="tiles">{"".join(tile(*t) for t in TILES)}</ul>
 </div></section>
 
 <section class="band" aria-labelledby="about-h"><div class="wrap">
@@ -159,13 +225,7 @@ def home():
 <p>The NICHD says it is hard to estimate how many people have learning disabilities, because there are many types and some people have more than one. {cite(112)}</p></div>
 </div></div></section>
 
-<section class="band band--navy-tint" id="topics" aria-labelledby="topics-h"><div class="wrap">
-<h2 id="topics-h">Choose a learning difference</h2>
-<p>Each topic page uses the same color as its tile.</p>
-<ul class="tiles">{"".join(tile(*t) for t in TILES)}</ul>
-</div></section>
-
-<section class="band" id="sims" aria-labelledby="sims-h"><div class="wrap">
+<section class="band band--navy-tint" id="sims" aria-labelledby="sims-h"><div class="wrap">
 <h2 id="sims-h">Try a simulation</h2>
 <p>Each simulation gives you a short task. Simulations are approximations. They give a rough idea, not the real experience of any one person.</p>
 <div class="sim-feature" data-topic="adhd">
@@ -180,7 +240,7 @@ def home():
 </ul>
 </div></section>
 
-<section class="band band--navy-tint" aria-labelledby="paths-h"><div class="wrap">
+<section class="band" aria-labelledby="paths-h"><div class="wrap">
 <h2 id="paths-h">Where to start</h2>
 <ul class="paths">
 <li><h3>I'm a student</h3><p>Try a simulation first, then see if you can spot the myths about ADHD.</p>
@@ -191,7 +251,7 @@ def home():
 <ul><li><a href="{R}other-learning-differences.html">Other learning differences</a></li><li><a href="{R}dysgraphia.html">Dysgraphia: what helps in class</a></li><li><a href="{R}simulations.html">All simulations</a></li></ul></li>
 </ul></div></section>
 
-<section class="band" aria-labelledby="src-h"><div class="wrap">
+<section class="band band--navy-tint" aria-labelledby="src-h"><div class="wrap">
 <h2 id="src-h">Sources</h2>
 <ul class="reads">{reads(HOME_SOURCES)}</ul>
 </div></section>
@@ -312,37 +372,43 @@ def adhd():
 
 <section class="band" id="what-is" aria-labelledby="what-is-h"><div class="wrap">
 <h2 id="what-is-h">What is ADHD?</h2>
+<div class="split"><div class="split-main">
 <p>ADHD is usually first diagnosed in childhood and often lasts into adulthood. {cite(50)} It often comes with other conditions, such as learning disorders, sleep problems, anxiety or depression. {cite(51)}</p>
-<div class="dyk"><h3>Did you know?</h3><p>In 2022, about 1 in 9 US children ages 3 to 17 (11.4%) had ever been diagnosed with ADHD. {cite(5)}</p>{ratio(1, 9)}</div>
 <p>Many people with ADHD have trouble with executive function, a set of mental skills that includes working memory, flexible thinking and self-control. We use these skills every day to learn, work and manage daily life. {cite(64, 66)}</p>
 <div class="link-card"><p><a href="{R}executive-function.html">Learn about executive function</a></p></div>
+</div>
+<div class="dyk"><h3>Did you know?</h3><p>In 2022, about <span class="big">1 in 9</span> US children ages 3 to 17 (11.4%) had ever been diagnosed with ADHD. {cite(5)}</p>{ratio(1, 9)}</div>
+</div>
 </div></section>
 
 <section class="band band--topic" id="types" aria-labelledby="types-h"><div class="wrap">
 <h2 id="types-h">Types of ADHD</h2>
 <p>The CDC calls these three presentations, and the National Institute of Mental Health calls them types. A person's symptoms can change over time, so their type can change too. {cite(54, 55)}</p>
 <ul class="types">
-<li><h3><a href="{R}adhd-inattentive.html">Predominantly inattentive</a></h3><p>It is hard to organize or finish a task, pay attention to details, or follow instructions or conversations. The person is easily distracted or forgets details of daily routines. {cite(54)}</p></li>
-<li><h3><a href="{R}adhd-hyperactive-impulsive.html">Predominantly hyperactive-impulsive</a></h3><p>The person fidgets and talks a lot, and it is hard to sit still for long. They may interrupt others or find it hard to wait their turn. {cite(54)}</p></li>
-<li><h3><a href="{R}adhd-combined.html">Combined</a></h3><p>Symptoms of the other two types are equally present in the person. {cite(54)}</p></li>
+<li>{spot("inattentive")}<h3><a href="{R}adhd-inattentive.html">Predominantly inattentive</a></h3><p>It is hard to organize or finish a task, pay attention to details, or follow instructions or conversations. The person is easily distracted or forgets details of daily routines. {cite(54)}</p></li>
+<li>{spot("hyperactive")}<h3><a href="{R}adhd-hyperactive-impulsive.html">Predominantly hyperactive-impulsive</a></h3><p>The person fidgets and talks a lot, and it is hard to sit still for long. They may interrupt others or find it hard to wait their turn. {cite(54)}</p></li>
+<li>{spot("combined")}<h3><a href="{R}adhd-combined.html">Combined</a></h3><p>Symptoms of the other two types are equally present in the person. {cite(54)}</p></li>
 </ul></div></section>
 
 <section class="band" id="causes" aria-labelledby="causes-h"><div class="wrap">
 <h2 id="causes-h">Causes of ADHD</h2>
 <p>The causes of ADHD are unknown, but scientists have found some possible risk factors. {cite(50)}</p>
 <dl class="causes">
-<div><dt>Genes</dt><dd><p>ADHD is strongly genetic. Many common gene variants each have a small effect, and no common variant causes ADHD on its own. {cite(10)}</p></dd></div>
-<div><dt>Brain development</dt><dd><p>Brain imaging studies show that the brain develops in a similar way in children with and without ADHD, but at a different rate. With ADHD, some areas used for executive function develop later. {cite(59)}</p></dd></div>
-<div><dt>Other possible risks</dt><dd><p>The CDC lists exposure to lead and other environmental risks during pregnancy or at a young age, alcohol and tobacco use during pregnancy, head injuries, and parental mental health and family environment. {cite(50)}</p></dd></div>
+<div><dt>{spot("genes")}Genes</dt><dd><p>ADHD is strongly genetic. Many common gene variants each have a small effect, and no common variant causes ADHD on its own. {cite(10)}</p></dd></div>
+<div><dt>{spot("development")}Brain development</dt><dd><p>Brain imaging studies show that the brain develops in a similar way in children with and without ADHD, but at a different rate. With ADHD, some areas used for executive function develop later. {cite(59)}</p></dd></div>
+<div><dt>{spot("risks")}Other possible risks</dt><dd><p>The CDC lists exposure to lead and other environmental risks during pregnancy or at a young age, alcohol and tobacco use during pregnancy, head injuries, and parental mental health and family environment. {cite(50)}</p></dd></div>
 </dl></div></section>
 
 <section class="band band--topic" id="diagnosis" aria-labelledby="diagnosis-h"><div class="wrap">
 <h2 id="diagnosis-h">Diagnosis of ADHD</h2>
+<div class="split"><div class="split-main">
 <p>There is no single test for ADHD. A mental health professional, such as a psychologist or psychiatrist, or a primary care provider, such as a pediatrician, can make the diagnosis. {cite(49)}</p>
 <p>Symptoms must have lasted at least 6 months, and several must have started before age 12. Several must show up in two or more settings, such as home and school. They must be more than expected for the person's age and get in the way of school, work or social life. {cite(8)}</p>
 <p>For children and teens ages 4 to 18, the CDC tells clinicians to collect reports from parents, school staff and mental health workers, get information from the child, and rule out other conditions with similar symptoms. {cite(8)}</p>
 <div class="link-card"><p><a href="{R}adhd-eval.html">How an ADHD evaluation works</a></p></div>
-<div class="dyk"><h3>Did you know?</h3><p>Nearly one-third of US children with current ADHD got no ADHD-specific treatment in 2022. {cite(5)}</p>{ratio(1, 3)}</div>
+</div>
+<div class="dyk"><h3>Did you know?</h3><p><span class="big">Nearly <span class="whole">one-third</span></span> of US children with current ADHD got no ADHD-specific treatment in 2022. {cite(5)}</p>{ratio(1, 3)}</div>
+</div>
 </div></section>
 
 <section class="band" id="quiz" aria-labelledby="quiz-h"><div class="wrap">
@@ -366,12 +432,12 @@ def adhd():
 
 # ------------------------------------------------------------- color check sheet
 COLORS = {
-    "adhd": ("#F2C230", "#755500", "#FDF2C9", "dark"),
-    "dyslexia": ("#7038B0", "#532689", "#F2EAFC", "white"),
-    "dyscalculia": ("#EE6C12", "#97390A", "#FDE9DA", "dark"),
-    "dysgraphia": ("#1570D8", "#0B4E9E", "#E3F0FD", "white"),
-    "speech-language": ("#C4245C", "#8F1542", "#FCE7EF", "white"),
-    "processing-speed": ("#1D7F3A", "#135C29", "#E3F5E7", "white"),
+    "adhd": ("#E2AE22", "#6B4C00", "#F9E8B4", "dark"),
+    "dyslexia": ("#6B2D5C", "#54204A", "#F1DFEA", "white"),
+    "dyscalculia": ("#BF4A17", "#8A3009", "#F9DCCB", "white"),
+    "dysgraphia": ("#1D6C96", "#134F70", "#D6E9F2", "white"),
+    "speech-language": ("#EB949B", "#8B2C3D", "#FBDFE1", "dark"),
+    "processing-speed": ("#4A7332", "#345421", "#E0EBD3", "white"),
 }
 
 def color_check():
