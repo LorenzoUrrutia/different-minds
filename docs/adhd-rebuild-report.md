@@ -367,5 +367,4 @@ only the abbreviation.
    behaviors" for A56 and the Under 6 sentence. [9b] and [63] are now saved in
    `docs/sources/`.
 4. **Commit `adhd.html`: done,** together with this report.
-5. Open items 4 to 7 above are still open. The roadmap also still says A56 needs
-   a place on a page; it now has one, in What helps.
+5. Open items 4 to 7 above are still open. The roadmap's A56 note is updated.
