@@ -301,6 +301,9 @@ said what providers do, but A8 says what the guideline recommends.
 | Ages 6 to 11 | The American Academy of Pediatrics recommends medication approved by the Food and Drug Administration (FDA), along with parent training, behavioral classroom interventions, or preferably both. | A15 [9b] |
 | Teens | For ages 12 to 17, the American Academy of Pediatrics recommends FDA-approved medication, with the teen's agreement. It also encourages evidence-based training interventions, behavioral interventions, or both, if available. | A15 [9b], corrected |
 | Help at school | For ages 6 to 17, the American Academy of Pediatrics says educational interventions and individual supports are a necessary part of any treatment plan. Supports include the school environment, class placement, instructional placement and behavioral supports. They often include an Individualized Education Program (IEP) or a 504 plan. | A16 [9b] |
+| Help at school | The CDC says a 504 plan provides services and changes to the learning environment to meet a child's needs as adequately as other students' needs are met. | A63 [116] |
+| Help at school | One classroom approach the CDC describes is behavioral classroom management. It is led by teachers, uses a reward system or a daily report card, and helps students build positive classroom behaviors. | A65 [116] |
+| Help at school | This site isn't legal advice. Families can check with their school or a disability rights organization. | Framing; your December 12 note on S5 |
 
 The full name of "IEP" comes from the saved copy of [8] and fact S5. A16 has
 only the abbreviation.
@@ -314,7 +317,8 @@ only the abbreviation.
   (`.sim-feature`). That class adds 2rem of space above the box.
 - `.two-col` adds no space above itself, so "Under 6" sits a little close to the
   paragraph before it. Fixing that needs a change in `design.css`.
-- "On this page" links to the section. Read more gained [9b] and [63].
+- "On this page" links to the section. Read more gained [9b], [63] and
+  [116].
 
 ### Fact-checker (report only, changed no files)
 - No wrong numbers and nothing without a fact behind it. The two age ranges are
@@ -342,7 +346,7 @@ only the abbreviation.
 ### Other checks
 - axe: nothing at 1440px or 390px, also after answering a card.
 - No sideways scroll at 360px, or at 200% text on 360, 390 and 1440px.
-- All 102 tab stops show focus. Every same-page link lands, and every Read more
+- All 105 tab stops show focus. Every same-page link lands, and every Read more
   entry is cited.
 - Design review: no off-system colors, sizes or patterns.
 - Retaken with the same names: all five `screenshots/adhd-rebuilt-*.png`.
@@ -354,9 +358,11 @@ only the abbreviation.
    "FDA-approved" medication and "evidence-based" training, matching the full
    text of [9b], and the Teens paragraph follows it. The A15 change is
    committed by itself.
-2. **"504 plan" and "behavioral classroom interventions"** aren't explained on
-   the page. A14 to A16 don't define them. S5 describes 504 plans, but for
-   dyslexia. Should I look for checked definitions?
+2. **"504 plan" and classroom behavior support: done.** You approved the wording
+   and the legal note now in Help at school. It rests on new checked facts, A63
+   and A65 [116]. No source says the CDC's "behavioral classroom management" is
+   the same as the "behavioral classroom interventions" the American Academy of
+   Pediatrics recommends, so the page gives it as one approach the CDC describes.
 3. **A56 wording: done.** You approved "is used to help change problem
    behaviors" for A56 and the Under 6 sentence. [9b] and [63] are now saved in
    `docs/sources/`.
