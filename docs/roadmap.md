@@ -20,7 +20,8 @@ For each page: list every factual claim, check whether it matches a checked fact
 
 ## Phase 3: Rebuild pages from checked facts
 - [x] Design: choose a visual direction and write it into the design-review skill (mockups fbf383c, skill 9084ca0; December 22, 2026)
-- [x] Build the topic-page skill (fd59597; shared files 2cf1a64; December 22, 2026)- [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
+- [x] Build the topic-page skill (fd59597; shared files 2cf1a64; December 22, 2026)
+- [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
   - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
   - Only after the topic-page skill exists and every fact for the pages is checked. Workers rewrite pages from checked facts; they never research or add facts.
   - Before enabling, check the current Claude Code docs for how agent teams are turned on and how they work (the feature was experimental; don't rely on old blog posts).
@@ -34,12 +35,13 @@ For each page: list every factual claim, check whether it matches a checked fact
   - **ADHD rebuild notes (December 22, 2026)**
     - Run `/topic-page adhd`. Shared files are ready: design.css, js/deck.js, js/menu.js, img/sim-adhd.png. Old pages keep style.css and js/myth-fact.js.
     - The page must have these, or citations.spec.js and smoke.spec.js fail: `aria-label="Source n"` on every citation, `class="reads sources-list"` on the Read more list, and js/site.js loaded. design/mockups/final-adhd.html lacks the first two and doesn't load js/site.js.
-    - Three "Then" notes (docs/audit-plan.md) override the mockup's wording. Cite every number in the fact's row. Read more gains [57], [62] and [63].
+    - Three "Then" notes (docs/audit-plan.md) override the mockup's wording. Cite every number in the fact's row. Read more gains [57] and [62]. ([63] left with the parent training sentence; see below.)
       - Parenting line next to A28 in Causes (the mockup has none): parenting doesn't seem to cause ADHD but can shape its course (A51, A55, A56). Never "parenting plays no role", and don't say it changes core symptoms.
       - Executive function, fuller wording, close to: "Many people with ADHD have trouble with executive function. Earlier studies found it in about a third to half of people with ADHD. A 2019 study using newer tests found it in most of the children with ADHD it looked at." (A62). Never "everyone" or an unqualified "most"; don't repeat A48's implication that all people with ADHD struggle with it.
       - "Girls can have ADHD" card, both sources' views: the shared point is that girls show less hyperactivity (A49, A54). "Can be missed" is credited to each at its own strength: Understood says less disruptive inattentive kids are more likely to go undiagnosed (A43); the AAP says less hyperactivity "may account for a portion" of the gap (A54). On rates, name both (A50, Understood, vs A54, AAP) and don't present either as settled. A longer card makes every card taller; that's expected.
     - Sources: [11b] is ⚠. [7] drops off the page.
-  - **ADHD test changes, approved by Lorenzo (December 22, 2026). Not made yet.** The page worker doesn't edit tests; the main session makes these when the page is rebuilt. With the mockup standing in for adhd.html, 6 tests failed and 143 passed.
+    - A56 (CDC: parent training in behavior management is the recommended first choice of treatment for children under 6) still needs a place on a page about treatment or support. It was taken off adhd.html's Causes section because it isn't about causes (Lorenzo, December 22, 2026).
+  - **ADHD test changes, approved by Lorenzo (December 22, 2026). Made December 22, 2026.** The page worker doesn't edit tests; the main session made these when the page was rebuilt. With the mockup standing in for adhd.html, 6 tests failed and 143 passed; after the changes, 159 passed.
     - New card markup: `.deck` holds `.flip` cards (one shown, the rest `hidden`), each with `.face.front` and `.face.back`; `[data-choice="myth|fact|complicated"]` inside `.choices[role="group"]`; `.verdict`; `.picked p:not(.sizer)`; `.again`; `[data-step="-1"]` and `[data-step="1"]`; `.deck-count`; `.deck [role="status"]`. There is no `.myth-fact-card`.
     - Failing test 1, tests/myth-fact.spec.js, "Myth/Fact quiz on adhd.html › works with the keyboard and a screen reader": uses old classes and `inert`, and focus now goes to the verdict. Take adhd.html out of this loop's file list; the deck tests below cover it.
     - Failing test 2, myth-fact.spec.js, 'a visitor answers "It's complicated" on the ADHD overdiagnosis card with the keyboard': the choice group (not each button) is named "ADHD is overdiagnosed"; focus goes to the verdict "It's complicated." with "You chose: It's complicated."; the back has 2 citations, [11] and [11b], not 4; #source-11b contains "newsGP", not "Kazda"; Tab (not Shift+Tab) from the verdict reaches [11] then [11b]; Enter on [11b] focuses #source-11b. Drop the Source 7 and "APSARD" checks.
