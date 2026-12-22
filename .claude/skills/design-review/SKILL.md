@@ -90,7 +90,7 @@ One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round e
 
 ### Heroes
 - Home hero: navy, white headline, one white button ("Choose a learning difference"), one underlined text link ("Try a simulation"). No picture. Use only on the home page.
-- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. ADHD adds a strip of text lines with highlights (attention).
+- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. ADHD adds a strip of text lines with highlights (attention).
 
 ### Topic tiles
 White card with a flat, straight 6px topic bar across the top (square top corners, 10px bottom corners), drawing, topic name in navy, short summary that starts with "Learn" and says only what the page covers. The whole tile is one link. Three per row on desktop, one on phones. No folder tabs. Use to choose a topic. On the home page the tiles come directly under the hero.
@@ -109,8 +109,18 @@ A tinted box (white inside a tinted section) with an h3, one checked sentence an
 ### Myth or fact card
 One card filled with the strong color, the full content width, like the simulation box. "Card 1 of 5" above, the statement very large and bold (`clamp(2rem, 4vw + 0.5rem, 3.5rem)`), `--s4` padding, three white buttons (Myth, Fact, It's complicated), "Previous card" and "Next card" below. Every card and both sides hold one height, set by the longest explanation, so the page never jumps. An answer flips the card to the explanation and moves focus to the verdict; the card position is announced. No flip under `prefers-reduced-motion`. Use on topic pages for common beliefs that have checked answers.
 
+### 100 squares
+Ten by ten squares standing for 100 children, the number that have the difference filled with the dark shade, the rest outlined. `figure.hundreds` holds `.hundreds-row`, then a `figcaption` with the citation. Each `.hundreds-item` has a `.hundred` grid (`role="img"` and an `aria-label` that says the count and the age group) and a bold label with the exact percentage. Round to the nearest whole child and say so in the caption. Use it for a checked percentage, or for two that need comparing. A "1 in 9" number uses Did you know? instead. At most one figure per page.
+
+### Lists and columns
+- `ul.list`: plain bullets in the dark shade, `--s1` between items. Use for signs and for what helps, when each item is a short phrase or one sentence.
+- `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above.
+
 ### Read more at the end
 The last section of a topic page, no sidebar. Numbered sources: number, organization and year, then a link named after the article. A plain list with a thin rule between entries and no boxes, in two columns when there is room and one on phones. Citations in the text link to these entries. The home page does the same under "Sources".
+
+### Current page in the menu
+The page's own link has `aria-current="page"` and a thick underline. Dysgraphia, speech and language, and slow processing speed have no link of their own, so there "Other differences" has `aria-current="true"` and the same underline.
 
 ### Phone menu
 At 40rem and narrower, the navigation links sit behind a soft "Menu" button under the same header. The button has `aria-expanded` and `aria-controls`, and a chevron that points down when closed and up when open. Enter or Space opens it, Tab moves into the links, Escape closes it and returns focus to the button. The links are one per row, at least 44px tall. Without JavaScript the button is hidden and all the links show. Use on every page.
