@@ -285,10 +285,11 @@ before the `design.css` commit, and on the final `adhd.html`. The last two ran
 | Where | Now | Facts |
 |---|---|---|
 | What is ADHD | "Most earlier estimates suggested it affects about a third to half of children with ADHD." | A62 [66] |
+| What is ADHD | "The National Institute of Mental Health says that in some adults, symptoms become less severe and get in the way less." The next sentence now starts "ADHD often comes with", not "It". | A67 [55] |
 | Diagnosis, third paragraph, first sentence | Your approved wording | A8 [8] |
 | Diagnosis, third paragraph, second sentence | "The guideline also recommends getting information from the child or teen, using rating scales, and ruling out other conditions that can cause similar symptoms." | A8 [8] |
 
-The last one differs from the wording in open item 1. "Providers also get..."
+The last Diagnosis sentence differs from the wording in open item 1. "Providers also get..."
 said what providers do, but A8 says what the guideline recommends.
 
 ### What helps: full text
@@ -346,7 +347,7 @@ only the abbreviation.
 ### Other checks
 - axe: nothing at 1440px or 390px, also after answering a card.
 - No sideways scroll at 360px, or at 200% text on 360, 390 and 1440px.
-- All 105 tab stops show focus. Every same-page link lands, and every Read more
+- All 106 tab stops show focus. Every same-page link lands, and every Read more
   entry is cited.
 - Design review: no off-system colors, sizes or patterns.
 - Retaken with the same names: all five `screenshots/adhd-rebuilt-*.png`.
@@ -367,4 +368,6 @@ only the abbreviation.
    behaviors" for A56 and the Under 6 sentence. [9b] and [63] are now saved in
    `docs/sources/`.
 4. **Commit `adhd.html`: done,** together with this report.
-5. Open items 4 to 7 above are still open. The roadmap's A56 note is updated.
+5. **Adults' symptoms (open item 5): done.** The fact is A67 [55], confirmed by
+   the fact-checker. You approved the sentence now in What is ADHD.
+6. Open items 4, 6 and 7 above are still open. The roadmap's A56 note is updated.
