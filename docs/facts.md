@@ -1158,7 +1158,7 @@ Notes from the fact-check (December 16, 2026):
 | ID | Fact | Source |
 | --- | --- | --- |
 | C1 | People with dyscalculia have marked, persistent problems with basic arithmetic and with knowing math facts (such as the multiplication table). Under the ICD-10 definition, these problems are not merely due to low intelligence or inadequate schooling. They are often associated with trouble processing numbers and quantities (the article cites Kaufmann & von Aster 2012, Butterworth et al. 2011, Desoete et al. 2012 and Geary et al. 2012 for this). A German clinical guideline lists difficulties with numbers and quantities, starting in the preschool years, as a typical feature. | [21] |
-| C2 | An estimated 3–7% of children, adolescents and adults have dyscalculia, according to a German clinical guideline. Estimates vary with how dyscalculia is defined: a 2013 UK study reported that earlier studies' estimates ranged from 1.3% to 10.3% (mean about 5–6%), and in its own sample of 1,004 British primary school children aged 7–10 it found 1–6%, depending on the criteria used. | [21], [89] |
+| C2 | Corrected December 22, 2026: The authors of a 2019 article on the German clinical guideline (Haberstroh and Schulte-Körne) say 3–7% of children, adolescents and adults have dyscalculia. Estimates vary with how dyscalculia is defined: a 2013 UK study reported that earlier studies' estimates ranged from 1.3% to 10.3% (mean about 5–6%), and in its own sample of 1,004 British primary school children aged 7–10 it found 1–6%, depending on the criteria used. | [21], [89] |
 | C3 | The German guideline says the sex ratio is approximately even, with a trend toward a higher rate among girls (it cites a 2016 research review by Lewis & Fisher). Past studies have not agreed on the gender ratio. A 2013 UK study of 1,004 children aged 7–10 found no difference between girls and boys when dyscalculia was defined by low math scores alone, whatever cutoff was used; differences between girls and boys did appear when it was defined by a gap between math and reading scores. | [21], [89] |
 | C4 | There is no agreed definition of dyscalculia among researchers, and there are disagreements about cutoffs (how low math scores must be) and other criteria. In a 2018 study of 2,421 primary school children in Northern Ireland, 5.7% met the DSM-5 criteria for a specific learning disorder in mathematics, but only one child had a diagnosis of dyscalculia, while 108 had a diagnosis of dyslexia. | [89], [90] |
 | C8 | Since 2013, the DSM-5 (the American Psychiatric Association's diagnostic manual) has combined the reading, math and written expression learning disorders into one diagnosis, specific learning disorder. The specifier "with impairment in mathematics" is for people with significantly below-average skills in number sense, memorization of arithmetic facts, accurate or fluent calculation, and/or accurate math reasoning. The APA notes this as dyscalculia. | [88] |
@@ -1166,6 +1166,7 @@ Notes from the fact-check (December 16, 2026):
 
 Source sentences (for checking, not for the site):
 - C1 [21]: "Persons with dyscalculia have marked, persistent problems in applying the basic methods of arithmetic and in knowledge of math facts (the multiplication table); according to the ICD-10 definition of the disorder (code F81.2), these problems are not merely due to low intelligence or inadequate schooling. These problems are often associated with impaired basic processing of numbers and quantities (7– 10) (box)." Box, "Typical features of dyscalculia": "Difficulties in processing numbers and quantities, starting in the preschool years"
+- C2 credit corrected December 22, 2026 (Lorenzo): the authors give the 3–7% in the abstract's background and the introduction, before they describe the guideline, so it isn't credited to the guideline.
 - C2 [21]: "Three to seven percent of all children, adolescents, and adults suffer from dyscalculia." [89]: "As shown in Table 1, the prevalence estimates provided by different demographic studies vary between 1.3% and 10.3% (the mean estimate is about 5–6%). There are some obvious reasons for this broad range of estimates." "The prevalence of DD ranged from 1 to 6% in a population of 1004 children." "The prevalence of DD and gender ratio were estimated in this sample using different criteria."
 - C3 [21]: "The sex ratio of sufferers is approximately even, with a trend toward a higher prevalence among girls (11)." [89]: "The gender ratio of DD reported in past studies has not been consistent;" "No gender difference emerged in the prevalence of DD." "We found that the prevalence of DD was the same for girls and boys, regardless of cutoff criteria." "our results may not generalise to other age groups." Abstract: "When using absolute thresholds, the prevalence of DD was the same for both genders regardless of the cutoff criteria applied, however gender differences emerged when using a mathematics-reading discrepancy definition." [21] ref 11: "Lewis KE, Fisher MB. Taking stock of 40 years of research on mathematical learning disability: methodological issues and future directions. J Res Math Educ. 2016;47:338–371."
 - C4 [89]: "Nevertheless, there is no agreed definition of DD and there are controversies surrounding cutoff decisions, specificity and gender differences." [90] (PDF page 3, Research highlights): "5.7% of the sample was identified as having SLDM." "A child was more than a 100 times more likely to receive a diagnosis of dyslexia than SLDM, although prevalence rates are expected to be similar." (PDF page 15): "In the total sample, only one child received a diagnosis of dyscalculia (interestingly, this child did not actually have persistent difficulties with mathematics). This finding was in contrast with the prevalence of dyslexia – a specific learning disorder in reading. 108 children (4.46% of the sample) had an official diagnosis of dyslexia." Sample: "We considered data from 2,421 children" (PDF page 3); "Nineteen schools from Northern Ireland were involved in the study" (PDF page 10).
@@ -1276,7 +1277,7 @@ Source sentences (for checking, not for the site). [link] marks where the page h
 - C18 [91]: "There may also be a cultural reason why we know less about dyscalculia. According to Ansari, people don’t place the same value on math ability as they do on reading ability. So there’s less focus on math challenges than on reading challenges." "According to professor and researcher Daniel Ansari, PhD, and Understood Expert, there’s been more research into literacy development than research into how we develop numerical and math skills."
 
 Gaps (page claims with no fact found):
-- dyscalculia.html:37 "typically identified in early elementary school, when formal math instruction begins": only C15 (all specific learning disorders, "typically diagnosed in early school-aged children"). Nothing ties identification to the start of formal math instruction. The same line's "3 to 7 percent of the population worldwide" is also a gap: C2's 3–7% is a German guideline figure tied to German studies, and no source says "worldwide". (The line's "challenges may become more apparent as math demands increase" is supported by C14.)
+- dyscalculia.html:37 "typically identified in early elementary school, when formal math instruction begins": only C15 (all specific learning disorders, "typically diagnosed in early school-aged children"). Nothing ties identification to the start of formal math instruction. The same line's "3 to 7 percent of the population worldwide" is also a gap: C2's 3–7% comes from the authors of an article on the German guideline (credit corrected December 22, 2026) and is tied to German studies, and no source says "worldwide". (The line's "challenges may become more apparent as math demands increase" is supported by C14.)
 - dyscalculia.html:42 "exists on a spectrum" and "different levels and types": no source says spectrum or names types of dyscalculia. C16 supports "varies from person to person"; C17 supports DSM-5 severity levels only as a requirement, without describing them.
 - dyscalculia.html:59 "brain areas involved in number processing may function differently": C12 supports it only with "studies are small" and "no clear conclusions". Understood's own references include one fMRI study titled "Developmental dyscalculia is not associated with atypical brain activation" (Kwok et al. 2023, not read), so the brain finding must not be stated as settled.
 - dyscalculia.html:63 "genetic component that affects how numerical abilities develop in the brain": C13 supports "researchers think genetics play a role" only; the mechanism is not supported.
@@ -1614,7 +1615,7 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | G1 | Replaced by G29; don't use on the site (Lorenzo, December 8, 2026). Kept for history: The International Dyslexia Association describes dysgraphia as a specific learning disability that affects how easily children acquire written language. | [25] |
 | G1b | Dropped; don't use on the site (Lorenzo, December 15, 2026): no preferred source supports it. Kept for history: Dysgraphia is most often identified in early elementary school, when children first learn to write. | [30] ⚠ |
 | G2 | Many experts see dysgraphia as trouble with a set of skills called transcription: handwriting, typing and spelling. Trouble expressing thoughts in writing isn't formally recognized as part of dysgraphia. That is a learning disability known as written expression disorder. | [26] |
-| G3 | Dysgraphia is no longer an official diagnosis in the DSM. It falls under "specific learning disorder" in the DSM, and under "specific learning disability" in IDEA, the federal special education law. | [26] |
+| G3 | Dysgraphia is no longer an official diagnosis in the DSM, the manual health care professionals use to make diagnoses. It falls under "specific learning disorder" in the DSM, and under "specific learning disability" in IDEA, the federal special education law. | [26] |
 
 #### What it isn't
 
@@ -1652,8 +1653,21 @@ Navigation: one "Other learning differences" link to a short page listing the th
 | G13r | General classroom approach, not dysgraphia-specific advice: one way teachers using Universal Design for Learning (UDL) build in flexibility is to offer tools such as text-to-speech and speech-to-text to the whole class, so no one has to ask for them. When options are open to everyone, no one gets singled out for using them. UDL doesn't replace an IEP or a 504 plan. | [108] |
 | G14 | Occupational and physical therapists often do the evaluations that look at the motor skills involved in writing. For kids, this evaluation can happen at school for free. | [26] |
 | G14b | Replaced by G14br; don't use on the site (Lorenzo, December 15, 2026). Kept for history: Parents can request an evaluation. | [32] ⚠ |
-| G14br | Parents can ask the school for a free evaluation by writing a formal request letter. | [107] |
+| G14br | Parents can ask the school for a free evaluation by writing a formal request letter. If a child goes to private school, parents should find out whether private schools have to provide free evaluations, how the request works and who pays. | [107] |
 | G15 | Early intervention is desirable, but it is never too late during the school age years to improve a student's skills and provide accommodations. | [48] |
+
+#### Two myth cards (December 22, 2026; checked against sources December 22, 2026: 2 confirmed, 0 corrected, 0 not confirmed)
+
+Researched December 22, 2026 (Lorenzo asked for a source for each card).
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| G42 | The International Dyslexia Association says accommodations level the playing field for students with dyslexia and other learning disabilities, and do not give an unfair advantage. It lists typing an answer on a keyboard among the types of accommodations. Understood says accommodations are designed to level the playing field, and change how students access and learn the same material as their peers without lowering academic expectations. | [118], [117] |
+| G43 | About written expression disorder, not dysgraphia: Understood says that when people struggle with written expression, it doesn't mean they also have trouble expressing themselves when speaking. They might tell a story that is well organized and detailed, but it looks very different when they try to write it out. | [47] |
+
+- G42 [118]: "Accommodations level the playing field for students with dyslexia and other learning disabilities; they do not give an unfair advantage." / "Response accommodations allow students alternatives for completion of activities, assignments, and tests." ... "Type (keyboard) response." [117]: "An accommodation changes how students access and learn the same material as their peers — without lowering the academic expectations." / "Accommodations and modifications are designed to level the playing field."
+- G42 is about accommodations for learning disabilities in general. [118] is a dyslexia fact sheet and doesn't name dysgraphia (whole page read December 22, 2026; the saved copy has excerpts); the IDA calls dysgraphia a specific learning disability (G34).
+- G43 [47]: "When people struggle with written expression, it doesn't mean they also have trouble expressing themselves when speaking. They might tell a story that's well organized and detailed. But it looks very different when they try to write it out."
 
 Not confirmed (don't use):
 - "Multisensory handwriting techniques at home" (only in a link name, not the article text).
@@ -1667,8 +1681,8 @@ Write each card's answer from its related facts only. The dysgraphia interview (
 | --- | --- |
 | "It's just messy handwriting." | G29, G2, G4, G16, G18 |
 | "They're lazy." | G9 |
-| "A laptop is an unfair advantage." | G11, G13r (present G13r as a general classroom approach, UDL) |
-| "If they can say it, they can write it." | G40, G41 (present G41 as one of NICHD's listed signs, not as a definition of dysgraphia) |
+| "A laptop is an unfair advantage." | G11, G42, G13r (present G13r as a general classroom approach, UDL) |
+| "If they can say it, they can write it." | G43 (written expression disorder, not dysgraphia: say so), G10, G40, G41 (present G41 as one of NICHD's listed signs, not as a definition of dysgraphia) |
 | "Dysgraphia means writing letters backwards." | G32 |
 
 #### Simulation idea (not a fact; needs Lorenzo's approval like any simulation)
@@ -1781,7 +1795,7 @@ Re-audit of the November 18 facts against saved copies in docs/sources/: [26] Un
 | ID | Fact | Source sentence (saved copy) | Source |
 | --- | --- | --- | --- |
 | G2 | (as in the table above) | "Many experts view dysgraphia as challenges with a set of skills known as transcription. These skills — handwriting, typing, and spelling — allow us to produce writing." / "Trouble expressing your thoughts in writing isn't formally recognized as part of dysgraphia. That's a learning disability known as written expression disorder." | [26] |
-| G3 | (as above) | "Dysgraphia is no longer an official diagnosis in the DSM. But it falls under the category of "specific learning disorder." Dysgraphia also falls under the category of "specific learning disability" in IDEA." | [26] |
+| G3 | (as above) | "Dysgraphia appeared in the manual that health care professionals use to make diagnoses. This is called the DSM (or the Diagnostic and Statistical Manual of Mental Disorders)." / "Dysgraphia is no longer an official diagnosis in the DSM. But it falls under the category of "specific learning disorder." Dysgraphia also falls under the category of "specific learning disability" in IDEA." | [26] |
 | G4 | (as above) | "Dysgraphia isn't a matter of intelligence. The challenges are often caused by trouble with motor skills. Those skills can improve with help." | [26] |
 | G6 | (as above) | "One of the main signs of dysgraphia is messy handwriting." followed by the seven-item list. | [26] |
 | G9 | (as above) | "Are educators in public schools identifying children with dysgraphia and providing appropriate instruction in public schools? In general, no." / "...is misattributed to lack of motivation, laziness, or other issues unrelated to the real culprit–dysgraphia." / "Children who are twice exceptional–gifted and dysgraphic–are especially under-diagnosed and underserved." | [48] |
@@ -1822,7 +1836,7 @@ Corrected:
 
 Confirmed with notes:
 - G3: [26] doesn't repeat "in the DSM" in the "specific learning disorder" sentence, but it follows straight on from "no longer an official diagnosis in the DSM" and contrasts with "in IDEA". Confirmed.
-- G14br: [107] is about evaluations in general, not dysgraphia. It also says private-school families should "find out if private schools have to provide free school evaluations", so "free" is for public schools.
+- G14br: [107] is about evaluations in general, not dysgraphia. It also says private-school families should "find out if private schools have to provide free school evaluations", so "free" is for public schools. Added to G14br December 22, 2026 (Lorenzo).
 - G5r: [106] says "share symptoms"; "share some signs" says no more.
 
 Other checks:
@@ -1944,11 +1958,11 @@ Not confirmed (don't use): stuttering and voice problems as types of speech diso
 
 | ID | Fact | Source |
 | --- | --- | --- |
-| L3 | Clinicians and researchers use the term DLD when a spoken language disorder is a primary disability without a known medical cause and persists at school age and beyond. | [34] |
+| L3 | Clinicians and researchers use the term DLD when a spoken language disorder is a primary disability without a known medical cause and persists at school age and beyond. The term is also used when the language disorder occurs along with other diagnoses, such as ADHD, but then the causal relationship is not as obvious. | [34] |
 | L4 | A spoken language disorder is a persistent difficulty in learning and using listening and speaking skills. | [34] |
 | L5 | Studies found DLD in 7.58% to 8.5% of 4- to 6-year-olds in the United Kingdom and China (Norbury et al., 2016; Wu et al., 2023), and in 6.4% of 10-year-olds in Australia (Calder et al., 2022). | [34] |
 
-On the site, L5 is shown as two grids of 100 children (about 8 and about 6 filled in), rounded to the nearest whole child and labelled with the exact percentages.
+On the site, L5 is shown as two grids of 100 children (about 8 and about 6 filled in), labelled with the exact percentages. The caption says "about how many", not "rounded to the nearest whole child", because 8.5% would normally round to 9 (Lorenzo, December 22, 2026).
 
 | ID | Fact | Source |
 | --- | --- | --- |
@@ -2032,7 +2046,7 @@ These studies were not read; the facts rest on [34]'s summary of them.
 
 Notes for the check:
 - L1's "or both at the same time" (receptive and expressive) rests on [34]'s "expressive–receptive mixed". [36]'s "both kinds of disorders at the same time" is about speech and language disorders together, which is a different point.
-- L3: [34] also says DLD is used when the language disorder co-occurs with other diagnoses such as ADHD, "but the causal relationship is not as obvious". L3 leaves this out.
+- L3: [34] also says DLD is used when the language disorder co-occurs with other diagnoses such as ADHD, "but the causal relationship is not as obvious". Added to L3 December 22, 2026 (Lorenzo).
 - L9: [34] says "may experience social/emotional problems" and "misperceptions and misattributions of the child's behavior". L9 says behavior "can be misperceived or blamed on the wrong cause".
 - L10's middle sentence comes from the semantic signs list, not a sentence about all children with the disorder; L10 says "may".
 - L11: [34] also says younger children may qualify under "developmental delay" and older children often under "specific learning disability". L11 gives only the main category. (Fact-check: now added to L11; see below.)
@@ -2147,7 +2161,7 @@ Notes from the fact-check (December 15, 2026):
 | --- | --- | --- |
 | P6 | People with slow processing speed may get overwhelmed by too much information at once, need more time to make decisions or give answers, often miss social cues, need to read information more than once, have trouble following directions and routines, and have trouble finishing tasks on time. | [39] |
 | P7 | When interacting with others, people with slow processing speed may stand silently for a few seconds before responding to someone, or they might take a long time to explain something. | [39] |
-| P8 | In class, a child with slow processing speed might zone out and miss what's being taught, because they can't keep up with the teacher's pace. | [42] |
+| P8 | In class, a child with slow processing speed might zone out and miss what's being taught, because they can't keep up with the teacher's pace, not because of a problem with focus. | [42] |
 
 #### Feelings and anxiety
 
@@ -2228,7 +2242,7 @@ Notes from the fact-check (December 15, 2026):
   - P4: keeps "may not be enough"; "can still use" is a fair plain version of "that doesn't mean they can't use ... anyway".
   - P5: [43]'s sentence sits at the end of the extracted text (after the copyright line), so it is probably a large-type callout, but it extracted as one complete sentence, not a fragment. [39] repeats the idea at line 33 ("It's not a matter of intelligence, however. Many bright people process information slowly.") and [40] at line 41.
   - P6: the two omissions (the "Miss nuances in conversation" item and "to understand it") don't change the meaning; P6 doesn't claim to be the full list, and [39] frames the list as "some common things you may notice", with signs that "can look different at different ages". P6 keeps "may" and "often miss social cues".
-  - P8: keeps "might". [42]'s point that "it's not a matter of focus" isn't in P8; a card using P8 shouldn't present zoning out as an attention problem.
+  - P8: keeps "might". [42]'s point that "it's not a matter of focus" was added to P8 on December 22, 2026; a card using P8 shouldn't present zoning out as an attention problem.
   - P9: from [43]'s body text (lines 11–13), not a heading fragment.
   - P12: "spoken ones" for "oral directions" and "start" for "beginning" are fair. The checklist item in [40] adds "with details about how the project will be graded".
 - Corrected (4):
@@ -2290,7 +2304,7 @@ Notes from the fact-check (December 15, 2026):
 20. International Dyslexia Association, Accommodating Students with Dyslexia in All Classroom Settings (Mercer, 2002, IDA Fact Sheet #51). https://www.readingrockets.org/topics/dyslexia/articles/accommodating-students-dyslexia-all-classroom-settings (Downloaded December 10, 2026 and checked against the full page text: docs/sources/IDA-Accommodating-ReadingRockets.txt. The site served no bot check. D15 checked against it. The page's citation line reads "Mercer, C. (2002). Accommodating Students with Dyslexia in all Classroom Settings. Fact Sheet # 51. International Dyslexia Association.")
 21. Haberstroh & Schulte-Körne, The Diagnosis and Treatment of Dyscalculia, Deutsches Ärzteblatt International 116(7):107–114, February 15, 2019 (summary of the German S3 clinical guideline). https://pmc.ncbi.nlm.nih.gov/articles/PMC6440373 (PMC served a reCAPTCHA page to plain requests. Checked against a saved browser copy: docs/sources/Haberstroh-2019-dyscalculia-PMC6440373-browser.txt, December 10, 2026; the copy stops in the eReferences, after e21. Studies the article cites: for C1's "often associated with impaired basic processing of numbers and quantities", refs 7–10 (Kaufmann & von Aster 2012; Butterworth et al. 2011; Desoete et al. 2012; Geary et al. 2012); for the sex ratio (C3), ref 11 (Lewis & Fisher 2016); for the 3–7% (C2), refs 1–3 (Fischbach et al. 2013; Moll et al. 2014; German federal statistics office).)
 22. Scientific American, Understanding Dyscalculia, Dyslexia's Numeric Counterpart, 2024. https://www.scientificamerican.com/article/understanding-dyscalculia-dyslexias-numeric-counterpart/ ⚠ (Magazine, not a preferred source. No longer cited: replaced by [89] and [90] on December 10, 2026, Lorenzo's decision.)
-23. Devine et al., Cognitive and Emotional Math Problems Largely Dissociate, Journal of Educational Psychology 110(3), 2018. https://core.ac.uk/download/146491371.pdf (core.ac.uk served a bot check that didn't clear and the Cambridge repository returned 503 on December 10, 2026. Abstract pasted by Lorenzo the same day: docs/sources/Devine-2018-math-anxiety-DD-abstract-pasted.txt. Abstract only; the paste has no title, authors, year, journal or volume, so none of these were checked.)
+23. Devine, Hill, Carey & Szűcs, Cognitive and Emotional Math Problems Largely Dissociate: Prevalence of Developmental Dyscalculia and Mathematics Anxiety, Journal of Educational Psychology 110(3), 431–444, 2018. https://doi.org/10.1037/edu0000222 https://core.ac.uk/download/146491371.pdf (core.ac.uk served a bot check that didn't clear and the Cambridge repository returned 503 on December 10, 2026. Abstract pasted by Lorenzo the same day: docs/sources/Devine-2018-math-anxiety-DD-abstract-pasted.txt. Abstract only. Title, authors, year, journal, volume and pages checked December 22, 2026 against the record the publisher registered with Crossref, https://api.crossref.org/works/10.1037/edu0000222; the article itself still could not be opened: bot checks on core.ac.uk and ovid.com, 503 at Cambridge.)
 24. Fuchs (panel chair) et al., Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades, What Works Clearinghouse Educator's Practice Guide WWC 2021006, National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education, March 2021. https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf (Preferred source: U.S. government research agency. Downloaded December 10, 2026 (no bot check); text read with tools/pdf-to-text: docs/sources/WWC-2021-math-practice-guide.pdf.txt, no run-together words listed.)
 
 ### Sources for other learning differences
@@ -2414,6 +2428,8 @@ Links added and articles read December 8, 2026.
 114. Bob Cunningham, EdM, Why doesn't dyslexia go away after proper reading instruction?, Understood, published August 5, 2019 (page data). https://www.understood.org/en/articles/does-dyslexia-go-away (Saved copy: docs/sources/Understood-why-doesnt-dyslexia-go-away.txt, December 16, 2026.)
 115. Bob Cunningham, EdM, 8 reasons kids might read slowly, Understood, published October 16, 2019 (page data). https://www.understood.org/en/articles/8-reasons-kids-might-read-slowly (Saved copy: docs/sources/Understood-8-reasons-kids-read-slowly.txt, December 16, 2026.)
 116. CDC, ADHD in the Classroom. Published May 15, 2024; updated and reviewed October 21, 2026. https://www.cdc.gov/adhd/treatment/classroom.html (Read December 22, 2026. Saved copy: docs/sources/CDC-ADHD-in-the-classroom.txt, December 22, 2026.)
+117. Amanda Morin (reviewed by Jenn Osen-Foss, MAT), How to use accommodations and modifications in the classroom, Understood, published February 7, 2020 (page data). https://www.understood.org/en/articles/how-to-use-accommodations-and-modifications-in-the-classroom (Saved copy: docs/sources/Understood-how-to-use-accommodations.txt, December 22, 2026.)
+118. International Dyslexia Association, Accommodations for Students with Dyslexia fact sheet, copyright 2020. https://dyslexiaida.org/accommodations-for-students-with-dyslexia/ (Checked against a saved browser copy, excerpts: docs/sources/IDA-Accommodations-for-Students-with-Dyslexia-browser.txt, December 22, 2026.)
 Could not be read (not cited):
 - Willcutt et al., Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review, 2005. https://pubmed.ncbi.nlm.nih.gov/15950006/ (cookie gate, December 8, 2026)
 - Understood, difference between executive functioning issues and ADHD. https://www.understood.org/en/learning-attention-issues/child-learning-disabilities/executive-functioning-issues/difference-between-executive-functioning-issues-and-adhd (404 Not Found, December 8, 2026; the page no longer exists at this address)
