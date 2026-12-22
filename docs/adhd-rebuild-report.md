@@ -297,7 +297,7 @@ said what providers do, but A8 says what the guideline recommends.
 | Intro | These are general recommendations from the American Academy of Pediatrics and the CDC, not advice for any one child. Families can talk with their child's doctor about treatment. | Framing; follows the note under A16 |
 | Intro | The CDC says behavior therapy is an effective treatment for ADHD that can improve a child's behavior, self-control and self-esteem. | A56 [63] |
 | Under 6 | For ages 4 to 5, the American Academy of Pediatrics recommends starting with evidence-based parent training in behavior management, behavioral classroom interventions, or both, if available. | A14 [9b] |
-| Under 6 | For children under 6, the CDC says parent training in behavior management is the recommended first choice of treatment. The CDC says it helps change problem behaviors by building parenting skills, improving the relationship between parents and their child, and helping children manage their own behaviors. | A56 [63] |
+| Under 6 | For children under 6, the CDC says parent training in behavior management is the recommended first choice of treatment. The CDC says it is used to help change problem behaviors by building parenting skills, improving the relationship between parents and their child, and helping children manage their own behaviors. | A56 [63] |
 | Ages 6 to 11 | The American Academy of Pediatrics recommends medication approved by the Food and Drug Administration (FDA), along with parent training, behavioral classroom interventions, or preferably both. | A15 [9b] |
 | Teens | For ages 12 to 17, the American Academy of Pediatrics recommends FDA-approved medication, with the teen's agreement. It also encourages evidence-based training interventions, behavioral interventions, or both, if available. | A15 [9b], corrected |
 | Help at school | For ages 6 to 17, the American Academy of Pediatrics says educational interventions and individual supports are a necessary part of any treatment plan. Supports include the school environment, class placement, instructional placement and behavioral supports. They often include an Individualized Education Program (IEP) or a 504 plan. | A16 [9b] |
@@ -330,10 +330,14 @@ only the abbreviation.
   both groups. It also recommends parent training or classroom interventions
   along with medication for teens, where [9b] only encourages them. The page
   follows [9b], the AAP's own statements.
-- **How sources were read:** [8] and [66] from saved copies. [9b] from its full
-  text, downloaded today: A14, corrected A15, A16 and every sentence citing it
-  are confirmed. [63] was read online as excerpts, not word for word. [53], the
-  full guideline, was blocked by a browser check and not used.
+- **How sources were read:** [8], [9b], [63] and [66] from full saved copies.
+  [9b] and [63] were saved today. A14, corrected A15, A16 and every sentence
+  citing [9b] are confirmed. [53], the full guideline, was blocked by a browser
+  check and not used.
+- **[63], word for word:** every sentence is supported except one, now fixed. The
+  page and A56 said parent training "helps change problem behaviors". The CDC
+  says it "is used to help change problem behaviors", which says what it is for,
+  not that it works (decision 3).
 
 ### Other checks
 - axe: nothing at 1440px or 390px, also after answering a card.
@@ -353,8 +357,9 @@ only the abbreviation.
 2. **"504 plan" and "behavioral classroom interventions"** aren't explained on
    the page. A14 to A16 don't define them. S5 describes 504 plans, but for
    dyslexia. Should I look for checked definitions?
-3. **Saved copies of [9b] and [63].** Neither is in `docs/sources/`. Should I
-   save both? [63] still needs a word-for-word check.
+3. **A56 wording: done.** You approved "is used to help change problem
+   behaviors" for A56 and the Under 6 sentence. [9b] and [63] are now saved in
+   `docs/sources/`.
 4. **Commit `adhd.html`: done,** together with this report.
 5. Open items 4 to 7 above are still open. The roadmap also still says A56 needs
    a place on a page; it now has one, in What helps.
