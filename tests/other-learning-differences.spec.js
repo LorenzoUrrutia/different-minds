@@ -81,7 +81,9 @@ for (const file of ['other-learning-differences.html', ...topics.map(([f]) => f)
 test('the logo never covers a nav link', async ({ page }) => {
   for (const width of [1440, 1024, 768, 390]) {
     await page.setViewportSize({ width, height: 800 });
-    await page.goto('/dysgraphia.html');
+    // A page that still has the old logo. Rebuilt pages don't; drop this test when none has it.
+    await page.goto('/other-learning-differences.html');
+    await expect(page.locator('.site-logo')).toBeVisible();
     const covered = await page.evaluate(() => {
       const logo = document.querySelector('.site-logo');
       if (!logo) return [];
