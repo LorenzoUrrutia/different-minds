@@ -34,8 +34,9 @@ or an unapproved quote does more damage than a missing feature.
   tied to the subject.
 - No photos of real children, no AI-generated photos, nothing from Khan
   Academy or BrainPOP.
-- Use only the colors, fonts and spacing already defined in style.css. Ask
-  before adding new ones.
+- Rebuilt pages use only design.css and the Design system section of the
+  design-review skill. Pages not rebuilt yet use style.css. Ask before adding
+  anything new.
 - Content first: if a card, icon or animation doesn't help someone
   understand, leave it out.
 
@@ -90,7 +91,7 @@ Use these skills instead of improvising the steps:
 - /accessibility-review: after any UI change
 - /design-review: after any UI change
 - /research-facts: find and record facts for a topic
-- /add-topic-page: build a new learning-difference page from checked facts
+- /topic-page: rebuild one learning-difference page from checked facts in the approved design
 - /add-voice-story: add an approved interview story to Real Voices (not built yet)
 - /ship-check: final review before Lorenzo pushes (not built yet)
 
@@ -108,5 +109,6 @@ something that didn't write them.
 - docs/roadmap.md: the overall project roadmap; docs/audit-plan.md: the current fact audit
 - js/voices-data.js: Real Voices stories
 - style.css: shared styles and topic colors
+- design.css: styles for rebuilt pages
 - tests/: Playwright tests (axe, citations, smoke, layout)
 - screenshots/: screenshots from checks
