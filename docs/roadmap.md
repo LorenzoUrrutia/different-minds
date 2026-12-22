@@ -19,7 +19,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [x] Home page: index (docs/audit-plan.md, simulations audit batches 1–4; December 15–16, 2026)
 
 ## Phase 3: Rebuild pages from checked facts
-- [ ] Design: choose a visual direction and write it into the design-review skill
+- [x] Design: choose a visual direction and write it into the design-review skill (mockups fbf383c, skill 9084ca0; December 22, 2026)
 - [ ] Build the topic-page skill
 - [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
   - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
