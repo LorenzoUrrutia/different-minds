@@ -20,8 +20,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 
 ## Phase 3: Rebuild pages from checked facts
 - [x] Design: choose a visual direction and write it into the design-review skill (mockups fbf383c, skill 9084ca0; December 22, 2026)
-- [ ] Build the topic-page skill
-- [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
+- [x] Build the topic-page skill (fd59597; shared files 2cf1a64; December 22, 2026)- [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
   - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
   - Only after the topic-page skill exists and every fact for the pages is checked. Workers rewrite pages from checked facts; they never research or add facts.
   - Before enabling, check the current Claude Code docs for how agent teams are turned on and how they work (the feature was experimental; don't rely on old blog posts).
@@ -32,6 +31,35 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Required fix: rebuild the dyslexia simulation as a decoding mode (slow, effortful reading with an unfamiliar letter-sound system), built from checked facts (D49, D64–D66 and D73–D79; not D63, which isn't used on the site; Lorenzo, December 16, 2026). Leave out D76's "more mistakes" sentence. Moved from Phase 6 on December 16, 2026 (Lorenzo): the current visual-instability and b/d p/q swap version shows what checked facts call a misconception (dyslexia is not a vision problem; "reads backwards" is a myth). Design it with Lorenzo first; don't build until then. Replace the Harry Potter, The House on Mango Street and Beloved passages with original or public-domain text.
 - [ ] Update pages from checked facts: ADHD first, check the result, fix the skill if needed, then the rest
   - Apply the page notes in the "Then" list of docs/audit-plan.md (added December 16, 2026).
+  - **ADHD rebuild notes (December 22, 2026)**
+    - Run `/topic-page adhd`. Shared files are ready: design.css, js/deck.js, js/menu.js, img/sim-adhd.png. Old pages keep style.css and js/myth-fact.js.
+    - The page must have these, or citations.spec.js and smoke.spec.js fail: `aria-label="Source n"` on every citation, `class="reads sources-list"` on the Read more list, and js/site.js loaded. design/mockups/final-adhd.html lacks the first two and doesn't load js/site.js.
+    - Three "Then" notes (docs/audit-plan.md) override the mockup's wording. Cite every number in the fact's row. Read more gains [57], [62] and [63].
+      - Parenting line next to A28 in Causes (the mockup has none): parenting doesn't seem to cause ADHD but can shape its course (A51, A55, A56). Never "parenting plays no role", and don't say it changes core symptoms.
+      - Executive function, fuller wording, close to: "Many people with ADHD have trouble with executive function. Earlier studies found it in about a third to half of people with ADHD. A 2019 study using newer tests found it in most of the children with ADHD it looked at." (A62). Never "everyone" or an unqualified "most"; don't repeat A48's implication that all people with ADHD struggle with it.
+      - "Girls can have ADHD" card, both sources' views: the shared point is that girls show less hyperactivity (A49, A54). "Can be missed" is credited to each at its own strength: Understood says less disruptive inattentive kids are more likely to go undiagnosed (A43); the AAP says less hyperactivity "may account for a portion" of the gap (A54). On rates, name both (A50, Understood, vs A54, AAP) and don't present either as settled. A longer card makes every card taller; that's expected.
+    - Sources: [11b] is ⚠. [7] drops off the page.
+  - **ADHD test changes, approved by Lorenzo (December 22, 2026). Not made yet.** The page worker doesn't edit tests; the main session makes these when the page is rebuilt. With the mockup standing in for adhd.html, 6 tests failed and 143 passed.
+    - New card markup: `.deck` holds `.flip` cards (one shown, the rest `hidden`), each with `.face.front` and `.face.back`; `[data-choice="myth|fact|complicated"]` inside `.choices[role="group"]`; `.verdict`; `.picked p:not(.sizer)`; `.again`; `[data-step="-1"]` and `[data-step="1"]`; `.deck-count`; `.deck [role="status"]`. There is no `.myth-fact-card`.
+    - Failing test 1, tests/myth-fact.spec.js, "Myth/Fact quiz on adhd.html › works with the keyboard and a screen reader": uses old classes and `inert`, and focus now goes to the verdict. Take adhd.html out of this loop's file list; the deck tests below cover it.
+    - Failing test 2, myth-fact.spec.js, 'a visitor answers "It's complicated" on the ADHD overdiagnosis card with the keyboard': the choice group (not each button) is named "ADHD is overdiagnosed"; focus goes to the verdict "It's complicated." with "You chose: It's complicated."; the back has 2 citations, [11] and [11b], not 4; #source-11b contains "newsGP", not "Kazda"; Tab (not Shift+Tab) from the verdict reaches [11] then [11b]; Enter on [11b] focuses #source-11b. Drop the Source 7 and "APSARD" checks.
+    - Failing test 3, myth-fact.spec.js, 'a wrong answer on the overdiagnosis card names "It's complicated" as correct': after choosing Myth, expect the verdict "It's complicated." and "You chose: Myth."
+    - Failing test 4, myth-fact.spec.js, 'cards without a third answer still show only Myth and Fact': replace with "every card has all three buttons".
+    - Failing tests 5 and 6, tests/smoke.spec.js, "same-page links respect prefers-reduced-motion: reduce" and ": no-preference": they expect the first `#what-is a.cite` to go to #source-5 (now [50]). Read the target id from the clicked link's href instead.
+    - myth-fact.spec.js, "text is not clipped at 200% text size": it passes with zero cards. Add `expect(count).toBeGreaterThan(0)`.
+    - New card deck tests (for example tests/deck.spec.js, listing rebuilt pages):
+      - every card has all three buttons, and every explanation cites a source
+      - the choice group is named by the statement
+      - only the front of the shown card is reachable by keyboard
+      - answering by keyboard moves focus to the verdict, which is described by "You chose: X." and the explanation
+      - "Try this card again" returns to the front and focuses the first choice
+      - Previous and Next get `aria-disabled` at the ends and keep focus; the count updates and the status says "Card n of 5." with the statement
+      - no turning animation under reduced motion
+      - the deck height doesn't change on answering or between cards
+      - at 200% text no card is clipped, and at 360px there is no sideways scroll; both require at least one card
+      - axe passes on the deck after answering
+      - a citation in an explanation moves focus to its Read more entry
+    - Later rebuilds will break the same myth-fact.spec.js loop (dyslexia, dyscalculia, dysgraphia, speech-language, processing-speed), its dyslexia-only card test, and "every Myth/Fact card is a myth answered from cited facts" in tests/other-learning-differences.spec.js.
 - [ ] Rewrite the home page, simulations page and reflection pages to their decisions (docs/audit-plan.md, "Simulations, reflections and the home page" > Decided, and the batch decisions under Batches). Added December 16, 2026.
 
 ## Phase 4: Ship
