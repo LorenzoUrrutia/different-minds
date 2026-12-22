@@ -21,7 +21,11 @@ For each page: list every factual claim, check whether it matches a checked fact
 ## Phase 3: Rebuild pages from checked facts
 - [x] Design: choose a visual direction and write it into the design-review skill (mockups fbf383c, skill 9084ca0; December 22, 2026)
 - [x] Build the topic-page skill (fd59597; shared files 2cf1a64; December 22, 2026)
-- [ ] Experiment: try Claude Code agent teams (parallel sessions) for the page rewrites.
+- **Where Phase 3 stands (December 22, 2026)**
+  - Done and committed: the design, the topic-page skill, and first rebuilds of all six main topic pages (ADHD 5b37310; dysgraphia 5ed0205; speech and language c00e21d; processing speed 1001cbe; dyslexia 206de60; dyscalculia a446dc2). Shared fixes after the review: 9ec5c04, 2e538db, 3eb2b63, 9adcfb8, 7b90b62.
+  - Waiting for Lorenzo's review, not committed: the second round on the five newer pages (plainer openings, What helps on dyslexia and dyscalculia, figures beside their text, fewer repeated credits, new sources for two dysgraphia cards) and the removal of two unsupported claims from the dyscalculia simulation. See "Update" in docs/swarm-report.md.
+  - Left: the subpages (three ADHD type pages, the three evaluation pages, executive function, dyslexia signs, dyscalculia symptoms), the other learning differences page, the dyslexia simulation, the rest of the unsupported text in the dyscalculia simulation, and the home, simulations and reflection pages. Real Voices still has the old design.
+- [x] Experiment: try parallel workers for the page rewrites. Done December 22, 2026 with five subagents, not agent teams; result and lessons in docs/swarm-report.md (6723a36).
   - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
   - Only after the topic-page skill exists and every fact for the pages is checked. Workers rewrite pages from checked facts; they never research or add facts.
   - Before enabling, check the current Claude Code docs for how agent teams are turned on and how they work (the feature was experimental; don't rely on old blog posts).
@@ -31,6 +35,8 @@ For each page: list every factual claim, check whether it matches a checked fact
   - Never push from a worker; the push hook and permission rules still apply.
 - [ ] Required fix: rebuild the dyslexia simulation as a decoding mode (slow, effortful reading with an unfamiliar letter-sound system), built from checked facts (D49, D64–D66 and D73–D79; not D63, which isn't used on the site; Lorenzo, December 16, 2026). Leave out D76's "more mistakes" sentence. Moved from Phase 6 on December 16, 2026 (Lorenzo): the current visual-instability and b/d p/q swap version shows what checked facts call a misconception (dyslexia is not a vision problem; "reads backwards" is a myth). Design it with Lorenzo first; don't build until then. Replace the Harry Potter, The House on Mango Street and Beloved passages with original or public-domain text.
 - [ ] Update pages from checked facts: ADHD first, check the result, fix the skill if needed, then the rest
+  - [x] Six main topic pages rebuilt (December 22, 2026; second round waiting for review, see above)
+  - [ ] Subpages and the other learning differences page
   - Apply the page notes in the "Then" list of docs/audit-plan.md (added December 16, 2026).
   - **ADHD rebuild notes (December 22, 2026)**
     - Run `/topic-page adhd`. Shared files are ready: design.css, js/deck.js, js/menu.js, img/sim-adhd.png. Old pages keep style.css and js/myth-fact.js.
@@ -61,7 +67,7 @@ For each page: list every factual claim, check whether it matches a checked fact
       - at 200% text no card is clipped, and at 360px there is no sideways scroll; both require at least one card
       - axe passes on the deck after answering
       - a citation in an explanation moves focus to its Read more entry
-    - Later rebuilds will break the same myth-fact.spec.js loop (dyslexia, dyscalculia, dysgraphia, speech-language, processing-speed), its dyslexia-only card test, and "every Myth/Fact card is a myth answered from cited facts" in tests/other-learning-differences.spec.js.
+    - Done December 22, 2026 (7b1b10f): Later rebuilds will break the same myth-fact.spec.js loop (dyslexia, dyscalculia, dysgraphia, speech-language, processing-speed), its dyslexia-only card test, and "every Myth/Fact card is a myth answered from cited facts" in tests/other-learning-differences.spec.js.
 - [ ] Rewrite the home page, simulations page and reflection pages to their decisions (docs/audit-plan.md, "Simulations, reflections and the home page" > Decided, and the batch decisions under Batches). Added December 16, 2026.
 
 ## Phase 4: Ship
