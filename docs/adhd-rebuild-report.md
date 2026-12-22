@@ -286,6 +286,8 @@ before the `design.css` commit, and on the final `adhd.html`. The last two ran
 |---|---|---|
 | What is ADHD | "Most earlier estimates suggested it affects about a third to half of children with ADHD." | A62 [66] |
 | What is ADHD | "The National Institute of Mental Health says that in some adults, symptoms become less severe and get in the way less." The next sentence now starts "ADHD often comes with", not "It". | A67 [55] |
+| Diagnosis, new second paragraph | "The criteria health care providers use list 9 symptoms of inattention and 9 of hyperactivity and impulsivity. A diagnosis needs at least 6 symptoms in at least one of these groups for children up to age 16, or at least 5 for people 17 and older." | A6 [8] |
+| Hyperfocus card | "Focusing is usually hard for people with ADHD. But when something really interests them, they may concentrate on it intensely. This is called hyperfocus. For example, some kids with ADHD get distracted easily in class but find it very hard to stop playing a game." | A45 [58] |
 | "Girls can have ADHD" card | "Boys are diagnosed about twice as often, and girls tend to show less hyperactivity. Understood says girls are more likely to be overlooked, and that researchers believe boys and girls have ADHD at similar rates. The American Academy of Pediatrics says the gap appears to be mainly because ADHD is more common in boys, though less hyperactivity in girls may explain part of it." | A49 [58], A50 [57], A54 [8b] |
 | Diagnosis, third paragraph, first sentence | Your approved wording | A8 [8] |
 | Diagnosis, third paragraph, second sentence | "The guideline also recommends getting information from the child or teen, using rating scales, and ruling out other conditions that can cause similar symptoms." | A8 [8] |
@@ -348,7 +350,7 @@ only the abbreviation.
 ### Other checks
 - axe: nothing at 1440px or 390px, also after answering a card.
 - No sideways scroll at 360px, or at 200% text on 360, 390 and 1440px.
-- All 106 tab stops show focus. Every same-page link lands, and every Read more
+- All 107 tab stops show focus. Every same-page link lands, and every Read more
   entry is cited.
 - Design review: no off-system colors, sizes or patterns.
 - Retaken with the same names: all five `screenshots/adhd-rebuilt-*.png`.
@@ -378,4 +380,13 @@ only the abbreviation.
    The roadmap note uses A43 for Understood's "can be missed" point. The card
    now uses A49 [58], girls are "more likely to be overlooked", which is shorter
    and directly about girls.
-7. Open items 6 and 7 above are still open. The roadmap's A56 note is updated.
+7. **Source [11b] (open item 6): keep it.** You decided on December 22, 2026 that
+   the overdiagnosis card keeps the newsGP article. It stays marked ⚠ in
+   `docs/facts.md`.
+8. **Optional additions (open item 7): done.** You approved both: the symptom
+   counts in Diagnosis (A6) and the game example on the hyperfocus card (A45).
+   The fact-checker found both accurate. It also found the game sentence and the
+   ones before it too close to Understood's own wording, so they are paraphrased.
+   The source says "a game", not "video game".
+
+Nothing in this report is waiting for a decision.
