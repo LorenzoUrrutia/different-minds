@@ -43,7 +43,9 @@ A session that runs this skill on its own does both jobs.
 - `docs/facts.md`: the topic's section with every note under its tables, "How
   to use this file", "Claims to avoid" and the matching "Sources" entries.
 - `docs/audit-plan.md`: the topic's sections, every "Decided" list, and every
-  note under "Then" that names this page, this topic or all pages.
+  note under "Then" that names this page, this topic or all pages. For
+  dysgraphia, speech and language, and slow processing speed, the page notes
+  are under their batches, not under "Then": read both.
 - `docs/roadmap.md`: rebuild notes and approved test changes for this topic.
 - The current `<topic>.html`.
 - "Design system" in `.claude/skills/design-review/SKILL.md`.
@@ -95,7 +97,17 @@ Start from the header, footer and section markup in `final-adhd.html`, then:
 - When shortening, keep every layer of credit ("Understood says studies show")
   and describe people as the fact does ("children with inattentive ADHD", not
   "inattentive children").
+- Before finishing, compare each sentence with its fact row: hedges, numbers,
+  age group, country and credit.
+- Don't copy a source's sentence. Reword it, or quote it with credit.
+- When one source supports several sentences in a row, name it once and keep
+  the citation numbers. Name it again when the source changes.
 - Use the common word and at most one official term.
+- A term may be defined from a saved copy in `docs/sources/` if the sentence
+  cites that source.
+- Any page that names IDEA, an IEP or a 504 plan has the note "This site isn't
+  legal advice. Families can check with their school or a disability rights
+  organization." (`<p class="note">`), once, near the first of them.
 - CDC is fine as it is. Write other organizations' names in full. Describe a
   person or group in plain words using only facts.md and saved copies; if they
   don't say enough, report it.
@@ -113,11 +125,14 @@ Start from the header, footer and section markup in `final-adhd.html`, then:
   against the quotes under the table. A "Then" or "Decided" note that names
   sources wins.
   `<a class="cite" href="#source-11b" aria-label="Source 11b">[11b]</a>`
+- In a list, one citation on the line above it is enough when one source
+  supports every item.
 - Read more lists exactly the numbers cited on the page, myth cards included,
   in order (8, 8b, 10):
   `<ul class="reads sources-list">` with `<li class="read" id="source-11b">`
 - Organization and URL come from the "Sources" entry. The year is its latest
-  reviewed or modified year, otherwise the publication year. The link text is
+  reviewed or modified year, otherwise the publication year. If it has none,
+  write "no date". The link text is
   the article's full title in sentence case, subtitle included.
 - Report every ⚠ source the page cites.
 
@@ -129,6 +144,9 @@ Start from the header, footer and section markup in `final-adhd.html`, then:
   longest one sets the height of every card.
 - Keep the current page's statements and answers unless a note changes them.
   Ask before adding or removing a card, or changing an answer.
+- If a statement is wider or narrower than its facts, keep it, say in the
+  explanation exactly who or what the facts are about, and report it with a
+  suggested statement.
 - Copy the card markup from `final-adhd.html`.
 
 ## 6. Drawings
@@ -143,8 +161,12 @@ each one lands, and check every link out of it. List any id or link that has to
 change.
 
 ## 8. Worker checks
-Run these on your page only. Scripts can use the project's Playwright and axe
-with `NODE_PATH="$PWD/node_modules" node <temp folder>/check.js`.
+Run these on your page only, starting with
+`NODE_PATH="$PWD/node_modules" node tools/check-page.js <topic> <card number>`.
+It covers axe, scroll, focus, links, sources and the five screenshots. Look at
+the pictures too: it lists words split across lines but can't tell whether a
+hyphen shows. A heading or card statement that splits a word without one gets
+`class="long-name"`.
 - axe reports nothing at 1440px and 390px, also after answering a card.
 - Everything works by keyboard and focus is always visible.
 - No sideways scroll at 360px, or at 200% text, and no words cut mid-word.
@@ -164,7 +186,8 @@ with `NODE_PATH="$PWD/node_modules" node <temp folder>/check.js`.
    list sources with no saved copy, to report problems, and not to change any
    file. If the page cites a PDF, run `tools/pdf-to-text` first and give it the
    output file. Fix findings that stay within facts.md, report those that need
-   facts.md to change, then run it again on the changed sentences. If you can't
+   facts.md to change. Plan for two rounds: run it again on the changed
+   sentences only. If you can't
    start agents, report that this check is still needed.
 2. Make the approved test changes, then `npm test`. If a test fails that has no
    approved change, report it.
