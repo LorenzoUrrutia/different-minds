@@ -87,8 +87,7 @@ const questions = [
   },
 ];
 
-function setup() {
-  // Get DOM elements
+function getElements() {
   questionTextEl = document.getElementById('question-text');
   answerButtonsEl = document.getElementById('answer-buttons');
   resetBtnEl = document.getElementById('resetBtn');
@@ -102,7 +101,9 @@ function setup() {
   simHudEl = document.getElementById('simHud');
   screensEl = document.getElementById('screens');
   reflectionEl = document.getElementById('reflection');
+}
 
+function setup() {
   // Configure audio settings
   if (ambientAudioEl) {
     ambientAudioEl.volume = 0.2;
@@ -132,11 +133,7 @@ function setup() {
   // Initialize the simulation
   initState();
   handleStart();
-
-  // Bring the task to the top of the window, so the effects cover it.
-  const heading = document.getElementById('task-h');
-  heading.focus({ preventScroll: true });
-  heading.scrollIntoView({ block: 'start' });
+  SimSafety.newScreen(document.getElementById('task-h'), true);
 }
 
 function initState() {
@@ -206,7 +203,7 @@ function showQuestion() {
 
   if (currentQuestionIndex >= questions.length) {
     // All questions completed
-    showCompletionMessage();
+    showReflection();
     return;
   }
 
@@ -238,30 +235,20 @@ function showQuestion() {
     });
   }
 
-  // The first question's focus and position are handled by setup().
+  // The first question's focus and position are handled by setup() and handleReset().
   if (currentQuestionIndex > 0) showNewQuestion(focusWasHere);
 }
 
-// ---- Keyboard focus and scroll position when the question changes ----
+// ---- Keyboard focus when the question changes ----
 function focusIsLost() {
   const el = document.activeElement;
   return !el || el === document.body || !el.getClientRects().length; // a hidden button keeps focus for a moment
 }
 
-function bringQuestionIntoView() {
-  const top = questionTextEl.getBoundingClientRect().top;
-  if (top < 0 || top > window.innerHeight * 0.75) {
-    document.getElementById('task-h').scrollIntoView({ block: 'start' });
-  }
-}
-
 function showNewQuestion(moveFocus) {
-  if (document.querySelector('main').inert) {
-    refocusQuestion = true; // a dialog is open: wait until it closes
-  } else if (moveFocus) {
-    questionTextEl.focus({ preventScroll: true });
-  }
-  bringQuestionIntoView();
+  const dialogOpen = document.querySelector('main').inert;
+  if (dialogOpen) refocusQuestion = true; // wait until it closes
+  SimSafety.newScreen(moveFocus && !dialogOpen ? questionTextEl : null, true);
 }
 
 function handleAnswerClick() {
@@ -286,12 +273,14 @@ function handleReset() {
   initState();
   // Start again from question 1, the same way the simulation starts after Start.
   handleStart();
-  bringQuestionIntoView();
+  SimSafety.newScreen(document.getElementById('task-h'), true);
 }
 
-function showCompletionMessage() {
+// The end, and also what the #reflection address shows without starting anything.
+function showReflection() {
   // Stop everything for good: after this, Pause, Resume and Esc can't restart it.
   finished = true;
+  clearTimeout(advanceTimerId);
   hasStarted = false;
   distractionEnabled = false;
   stopDistractionScheduler();
@@ -314,10 +303,9 @@ function showCompletionMessage() {
   if (reflectionEl) {
     reflectionEl.hidden = false;
   }
-  const heading = document.getElementById('reflection-h');
-  if (document.querySelector('main').inert) refocusQuestion = true; // the pause menu is open
-  else heading.focus({ preventScroll: true });
-  heading.scrollIntoView({ block: 'start' });
+  const dialogOpen = document.querySelector('main').inert; // the pause menu
+  if (dialogOpen) refocusQuestion = true;
+  SimSafety.newScreen(dialogOpen ? null : document.getElementById('reflection-h'), false);
 }
 
 // Control handlers
@@ -575,15 +563,13 @@ document.getElementById('muteBtn').addEventListener('click', (e) => {
   audio.muted = !audio.muted;
   e.currentTarget.textContent = audio.muted ? 'Unmute' : 'Mute';
 });
-document.getElementById('againBtn').addEventListener('click', () => window.location.reload());
+document.getElementById('againBtn').addEventListener('click', SimSafety.restart);
 
 // Treat the interruption as a real dialog: move focus in, then back out.
 const interruptDialog = document.getElementById('interruptOverlay');
 new MutationObserver(() => {
   if (interruptDialog.classList.contains('hidden')) {
-    const y = window.scrollY; // returning focus must not scroll the page away from where the reader was
     SimSafety.closeModal(interruptDialog);
-    window.scrollTo(0, y);
   } else {
     SimSafety.openModal(interruptDialog, document.getElementById('dismissInterruptBtn'));
   }
@@ -603,6 +589,7 @@ document.addEventListener('keydown', (e) => {
   escClosedMenu = !!e.target.closest('.topnav') && !!document.querySelector('.menu-btn[aria-expanded="true"]');
 }, true);
 
+getElements();
 SimSafety.init({
   name: 'ADHD',
   warningPoints: [
@@ -612,6 +599,7 @@ SimSafety.init({
   ],
   note: 'This is an approximation. The sound, pop-ups and shaking are effects added for this page.',
   start: () => setup(),
+  showReflection,
   pause: () => { if (!paused) handlePause(); },
   resume: () => { if (paused) handlePause(); },
   isPaused: () => paused,

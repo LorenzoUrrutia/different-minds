@@ -28,6 +28,8 @@
 [data-topic="dyscalculia"]      { --topic-strong: #BF4A17; --topic-on: var(--white); --topic-dark: #8A3009; --topic-tint: #F9DCCB; }
 [data-topic="dysgraphia"]       { --topic-strong: #1D6C96; --topic-on: var(--white); --topic-dark: #134F70; --topic-tint: #D6E9F2; }
 [data-topic="speech-language"]  { --topic-strong: #EB949B; --topic-on: var(--ink);   --topic-dark: #8B2C3D; --topic-tint: #FBDFE1; }
+/* Not a topic: all three simulation pages use the site's navy with a light blue tint. */
+[data-topic="simulation"]       { --topic-strong: var(--navy); --topic-on: var(--white); --topic-dark: var(--navy); --topic-tint: #E1EBF8; }
 [data-topic="processing-speed"] { --topic-strong: #4A7332; --topic-on: var(--white); --topic-dark: #345421; --topic-tint: #E0EBD3; }
 
 /* ---------- Base */
@@ -159,17 +161,14 @@ main[data-topic] .wrap { container-type: inline-size; }
 
 /* ---------- Home sections */
 .two-col { display: grid; gap: var(--s3) var(--s6); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
-.sim-feature { display: grid; gap: var(--s4); align-items: center; background: var(--topic-tint); border-radius: var(--r-card);
-  padding: var(--s4); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
-.sim-feature figure { margin: 0; }
-.sim-feature img, .sim-banner img { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--white); }
+/* Simulation cards: words on the left, buttons on the right, one below the other on phones */
+.sim-feature { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); background: var(--topic-tint); border-radius: var(--r-card);
+  padding: var(--s4); margin-top: var(--s4); }
+.sim-feature > div { flex: 1 1 26rem; min-width: 0; }
+.sim-feature > div > :last-child { margin-bottom: 0; }
 .sim-feature h3 { font-size: 1.6rem; }
-.sim-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); }
+.sim-links { display: flex; flex-direction: column; flex: 0 1 20rem; gap: var(--s1); margin: 0; min-width: 0; text-align: center; }
 .sim-links a:not(.btn) { padding: var(--s1) 0; font-weight: 700; }
-.sims { list-style: none; margin: var(--s3) 0; padding: 0; display: grid; gap: var(--s3);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
-.sim { display: flex; flex-direction: column; align-items: flex-start; background: var(--topic-tint); border-radius: var(--r-card); padding: var(--s4); }
-.sim .btn { margin-top: auto; }
 .paths { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: var(--s4) var(--s3);
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .paths > li { border-top: 4px solid var(--navy); padding-top: var(--s2); }
@@ -242,20 +241,16 @@ main[data-topic] .wrap { container-type: inline-size; }
 .face button:focus-visible, .face .verdict:focus-visible { outline-color: var(--topic-on); }
 main[data-topic] .face a, .face a { color: var(--topic-on); }
 .face a:focus-visible { outline-color: var(--topic-on); }
-.result { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s2); margin-bottom: var(--s1); }
+.result { max-width: 100%; margin-bottom: var(--s2); }
 .result p { margin: 0; min-width: 0; }
-.result { max-width: 100%; }
-.verdict { font-size: 1.8rem; font-weight: 800; overflow-wrap: anywhere; }
-/* the hidden longest answer holds the space, so choosing never changes the height */
-.picked { display: grid; font-size: 1rem; min-width: 0; }
+.verdict:empty::before { content: "\00a0"; } /* holds the line until there is an answer */
+.verdict { font-size: min(1.8rem, 14cqi); /* the cqi limit only acts on enlarged text on a phone */ font-weight: 800; overflow-wrap: anywhere; }
+/* the hidden longest line holds the space, so choosing never changes the height */
+.picked { display: grid; min-width: 0; font-weight: 700; }
 .picked p { grid-area: 1 / 1; }
 .picked .sizer { visibility: hidden; }
 .face .again { margin-top: auto; }
 .deck-nav { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
-
-/* ---------- Simulation banner (topic pages) */
-.sim-banner { display: grid; gap: var(--s4); align-items: center; background: var(--white); border-radius: var(--r-card); padding: var(--s4);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 
 /* ---------- Dyslexia simulation: one screen at a time, a key of symbols, coded words */
 .story { font-size: 1.35rem; line-height: 2.1; max-width: 48ch; margin: var(--s3) 0; }
@@ -298,7 +293,17 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .sim-safety-btn--primary { background: var(--navy); color: var(--white); }
 .sim-safety-btn--quiet { background: none; text-decoration: underline; }
 
-/* ---------- Simulation screen: the task in one tinted box, with its control bar (ADHD and dyscalculia) */
+/* ---------- While a simulation runs, its banner is a slim strip, so the task shows without much scrolling. */
+.is-running .hero--sub { padding: 0; }
+.is-running .hero--sub .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s4); padding-block: var(--s1); }
+.is-running .hero--sub h1 { font-size: min(1.6rem, 14.5cqi); margin: 0; }
+.is-running .hero--sub .back { margin: 0; }
+.is-running .hero--sub .lede { display: none; }
+.is-running .screens { padding: var(--s3) 0; }
+/* Scrolling to #reflection from its address stops at the top of the page, with the menu and title in view. */
+#reflection { scroll-margin-top: 999rem; }
+
+/* ---------- Simulation screen: the task in one tinted box, with its control bar */
 .sim-task { background: var(--topic-tint); border-radius: var(--r-card); padding: var(--s4); }
 .sim-task > :last-child { margin-bottom: 0; }
 .sim-task p { max-width: 75ch; }
@@ -390,7 +395,7 @@ html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
   .wrap { padding: 0 clamp(12px, 4vw, 24px); }
   .band { padding: var(--s5) 0; }
   .hero--home { padding: var(--s5) 0; }
-  .face, .sim-feature, .sim, .sim-banner, .sim-task, .dyk, .link-card, .types li, .voice-card { padding: clamp(12px, 4vw, 24px); }
+  .face, .sim-feature, .sim-task, .dyk, .link-card, .types li, .voice-card { padding: clamp(12px, 4vw, 24px); }
   .toast-layer { top: 10px; right: 10px; max-width: 280px; }
   .toast { padding: 10px 14px; font-size: 1rem; }
   .has-menu .menu-btn { display: inline-flex; }

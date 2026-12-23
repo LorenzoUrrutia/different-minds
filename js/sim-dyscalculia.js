@@ -117,6 +117,7 @@ function resetSimulation() {
   updatePauseUI();
   renderTask();
   restartAnimationLoop();
+  focusTask();
 }
 
 function advanceSymbolRound() {
@@ -149,18 +150,14 @@ function advanceQuantityRound() {
   nextTask();
 }
 
-// The pressed button is gone after a change, so keyboard focus moves to the new
-// heading. The page scrolls only if that heading is out of view.
+// The pressed button is gone after a change, so keyboard focus moves to the new heading.
 function focusTask() {
-  const heading = simTaskAreaEl.querySelector('h2');
-  heading.focus({ preventScroll: true });
-  const box = heading.getBoundingClientRect();
-  if (box.top < 0 || box.bottom > window.innerHeight) heading.parentElement.scrollIntoView({ block: 'start' });
+  SimSafety.newScreen(simTaskAreaEl.querySelector('h2'), true);
 }
 
-// The end: every effect stops for good. The simulation stays paused, so closing
-// the pause menu with Resume starts nothing.
-let endedAt = -Infinity;
+// The end, and also what the #reflection address shows without starting anything.
+// Every effect stops for good. The simulation stays paused, so closing the pause
+// menu with Resume starts nothing.
 function showReflection() {
   if (!simTaskAreaEl || !reflectionEl) return;
 
@@ -172,10 +169,7 @@ function showReflection() {
   simTaskAreaEl.innerHTML = '';
   screensEl.hidden = true;
   reflectionEl.hidden = false;
-  endedAt = performance.now();
-  const heading = document.getElementById('reflection-h');
-  heading.focus({ preventScroll: true });
-  heading.scrollIntoView({ block: 'start' });
+  SimSafety.newScreen(document.getElementById('reflection-h'), false);
 }
 
 function renderTask() {
@@ -439,31 +433,23 @@ function setupControls() {
   }
 }
 
+function getElements() {
+  simTaskAreaEl = document.getElementById('simTaskArea');
+  reflectionEl = document.getElementById('reflection');
+  screensEl = document.getElementById('screens');
+}
+
 // Runs once the student presses Start on the warning card.
 function setup() {
-  simTaskAreaEl = document.getElementById('simTaskArea');
-  reflectionEl = document.getElementById('reflectionCard');
-  screensEl = document.getElementById('screens');
-
   setupControls();
   screensEl.hidden = false;
   renderTask();
   restartAnimationLoop();
   updatePauseUI();
-
-  // The task goes to the top of the window, so all of it and its controls are in view.
-  const heading = simTaskAreaEl.querySelector('h2');
-  heading.focus({ preventScroll: true });
-  heading.parentElement.scrollIntoView({ block: 'start' });
+  focusTask();
 }
 
-document.getElementById('againBtn').addEventListener('click', () => window.location.reload());
-
-// The second click of a double-click on Finish Simulation would press whatever
-// link the reflection puts under the pointer. Ignore it.
-document.addEventListener('click', (e) => {
-  if (e.detail > 1 && performance.now() - endedAt < 400) { e.preventDefault(); e.stopPropagation(); }
-}, true);
+document.getElementById('againBtn').addEventListener('click', SimSafety.restart);
 
 // Esc first closes the phone menu if it's open there, and pauses only on the next press.
 let escClosedMenu = false;
@@ -471,6 +457,7 @@ document.addEventListener('keydown', (e) => {
   escClosedMenu = !!e.target.closest('.topnav') && !!document.querySelector('.menu-btn[aria-expanded="true"]');
 }, true);
 
+getElements();
 SimSafety.init({
   name: 'Dyscalculia',
   warningPoints: [
@@ -479,6 +466,7 @@ SimSafety.init({
     'Make groups of dots drift and spread apart while you count them.',
   ],
   start: () => setup(),
+  showReflection,
   pause: () => setPaused(true),
   resume: () => setPaused(false),
   isPaused: () => paused,

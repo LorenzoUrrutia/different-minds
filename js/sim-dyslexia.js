@@ -158,14 +158,11 @@ function show(id) {
   $('simBar').hidden = finished;
   $('reflection').hidden = !finished;
   if (id === 'results') drawResults();
-  const heading = $(`${id}-h`);
-  heading.focus({ preventScroll: true });
-  (heading.previousElementSibling || heading).scrollIntoView({ block: 'start' });
+  SimSafety.newScreen($(`${id}-h`), !finished);
   startClock();
 }
 
-function begin(calm, choice) {
-  if (choice === 'skip') { show('reflection'); return; }
+function begin(calm) {
   const story = STORIES[calm ? 'shorter' : 'full'];
   $('plainStory').textContent = story.plain;
   $('codedStory').innerHTML = storyHtml(story.coded);
@@ -179,7 +176,7 @@ drawQuestions('questions1');
 drawQuestions('questions2');
 document.querySelectorAll('button[data-next]').forEach((b) => b.addEventListener('click', () => show(b.dataset.next)));
 $('skipBtn').addEventListener('click', () => show('reflection'));
-$('againBtn').addEventListener('click', () => window.location.reload());
+$('againBtn').addEventListener('click', SimSafety.restart);
 
 // A double-click that changes the screen would also press whatever lands under the
 // pointer next, such as Skip. Ignore a second click in the same spot right after a change.
@@ -214,13 +211,13 @@ SimSafety.init({
   actions: [
     { choice: 'standard', label: 'Start the Full version' },
     { choice: 'calm', label: 'Start the Shorter version', calm: true },
-    { choice: 'skip', label: 'Skip to the reflection' },
   ],
   start: begin,
+  showReflection: () => show('reflection'),
   pause: () => setPaused(true),
   resume: () => setPaused(false),
   isPaused: () => paused,
   onEscape: () => escClosedMenu,
 });
 // Safari doesn't focus a clicked button, so focus would have nowhere to return to on Resume.
-$('pauseBtn').addEventListener('click', () => { $('pauseBtn').focus(); SimSafety.openPauseMenu(); });
+$('pauseBtn').addEventListener('click', () => { $('pauseBtn').focus({ preventScroll: true }); SimSafety.openPauseMenu(); });

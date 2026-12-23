@@ -6,8 +6,11 @@
 //   - Esc opens a pause menu (Resume / Restart / Exit) at any time
 //   - a "calmer version" option, pre-selected when the device asks for reduced motion
 //   - simple modal handling (focus in, focus back, background made inert)
+//   - every new screen opens at the top of the page (newScreen)
+//   - the page's #reflection address opens the reflection, with no start card
 //
 // Each page calls SimSafety.init({...}) with small adapters for its simulation.
+// showReflection must end the simulation, and must also work before it has started.
 //
 // Optional, for a simulation whose start card needs its own words and buttons:
 //   - bodyHtml: replaces the standard text of the card (warningPoints and note are then unused)
@@ -25,6 +28,8 @@
     init,
     openModal,
     closeModal,
+    newScreen,
+    restart,
     openPauseMenu: null, // set by init, for a page with its own Pause button
   };
   window.SimSafety = SimSafety;
@@ -40,12 +45,20 @@
     });
   }
 
+  // Opening or closing a dialog may scroll the dialog, but never the page behind it.
+  // Safari's engine can move the page while it lays out the change, so this puts it back.
+  function keepPlace(change) {
+    const y = window.scrollY;
+    change();
+    if (window.scrollY !== y) window.scrollTo({ top: y, behavior: 'instant' });
+  }
+
   function openModal(el, focusTarget) {
     if (modalStack.some((m) => m.el === el)) return;
     modalStack.push({ el, returnTo: document.activeElement });
     setBackgroundInert();
     const target = focusTarget || el.querySelector('button, [href], select, [tabindex]');
-    if (target) target.focus();
+    if (target) keepPlace(() => target.focus());
   }
 
   function closeModal(el) {
@@ -56,15 +69,41 @@
     const top = modalStack[modalStack.length - 1];
     const back = entry.returnTo;
     if (back && back.isConnected && back !== document.body && (!top || top.el.contains(back))) {
-      back.focus();
+      back.focus({ preventScroll: true }); // closing a dialog must not move the page
     } else if (top) {
       const t = top.el.querySelector('button, [href], select, [tabindex]');
-      if (t) t.focus();
+      if (t) keepPlace(() => t.focus());
     }
   }
 
   function isOpen(el) {
     return modalStack.some((m) => m.el === el);
+  }
+
+  // ---- Screens ----
+  // A new screen, question or round: the page goes to the very top, with the menu and the
+  // title in view, and focus moves to the new heading (null leaves focus where it is).
+  // While a task is running, the banner is a slim strip.
+  let screenChangedAt = -Infinity;
+  function newScreen(heading, running) {
+    document.querySelector('main').classList.toggle('is-running', running);
+    if (heading) heading.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    screenChangedAt = performance.now();
+  }
+
+  // The second click of a double-click would press whatever the new screen puts under
+  // the pointer, such as a link. Ignore it.
+  function ignoreSecondClick(e) {
+    if (e.detail > 1 && performance.now() - screenChangedAt < 400) { e.preventDefault(); e.stopPropagation(); }
+  }
+  document.addEventListener('mousedown', ignoreSecondClick, true); // keeps focus on the new heading
+  document.addEventListener('click', ignoreSecondClick, true);
+
+  // Back to the start card, also from the #reflection address.
+  function restart() {
+    history.replaceState(null, '', location.pathname + location.search);
+    location.reload();
   }
 
   // ---- Markup ----
@@ -165,17 +204,21 @@
 
     function openPauseMenu() {
       pausedByMenu = !opts.isPaused();
-      if (pausedByMenu) opts.pause();
-      pauseMenu.hidden = false;
-      openModal(pauseMenu);
+      keepPlace(() => {
+        if (pausedByMenu) opts.pause();
+        pauseMenu.hidden = false;
+        openModal(pauseMenu);
+      });
     }
 
     SimSafety.openPauseMenu = openPauseMenu;
 
     function resumeFromMenu() {
-      pauseMenu.hidden = true;
-      closeModal(pauseMenu);
-      if (pausedByMenu) opts.resume();
+      keepPlace(() => {
+        pauseMenu.hidden = true;
+        closeModal(pauseMenu);
+        if (pausedByMenu) opts.resume();
+      });
       pausedByMenu = false;
     }
 
@@ -183,7 +226,7 @@
       const btn = e.target.closest('[data-action]');
       if (!btn) return;
       if (btn.dataset.action === 'resume') resumeFromMenu();
-      if (btn.dataset.action === 'restart') window.location.reload();
+      if (btn.dataset.action === 'restart') restart();
     });
 
     document.addEventListener('keydown', (e) => {
@@ -199,6 +242,24 @@
       }
     });
 
-    openModal(warning, warning.querySelector('.sim-safety-btn--primary'));
+    // sim-….html#reflection: the reflection itself, without starting the simulation.
+    const wantsReflection = () => location.hash === '#reflection';
+    function openReflection() {
+      if (isOpen(pauseMenu)) resumeFromMenu();
+      if (warning.isConnected) { closeModal(warning); warning.remove(); }
+      opts.showReflection();
+    }
+    window.addEventListener('hashchange', (e) => {
+      if (wantsReflection()) openReflection();
+      else if (!location.hash && e.oldURL.endsWith('#reflection')) location.reload(); // the Back button
+    });
+
+    if (wantsReflection()) {
+      openReflection();
+      // As the page finishes loading, the browser goes to the address itself and takes focus off the heading.
+      window.addEventListener('load', () => setTimeout(() => {
+        if (document.activeElement === document.body) opts.showReflection();
+      }));
+    } else openModal(warning, warning.querySelector('.sim-safety-btn--primary'));
   }
 })();
