@@ -26,7 +26,7 @@ For each page: list every factual claim, check whether it matches a checked fact
   - Second round, also committed December 22, 2026: changes on the five newer pages (plainer openings, What helps on dyslexia and dyscalculia, figures beside their text, fewer repeated credits, new sources for two dysgraphia cards) and the removal of two unsupported claims from the dyscalculia simulation. See "Update" in docs/swarm-report.md.
   - Third round, approved by Lorenzo and committed December 23, 2026: the nine subpages (three ADHD type pages 26ff0a9; three evaluation pages b172a97; the dyslexia and dyscalculia signs pages 0d983d8; executive function) and the other learning differences page (926cfd0), with tests (2ea5639). All 11 decisions in docs/swarm-round-2-report.md were accepted and applied the same day: plainer and shorter sections, a drawing for each age group on the two signs pages, near copies of source sentences reworded on every topic page and the home page, and corrections in docs/facts.md.
   - Last six pages, approved by Lorenzo December 23, 2026 after four fixes: simulations, Real Voices, the ADHD and dyscalculia simulations (new look, same tasks) and both reflection pages. Every page on the site now has the new design. The fixes, the comparison with the old versions and the decisions are in docs/last-pages-report.md.
-  - No page uses style.css or js/myth-fact.js anymore. Delete them only after Lorenzo says so.
+  - The old stylesheet, scripts, pictures and mockups were deleted December 23, 2026, with Lorenzo's approval.
   - The new dyslexia simulation is done (December 23, 2026). The home page is done (December 22, 2026).
   - For later: read source [23] (the 2018 paper on dyscalculia and math anxiety, fact C5) in full through a library. Only its abstract and Crossref record were checked.
 - [x] Experiment: try parallel workers for the page rewrites. Done December 22, 2026 with five subagents, not agent teams; result and lessons in docs/swarm-report.md (6723a36).
@@ -78,7 +78,9 @@ For each page: list every factual claim, check whether it matches a checked fact
   - [x] Simulations page and the two reflection pages: approved December 23, 2026 (docs/last-pages-report.md).
 
 ## Phase 4: Ship
-- [ ] ship-check skill: final review before every push
+- [x] ship-check skill: quick review before every push, full review of the whole site. Built and run in full December 23, 2026; results and 10 decisions in docs/ship-check-report.md.
+  - [ ] Lorenzo: open the 27 source links that block automated checks (listed in the report).
+  - [ ] Descriptions, sharing picture and tab icon, if Lorenzo agrees.
 - [ ] Push to GitHub
 
 ## Phase 5: Keep it trustworthy
@@ -91,7 +93,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Research what helps with executive function. The executive function page has no section on it yet, because docs/facts.md has no checked facts for one (Lorenzo, December 23, 2026).
 - [ ] Research how to ask for an ADHD evaluation. The ADHD evaluation page now uses the CDC's advice (A23) and general advice on school evaluations (G14br); find sources that are about ADHD (Lorenzo, December 23, 2026).
 - [ ] Real Voices: decide how stories are collected and how permission is recorded, including a parent's or guardian's for anyone under 18 (December 23, 2026).
-- [ ] Real Voices: get Brooke's and Ezra's approval; build add-voice-story; add their stories
+- [ ] Real Voices: get approval from the two people interviewed; build add-voice-story; add their stories
 - [ ] Class discussion simulation (processing speed, language), with an add-simulation skill
 - [ ] Dysgraphia handwriting simulation
 - [ ] Look for independent research (not advocacy) on whether structured literacy helps all readers.
