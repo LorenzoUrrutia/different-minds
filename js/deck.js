@@ -1,5 +1,7 @@
-// One myth card at a time. An answer turns the card over and moves focus to the
-// result. Previous and Next show another card and announce it.
+// One myth card at a time. An answer turns the card over, says whether it was right,
+// and moves focus to that result. Previous and Next show another card and announce
+// it, with the result if it was already answered. data-answer on the card is the
+// correct answer.
 (function () {
   var cards = [].slice.call(document.querySelectorAll('.deck .flip'));
   var count = document.querySelector('.deck-count'), status = document.querySelector('.deck [role="status"]');
@@ -15,8 +17,12 @@
     var to = at + by;
     if (to < 0 || to >= cards.length) return;
     show(to);
-    var side = cards[at].querySelector('.face:not([hidden])');
-    status.textContent = count.textContent + '. ' + side.querySelector('.statement, .verdict').textContent;
+    var card = cards[at], say = [count.textContent + '.', card.querySelector('.statement').textContent];
+    if (!card.querySelector('.back').hidden) {
+      say[1] += '.';
+      say.push(card.querySelector('.verdict').textContent, card.querySelector('.picked p').textContent);
+    }
+    status.textContent = say.join(' ');
   }
   prev.addEventListener('click', function () { step(-1); });
   next.addEventListener('click', function () { step(1); });
@@ -31,7 +37,10 @@
     var verdict = card.querySelector('.verdict'), picked = card.querySelector('.picked p');
     card.querySelectorAll('[data-choice]').forEach(function (b) {
       b.addEventListener('click', function () {
-        picked.textContent = 'You chose: ' + b.textContent + '.';
+        var right = b.dataset.choice === card.dataset.answer;
+        var answer = card.querySelector('[data-choice="' + card.dataset.answer + '"]').textContent;
+        verdict.textContent = right ? 'Correct!' : 'Incorrect.';
+        picked.textContent = 'You chose: ' + b.textContent + '.' + (right ? '' : ' The correct answer is: ' + answer + '.');
         turn(card, true, function () { verdict.focus(); });
       });
     });
