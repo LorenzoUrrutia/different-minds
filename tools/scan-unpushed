@@ -27,12 +27,14 @@ PATTERNS = {
 }
 # Only whole email addresses can be waved through, never the other kinds.
 ALLOWED_EMAIL = re.compile(r"noreply@anthropic\.com|[\w.+-]+@example\.(?:com|org)")
-# Where each kind of file keeps names, places and notes.
+# Where each kind of file keeps names, places and notes. The kind is read from the
+# file's first bytes, so a renamed file is still scanned the right way.
 JPEG = (b"Exif\0\0", b"<x:xmpmeta", b"http://ns.adobe.com/xap")
 HIDDEN = {
-    ".png": (b"eXIf", b"tEXt", b"iTXt", b"zTXt"), ".jpg": JPEG, ".jpeg": JPEG, ".webp": (b"EXIF", b"XMP "),
-    ".pdf": (b"/Author", b"/Creator", b"/Metadata"), ".mp3": (b"ID3", b"TAG"),
+    b"\x89PNG": (b"eXIf", b"tEXt", b"iTXt", b"zTXt"), b"\xff\xd8\xff": JPEG, b"RIFF": (b"EXIF", b"XMP "),
+    b"%PDF": (b"/Author", b"/Creator", b"/Metadata"), b"ID3": (b"ID3",), b"\xff\xfb": (b"TAG",),
 }
+MEDIA = (".png", ".jpg", ".jpeg", ".webp", ".pdf", ".mp3")
 found = 0
 
 
@@ -74,16 +76,17 @@ for commit in commits:
             path = line[6:]
         elif line.startswith("+"):
             look(f"{commit} {path}", line[1:])
-    for entry in git("show", "--format=", "--numstat", "-z", "--no-renames", commit).split("\0"):
-        added, _, path = entry.strip("\n").split("\t") if entry.count("\t") == 2 else ("", "", "")
-        if added != "-":
+    for entry in git("show", "--format=", "--numstat", "-z", "--no-renames", commit).strip("\n\0").split("\0"):
+        if not entry:
+            continue
+        added, _, path = entry.strip("\n").split("\t", 2)
+        if added != "-" and not path.lower().endswith(MEDIA):
             continue  # text, already read above
         blob = subprocess.run(["git", "show", f"{commit}:{path}"], capture_output=True)
         if blob.returncode:
             continue  # deleted in this commit
-        kind = next((k for k in HIDDEN if path.lower().endswith(k)), None)
-        tags = [t for t in HIDDEN.get(kind, ()) if t in blob.stdout]
-        if tags or not kind:
+        kind = next((k for k in HIDDEN if blob.stdout.startswith(k)), None)
+        if kind is None or any(tag in blob.stdout for tag in HIDDEN[kind]):
             found += 1
             print(f"{'hidden text in' if kind else 'open by hand, can not scan'} {path} ({commit})")
 
