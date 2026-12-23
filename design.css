@@ -130,11 +130,13 @@ main[data-topic] .wrap { container-type: inline-size; }
 .hero--sub { padding: var(--s4) 0; }
 .hero--sub .wrap { container-type: inline-size; }
 /* the cqi limit only acts on enlarged text on a phone: long words shrink to fit instead of splitting */
-.hero--topic.hero--sub h1 { max-width: 24ch; font-size: min(clamp(2.2rem, 4vw + 1rem, 3.5rem), 12cqi); }
+.hero--topic.hero--sub h1 { max-width: 24ch; font-size: min(clamp(2.2rem, 4vw + 1rem, 3.5rem), 14.5cqi); }
 .hero--sub .lede { margin: 0; }
 .hero--sub .back { margin: 0 0 var(--s1); }
 .hero--sub .back a { display: inline-block; min-height: 44px; padding: var(--s1) 0; font-weight: 700; }
 .hero--site { --topic-strong: var(--navy); --topic-on: var(--white); }
+/* so long words under Read more shrink and hyphenate there too, as on topic pages */
+.hero--site ~ .band .wrap { container-type: inline-size; }
 
 /* ---------- Topic tiles: white, topic line on top, three per row on desktop */
 .tiles { list-style: none; margin: var(--s4) 0 0; padding: 0; display: grid; gap: var(--s3);
