@@ -24,7 +24,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - **Where Phase 3 stands (December 22, 2026)**
   - Done and committed: the design, the topic-page skill, and first rebuilds of all six main topic pages (ADHD 5b37310; dysgraphia 5ed0205; speech and language c00e21d; processing speed 1001cbe; dyslexia 206de60; dyscalculia a446dc2). Shared fixes after the review: 9ec5c04, 2e538db, 3eb2b63, 9adcfb8, 7b90b62.
   - Second round, also committed December 22, 2026: changes on the five newer pages (plainer openings, What helps on dyslexia and dyscalculia, figures beside their text, fewer repeated credits, new sources for two dysgraphia cards) and the removal of two unsupported claims from the dyscalculia simulation. See "Update" in docs/swarm-report.md.
-  - Left: the subpages (three ADHD type pages, the three evaluation pages, executive function, dyslexia signs, dyscalculia symptoms), the other learning differences page, the new version of the dyslexia simulation (its text was corrected December 22, 2026), and the home, simulations and reflection pages. Real Voices still has the old design.
+  - Left: the subpages (three ADHD type pages, the three evaluation pages, executive function, dyslexia signs, dyscalculia symptoms), the other learning differences page, the new version of the dyslexia simulation (its text was corrected December 22, 2026), and the simulations and reflection pages. The home page is done (December 22, 2026). Real Voices still has the old design.
   - For later: read source [23] (the 2018 paper on dyscalculia and math anxiety, fact C5) in full through a library. Only its abstract and Crossref record were checked.
 - [x] Experiment: try parallel workers for the page rewrites. Done December 22, 2026 with five subagents, not agent teams; result and lessons in docs/swarm-report.md (6723a36).
   - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
@@ -70,6 +70,8 @@ For each page: list every factual claim, check whether it matches a checked fact
       - a citation in an explanation moves focus to its Read more entry
     - Done December 22, 2026 (7b1b10f): Later rebuilds will break the same myth-fact.spec.js loop (dyslexia, dyscalculia, dysgraphia, speech-language, processing-speed), its dyslexia-only card test, and "every Myth/Fact card is a myth answered from cited facts" in tests/other-learning-differences.spec.js.
 - [ ] Rewrite the home page, simulations page and reflection pages to their decisions (docs/audit-plan.md, "Simulations, reflections and the home page" > Decided, and the batch decisions under Batches). Added December 16, 2026.
+  - [x] Home page: rebuilt in the approved design, reviewed and approved by Lorenzo December 22, 2026 (4eed461).
+  - [ ] Left: the simulations page and the two reflection pages.
 
 ## Phase 4: Ship
 - [ ] ship-check skill: final review before every push
