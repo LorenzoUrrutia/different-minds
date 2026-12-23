@@ -86,6 +86,8 @@ for commit in commits:
         if blob.returncode:
             continue  # deleted in this commit
         kind = next((k for k in HIDDEN if blob.stdout.startswith(k)), None)
+        if kind == b"RIFF" and blob.stdout[8:12] != b"WEBP":
+            kind = None  # a sound or video file, which keeps its notes elsewhere
         if kind is None or any(tag in blob.stdout for tag in HIDDEN[kind]):
             found += 1
             print(f"{'hidden text in' if kind else 'open by hand, can not scan'} {path} ({commit})")
