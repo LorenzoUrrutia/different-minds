@@ -143,6 +143,11 @@ it clear which page is the parent. What doesn't match:
 - Not checked: a real screen reader, or any browser other than Chrome.
 
 ## Decisions for you
+Update, December 23, 2026: Lorenzo approved the ten pages and accepted all 11
+recommendations. They were applied the same day. The seven saved copies in
+decision 10 all opened; they stay on Lorenzo's computer (`docs/sources` isn't in
+Git).
+
 1. **Approve the ten pages?** If yes, commit them with the test, tool and
    `design.css` changes. The updated tests fail on the old hub page.
 2. **Rename the links to match the new titles?** Yes, in the footer of every page
