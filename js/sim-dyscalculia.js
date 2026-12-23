@@ -16,14 +16,10 @@ const intensityMap = {
 
 let simTaskAreaEl;
 let reflectionEl;
-let controlBarEl;
-let simBackBtnEl;
-let simTitleEl;
-let simCardEl;
+let screensEl; // the task and its control bar
 let pauseBtnEl;
 let resetBtnEl;
 let intensitySelectEl;
-let intensityLabelEl;
 let symbolRoundIndex = 1;
 let quantityRoundIndex = 1;
 
@@ -124,35 +120,6 @@ function resetSimulation() {
   symbolRoundIndex = 1;
   quantityRoundIndex = 1;
   paused = false;
-  if (simTaskAreaEl) {
-    simTaskAreaEl.hidden = false;
-  }
-  if (controlBarEl) {
-    controlBarEl.hidden = false;
-    controlBarEl.style.display = '';
-  }
-  if (pauseBtnEl) {
-    pauseBtnEl.hidden = false;
-    pauseBtnEl.style.display = '';
-  }
-  if (resetBtnEl) {
-    resetBtnEl.hidden = false;
-    resetBtnEl.style.display = '';
-  }
-  if (intensityLabelEl) {
-    intensityLabelEl.hidden = false;
-    intensityLabelEl.style.display = '';
-  }
-  if (intensitySelectEl) {
-    intensitySelectEl.hidden = false;
-    intensitySelectEl.style.display = '';
-  }
-  if (simBackBtnEl) {
-    simBackBtnEl.hidden = false;
-  }
-  if (reflectionEl) reflectionEl.hidden = true;
-  if (simTitleEl) simTitleEl.hidden = false;
-  if (simCardEl) simCardEl.hidden = false;
   updatePauseUI();
   renderTask();
   restartAnimationLoop();
@@ -162,6 +129,7 @@ function advanceSymbolRound() {
   if (symbolRoundIndex < totalSymbolRounds) {
     symbolRoundIndex += 1;
     renderSymbolInstabilityTask();
+    focusTask();
     return;
   }
   nextTask();
@@ -174,17 +142,31 @@ function nextTask() {
     return;
   }
   renderTask();
+  focusTask();
 }
 
 function advanceQuantityRound() {
   if (quantityRoundIndex < totalQuantityRounds) {
     quantityRoundIndex += 1;
     renderQuantityMatchingTask();
+    focusTask();
     return;
   }
   nextTask();
 }
 
+// The pressed button is gone after a change, so keyboard focus moves to the new
+// heading. The page scrolls only if that heading is out of view.
+function focusTask() {
+  const heading = simTaskAreaEl.querySelector('h2');
+  heading.focus({ preventScroll: true });
+  const box = heading.getBoundingClientRect();
+  if (box.top < 0 || box.bottom > window.innerHeight) heading.parentElement.scrollIntoView({ block: 'start' });
+}
+
+// The end: every effect stops for good. The simulation stays paused, so closing
+// the pause menu with Resume starts nothing.
+let endedAt = -Infinity;
 function showReflection() {
   if (!simTaskAreaEl || !reflectionEl) return;
 
@@ -194,38 +176,12 @@ function showReflection() {
     animationTimerId = null;
   }
   simTaskAreaEl.innerHTML = '';
-  simTaskAreaEl.hidden = true;
-
-  if (controlBarEl) {
-    controlBarEl.hidden = true;
-    controlBarEl.style.display = 'none';
-  }
-  if (pauseBtnEl) {
-    pauseBtnEl.hidden = true;
-    pauseBtnEl.style.display = 'none';
-  }
-  if (resetBtnEl) {
-    resetBtnEl.hidden = true;
-    resetBtnEl.style.display = 'none';
-  }
-  if (intensityLabelEl) {
-    intensityLabelEl.hidden = true;
-    intensityLabelEl.style.display = 'none';
-  }
-  if (intensitySelectEl) {
-    intensitySelectEl.hidden = true;
-    intensitySelectEl.style.display = 'none';
-  }
-
-  if (simBackBtnEl) {
-    simBackBtnEl.hidden = false;
-  }
-
-  if (reflectionEl) {
-    reflectionEl.hidden = false;
-    if (simTitleEl) simTitleEl.hidden = true;
-    if (simCardEl) simCardEl.hidden = true;
-  }
+  screensEl.hidden = true;
+  reflectionEl.hidden = false;
+  endedAt = performance.now();
+  const heading = document.getElementById('reflection-h');
+  heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: 'start' });
 }
 
 function renderTask() {
@@ -309,20 +265,20 @@ function renderSymbolInstabilityTask() {
   const rightDisplay = toRoman(rightNum);
 
   simTaskAreaEl.innerHTML = `
-    <div class="dyscalc-task-card" data-task="symbol">
-      <h3>Changing Symbols</h3>
+    <div class="dyscalc-task-card sim-task" data-task="symbol">
+      <h2 tabindex="-1">Changing Symbols</h2>
       <p><strong>Round ${symbolRoundIndex} of ${totalSymbolRounds}</strong></p>
-      <p>Read the expression and choose the correct answer.</p>
+      <p>Solve the problem. The math symbol may change for a moment, then change back. Use the original symbol, the one you see most of the time.</p>
       <div class="symbol-expression unstable-expression" aria-live="polite">
         <span>${leftDisplay}</span>
         <span id="operatorEl" class="operator" data-original="${intendedOp}">${intendedOp}</span>
         <span>${rightDisplay}</span>
       </div>
-      <div class="symbol-options">
-        ${answerChoices.map((value) => `<button type="button" class="dyscalc-option-btn" data-answer="${value}">${toRoman(value)}</button>`).join('')}
+      <div class="symbol-options options options--row">
+        ${answerChoices.map((value) => `<button type="button" class="option dyscalc-option-btn" aria-pressed="false" data-answer="${value}">${toRoman(value)}</button>`).join('')}
       </div>
-      <p class="task-feedback" id="taskFeedback">The operator may briefly look different. Choose the correct result for the intended expression.</p>
-      <button type="button" class="cta-button" id="nextTaskBtn" disabled>${symbolRoundIndex < totalSymbolRounds ? 'Next Round' : 'Next Task'}</button>
+      <p class="task-feedback" id="taskFeedback">Pick the right answer.</p>
+      <button type="button" class="btn" id="nextTaskBtn" aria-disabled="true">${symbolRoundIndex < totalSymbolRounds ? 'Next Round' : 'Next Task'}</button>
     </div>
   `;
 
@@ -332,27 +288,45 @@ function renderSymbolInstabilityTask() {
 
   buttons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      buttons.forEach((b) => b.classList.remove('selected'));
-      btn.classList.add('selected');
+      markSelected(buttons, btn);
       const selectedAnswer = Number(btn.dataset.answer);
       const isCorrect = selectedAnswer === correctAnswer;
       if (feedback) {
         feedback.textContent = isCorrect
           ? `Correct. ${leftDisplay} ${intendedOp} ${rightDisplay} = ${toRoman(correctAnswer)}.`
-          : 'Not quite';
+          : 'Not quite. Use the original symbol, the one you see most of the time.';
       }
 
-      if (nextBtn) nextBtn.disabled = !isCorrect;
+      if (nextBtn) setNextEnabled(nextBtn, isCorrect);
     });
   });
 
-  if (nextBtn) nextBtn.addEventListener('click', advanceSymbolRound);
+  if (nextBtn) onNext(nextBtn, advanceSymbolRound);
+}
+
+function markSelected(buttons, chosen) {
+  buttons.forEach((b) => {
+    b.classList.toggle('selected', b === chosen);
+    b.setAttribute('aria-pressed', String(b === chosen));
+  });
+}
+
+// aria-disabled looks disabled and keeps keyboard focus; its clicks are ignored below.
+function setNextEnabled(btn, enabled) {
+  if (enabled) btn.removeAttribute('aria-disabled');
+  else btn.setAttribute('aria-disabled', 'true');
+}
+function onNext(btn, advance) {
+  btn.addEventListener('click', () => {
+    if (!btn.hasAttribute('aria-disabled')) advance();
+  });
 }
 
 function createDotGroup(count) {
   const group = document.createElement('button');
   group.type = 'button';
-  group.className = 'dot-group unstable-dots';
+  group.className = 'option dot-group unstable-dots';
+  group.setAttribute('aria-pressed', 'false');
   group.dataset.count = String(count);
   for (let i = 0; i < count; i += 1) {
     const dot = document.createElement('span');
@@ -388,13 +362,13 @@ function renderQuantityMatchingTask() {
   const greatest = Math.max(...options.map((o) => o.adjusted));
 
   simTaskAreaEl.innerHTML = `
-    <div class="dyscalc-task-card" data-task="quantity">
-      <h3>Quantity Matching</h3>
+    <div class="dyscalc-task-card sim-task" data-task="quantity">
+      <h2 tabindex="-1">Quantity Matching</h2>
       <p><strong>Round ${quantityRoundIndex} of ${totalQuantityRounds}</strong></p>
-      <p>Each option starts with the dots shown, then applies the Roman numeral modifier. Pick the <strong>greatest resulting quantity</strong>.</p>
-      <div class="dot-groups" id="dotGroups"></div>
-      <p class="task-feedback" id="taskFeedback">Choose the option with the highest final total.</p>
-      <button type="button" class="cta-button" id="nextTaskBtn" disabled>${quantityRoundIndex < totalQuantityRounds ? 'Next Round' : 'Finish Simulation'}</button>
+      <p>Count the dots in each box. Then add or subtract the Roman numeral. Pick the box with the highest total.</p>
+      <div class="dot-groups options options--row" id="dotGroups"></div>
+      <p class="task-feedback" id="taskFeedback">Pick a box.</p>
+      <button type="button" class="btn" id="nextTaskBtn" aria-disabled="true">${quantityRoundIndex < totalQuantityRounds ? 'Next Round' : 'Finish Simulation'}</button>
     </div>
   `;
 
@@ -412,6 +386,8 @@ function renderQuantityMatchingTask() {
     const symbol = option.sign > 0 ? '+' : '−';
     modifier.innerHTML = `<span class="modifier-sign">${symbol}</span><span class="modifier-roman">${toRoman(option.magnitude)}</span>`;
     group.appendChild(modifier);
+    // Screen readers can't count the dots, so say the same thing in words: "9 dots, minus IV".
+    group.setAttribute('aria-label', `${option.baseCount} ${option.baseCount === 1 ? 'dot' : 'dots'}, ${option.sign > 0 ? 'plus' : 'minus'} ${toRoman(option.magnitude)}`);
 
     return group;
   });
@@ -420,20 +396,19 @@ function renderQuantityMatchingTask() {
 
   groups.forEach((group) => {
     group.addEventListener('click', () => {
-      groups.forEach((g) => g.classList.remove('selected'));
-      group.classList.add('selected');
+      markSelected(groups, group);
       const selectedTotal = Number(group.dataset.adjusted);
       const isCorrect = selectedTotal === greatest;
       if (feedback) {
         feedback.textContent = isCorrect
-          ? 'Correct. You selected the greatest resulting quantity.'
-          : 'Not quite. Re-check each option after applying its Roman numeral modifier.';
+          ? 'Correct. That box has the highest total.'
+          : 'Not quite. Count the dots in each box again. Then add or subtract the Roman numeral.';
       }
-      if (nextBtn) nextBtn.disabled = !isCorrect;
+      if (nextBtn) setNextEnabled(nextBtn, isCorrect);
     });
   });
 
-  if (nextBtn) nextBtn.addEventListener('click', advanceQuantityRound);
+  if (nextBtn) onNext(nextBtn, advanceQuantityRound);
 }
 
 function applyDistortionEffects() {
@@ -506,7 +481,6 @@ function setupControls() {
   pauseBtnEl = document.getElementById('pauseBtn');
   resetBtnEl = document.getElementById('resetBtn');
   intensitySelectEl = document.getElementById('intensitySelect');
-  intensityLabelEl = controlBarEl ? controlBarEl.querySelector('.dyscalc-intensity-label') : null;
 
   if (pauseBtnEl) {
     pauseBtnEl.addEventListener('click', () => {
@@ -526,21 +500,48 @@ function setupControls() {
   }
 }
 
-// Called by the page once the student presses Start on the warning card.
+// Runs once the student presses Start on the warning card.
 function setup() {
   simTaskAreaEl = document.getElementById('simTaskArea');
   reflectionEl = document.getElementById('reflectionCard');
-  controlBarEl = document.getElementById('dyscalcControlBar');
-  simBackBtnEl = document.getElementById('simBackBtn');
-  simTitleEl = document.getElementById('simTitle');
-  simCardEl = document.querySelector('.dyscalc-sim-card');
-
-  if (reflectionEl) { reflectionEl.hidden = true; }
-
-  if (!simTaskAreaEl) return;
+  screensEl = document.getElementById('screens');
 
   setupControls();
+  screensEl.hidden = false;
   renderTask();
   restartAnimationLoop();
   updatePauseUI();
+
+  // The task goes to the top of the window, so all of it and its controls are in view.
+  const heading = simTaskAreaEl.querySelector('h2');
+  heading.focus({ preventScroll: true });
+  heading.parentElement.scrollIntoView({ block: 'start' });
 }
+
+document.getElementById('againBtn').addEventListener('click', () => window.location.reload());
+
+// The second click of a double-click on Finish Simulation would press whatever
+// link the reflection puts under the pointer. Ignore it.
+document.addEventListener('click', (e) => {
+  if (e.detail > 1 && performance.now() - endedAt < 400) { e.preventDefault(); e.stopPropagation(); }
+}, true);
+
+// Esc first closes the phone menu if it's open there, and pauses only on the next press.
+let escClosedMenu = false;
+document.addEventListener('keydown', (e) => {
+  escClosedMenu = !!e.target.closest('.topnav') && !!document.querySelector('.menu-btn[aria-expanded="true"]');
+}, true);
+
+SimSafety.init({
+  name: 'Dyscalculia',
+  warningPoints: [
+    'Show math problems written in Roman numerals.',
+    'Make the math symbol briefly change to a different one (never more than 3 times a second).',
+    'Make groups of dots drift and spread apart while you count them.',
+  ],
+  start: () => setup(),
+  pause: () => setPaused(true),
+  resume: () => setPaused(false),
+  isPaused: () => paused,
+  onEscape: () => escClosedMenu,
+});
