@@ -4,7 +4,7 @@ December 23, 2026. All seven groups of changes are made and committed. Nothing i
 
 ## Decisions for Lorenzo
 
-1. **"Public schools" isn't in the sources.** You approved saying that public schools evaluate children for free. The fact-checker found that neither source [70] nor [107] says "public". dyslexia.html now says families can get a free evaluation at school [70], and that for a child in private school they should check whether that applies [107]. Recommend keeping this. Using "public" needs a source that says it.
+1. **"Public schools" isn't in the sources.** You approved saying that public schools evaluate children for free. The fact-checker found that neither source [70] nor [107] says "public". dyslexia.html now says families can get a free evaluation at school [70], and that for a child in private school they should check whether that applies [107]. **Decided: keep this wording (Lorenzo, December 23, 2026).** Using "public" would need a source that says it.
 2. **Is the light blue right?** The simulations use the site's navy with one new color, `#E1EBF8`. Recommend yes, after you see it on your own screen.
 3. **Still open from the ship-check report:** the sharing picture and tab icon (2, left for later), whether docs/ stays public (3), saying how long each simulation takes (9), and easier wording on the hardest pages (10).
 
