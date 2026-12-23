@@ -369,10 +369,10 @@ after round 2 and use its suggested credits.
 - Dysgraphia cards 3 and 4 dropped two older supporting sentences when the new sources went in, to stay short.
 - The IDA fact sheet used on dysgraphia card 3 is about dyslexia "and other learning disabilities". The card says so.
 
-### Decisions for you
+### Decisions, settled the same day
 
-1. **Rest of the dyscalculia simulation text.** Unsupported claims remain: "cannot reset and try again with a clear head", anxiety that builds up, "a fear of looking incompetent", and numbers feeling "less consistent". "That kind of constant numerical confusion" also has nothing to refer to now. `simulations.html` line 73 still says "feel slightly unstable" and that many people feel this hesitation every day. Recommendation: rewrite all of it from checked facts.
-2. **DLD caption.** You accepted "about how many have DLD". Keep the added "are estimated to"? Recommendation: yes.
-3. **Fact C3** (how many boys and girls have dyscalculia) credits the German guideline, but the claim is the article authors', the same problem as C2. Recommendation: correct it.
-4. **School changes list on dyslexia** comes from a 2007 source. Recommendation: check it against the International Dyslexia Association's 2020 sheet [118] and switch if it covers the list.
-5. **Source [23]** was checked by its abstract and Crossref record only. Recommendation: open the full article through a library.
+1. **Dyscalculia simulation text:** rewritten from checked facts, with its card on simulations.html. The introduction and the ADHD and dyslexia cards there, the dyslexia simulation's note and its reflection were corrected too.
+2. **DLD caption:** keeps "are estimated to have DLD" (Lorenzo approved).
+3. **Fact C3:** now credits the article's authors.
+4. **School changes list on dyslexia:** stays with the 2007 source [9]. [118] doesn't list help with note-taking.
+5. **Source [23]:** left for later, noted in the roadmap.
