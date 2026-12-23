@@ -66,7 +66,7 @@ const jobs = {
       await p.keyboard.press('Tab');
       const s = await p.evaluate(() => {
         const e = document.activeElement; if (!e || e === document.body) return null;
-        const c = getComputedStyle(e); return { name: e.textContent.trim().slice(0, 40), ok: c.outlineStyle !== 'none' && parseFloat(c.outlineWidth) >= 2 };
+        const c = getComputedStyle(e.closest('.tile') || e); /* a tile draws its link's outline */ return { name: e.textContent.trim().slice(0, 40), ok: c.outlineStyle !== 'none' && parseFloat(c.outlineWidth) >= 2 };
       });
       if (!s) break; stops++; if (!s.ok) bad.push(s.name);
     }
