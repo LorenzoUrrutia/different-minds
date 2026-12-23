@@ -34,9 +34,8 @@ or an unapproved quote does more damage than a missing feature.
   tied to the subject.
 - No photos of real children, no AI-generated photos, nothing from Khan
   Academy or BrainPOP.
-- Rebuilt pages use only design.css and the Design system section of the
-  design-review skill. Pages not rebuilt yet use style.css. Ask before adding
-  anything new.
+- Pages use only design.css and the Design system section of the
+  design-review skill. Ask before adding anything new.
 - Content first: if a card, icon or animation doesn't help someone
   understand, leave it out.
 
@@ -108,7 +107,6 @@ something that didn't write them.
 - docs/facts.md: verified facts and numbered sources
 - docs/roadmap.md: the overall project roadmap; docs/audit-plan.md: the current fact audit
 - js/voices-data.js: Real Voices stories
-- style.css: shared styles and topic colors
-- design.css: styles for rebuilt pages
+- design.css: styles and topic colors for every page
 - tests/: Playwright tests (axe, citations, smoke, layout)
 - screenshots/: screenshots from checks

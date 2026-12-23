@@ -21,7 +21,7 @@ A session that runs this skill on its own does both jobs.
   `screenshots/` and `docs/<topic>-rebuild-report.md`. Put scratch files in a
   temp folder outside the project.
 - Never run a git command that changes anything. Never edit the roadmap, tests,
-  `design.css`, `style.css`, `js/`, other docs or pages, or `design/mockups/`.
+  `design.css`, `js/`, or other docs or pages.
   If the page needs a shared change, describe it in the report and don't work
   around it in the page.
 - Don't run `npm test` or start agents. Check your own page (section 8).
@@ -49,8 +49,8 @@ A session that runs this skill on its own does both jobs.
 - `docs/roadmap.md`: rebuild notes and approved test changes for this topic.
 - The current `<topic>.html`.
 - "Design system" in `.claude/skills/design-review/SKILL.md`.
-- `design/mockups/final-adhd.html` and `final-home.html`. They show the design,
-  not approved wording: facts.md and the "Then" notes win.
+- `adhd.html` and `index.html`. They show the finished design. For wording,
+  facts.md and the "Then" notes win.
 
 ## 2. Page order and content
 1. Hero: topic name, one definition with its source, "On this page"
@@ -66,7 +66,7 @@ A session that runs this skill on its own does both jobs.
 11. Simulation (`sim`)
 12. Read more (`sources`)
 
-- Build the sections the current page has (for ADHD, also the mockup's). Leave
+- Build the sections the current page has. Leave
   out any with no checked facts and report it. If facts.md could support a
   section the page doesn't have, list its fact numbers and ask.
 - If the current page has a section that doesn't fit this order (such as
@@ -78,11 +78,9 @@ A session that runs this skill on its own does both jobs.
   list or columns. If the shared CSS has no spacing there, say so.
 
 ### Page shell
-Start from the header, footer and section markup in `final-adhd.html`, then:
-- Remove the mockup banner, and remove `../../` from links.
-- Load `design.css` instead of `final.css`.
-- Replace the inline scripts with `js/site.js`, `js/menu.js` and, if the page
-  has myth cards, `js/deck.js`, at the end of `<body>`.
+Start from the header, footer and section markup in `adhd.html`, then:
+- Load `design.css`, and `js/site.js`, `js/menu.js` and, if the page has myth
+  cards, `js/deck.js`, at the end of `<body>`.
 - Set `data-topic` on `<main>`, and `<title>` to "<Topic> | Different Minds".
 - The strip of text lines in the hero is ADHD only.
 - Images go in `img/`. If the topic has a simulation and no
@@ -148,12 +146,12 @@ Start from the header, footer and section markup in `final-adhd.html`, then:
 - If a statement is wider or narrower than its facts, keep it, say in the
   explanation exactly who or what the facts are about, and report it with a
   suggested statement.
-- Copy the card markup from `final-adhd.html`.
+- Copy the card markup from `adhd.html`.
 
 ## 6. Drawings
 Original inline SVG in the Design system's line style. Each one shows something
-the text beside it says; if you can't name that sentence, leave it out. ADHD's
-drawings are in `design/mockups/make_final.py`. No people, nothing copied.
+the text beside it says; if you can't name that sentence, leave it out. Copy the line
+style of the drawings in `adhd.html`. No people, nothing copied.
 
 ## 7. Links and ids
 Keep existing section ids, even where they differ from section 2 (for example
@@ -198,7 +196,7 @@ hyphen shows. A heading or card statement that splits a word without one gets
 ## 10. Report
 Write `docs/<topic>-rebuild-report.md`:
 - A table of every sentence on the page, cards and boxes included: the fact
-  numbers behind it and, if it differs from the current page or the mockup,
+  numbers behind it and, if it differs from the current page,
   why.
 - Sections built, left out, or placed outside the page order
 - Each "Then" note: applied, or why not

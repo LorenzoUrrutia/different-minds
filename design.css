@@ -1,4 +1,4 @@
-/* Styles for rebuilt pages. Pages not rebuilt yet use style.css.
+/* Styles for every page.
    A page or element sets its topic once with data-topic, and every color below follows.
    The values are described in the Design system section of the design-review skill. */
 @font-face {

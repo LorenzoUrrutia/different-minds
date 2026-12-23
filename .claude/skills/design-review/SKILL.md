@@ -36,7 +36,7 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - Screenshot each changed page at desktop (1440px) and phone (390px) width and look at the screenshots, not just the code.
 - Go through every item in section 1 and name where it appears, or confirm it does not.
 - For each visible design choice (color, border, shape, layout), say which part of the subject it comes from. If the only reason is "it looks nice", remove it or replace it.
-- Check the system: every color, size and pattern is in the Design system section below (or already in `style.css` on pages not yet moved to it); every illustration matches the one style; spacing comes from the scale. Name anything off-system and fix it, or ask the owner before adding it.
+- Check the system: every color, size and pattern is in the Design system section below; every illustration matches the one style; spacing comes from the scale. Name anything off-system and fix it, or ask the owner before adding it.
 - For each decoration (illustration, tint, callout, motion), name its reason in the subject. If there isn't one, remove it and say what it was.
 - Motion only answers a person's action (flipping a card, opening a section) and is turned off under `prefers-reduced-motion`.
 - Check the copy: sentence case, no "click here", every link names its destination. Don't change facts, citations, simulation or reflection text while doing this; ask the owner instead.
@@ -45,7 +45,7 @@ Run this on every UI change, alongside the `accessibility-review` skill. Fix pro
 - List the tells found and fixed, anything off-system that was fixed, decorations removed for having no reason, and anything that needs the owner's decision.
 
 ## Design system
-Taken from the final mockups (`design/mockups/final.css` and `final-*.html`). Rebuilt pages use `design.css`, and pages not rebuilt yet use `style.css`. The owner picked a color per topic, so that is not a tell here.
+Every page uses `design.css`. The owner picked a color per topic, so that is not a tell here.
 
 ### Colors
 | Variable | Hex | Use |
