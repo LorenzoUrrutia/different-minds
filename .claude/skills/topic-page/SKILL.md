@@ -9,7 +9,7 @@ argument-hint: [one topic, e.g. "adhd"]
 Topic: $ARGUMENTS
 
 One run rebuilds one main page (`<topic>.html`). Subpages (types, evaluation,
-executive function) are not part of it. CLAUDE.md applies to everything here.
+signs, executive function) are separate runs that follow section 11. CLAUDE.md applies to everything here.
 "Ask" means ask Lorenzo, or report to whoever gave you the task and wait.
 
 ## Who does what
@@ -207,3 +207,37 @@ Write `docs/<topic>-rebuild-report.md`:
 - Test changes, shared changes, and ids or links that must change
 - Results of each check, the screenshot names, and what you couldn't verify
 - Decisions Lorenzo needs to make
+
+## 11. Subpages
+A subpage goes with a parent topic page, such as `dyslexia-eval.html` with
+`dyslexia.html`. Sections 1 and 3 to 10 apply, with the file name in place of
+`<topic>`. This section replaces section 2, except "Page shell".
+
+- **Hero:** the parent topic's color, smaller. Page name, one plain sentence,
+  and a clear link back to the parent. No "On this page" and no text strip.
+  ```html
+  <main id="main" data-topic="dyslexia">
+  <section class="hero--topic hero--sub" aria-labelledby="page-h"><div class="wrap">
+  <p class="back"><a href="dyslexia.html#diagnosis">Back to the dyslexia page</a></p>
+  <h1 id="page-h">Dyslexia evaluation</h1>
+  <p class="lede">One plain sentence. [citation]</p>
+  </div></section>
+  ```
+  The link goes to the section of the parent that links here. A page with no
+  topic leaves out `data-topic`, adds `hero--site`, and links to the home page.
+- **Menu:** the parent topic's link has `aria-current="true"`. A page that is
+  itself in the menu keeps `aria-current="page"`.
+- **Sections:** only the ones the page needs, then Read more (`sources`). White
+  and tinted bands alternate, starting with white.
+- **Don't repeat the parent.** Read it first. Go one step deeper or be shorter.
+  A fact the page can't do without may appear on both, in different words and
+  as briefly as possible.
+- **Wording:** every sentence comes from checked facts with a citation, in our
+  own words, never copied from a source.
+- **Siblings:** pages that are a set (the three ADHD types, the three
+  evaluations, the two signs pages) use the same sections in the same order. A
+  section one of them has no facts for is left out there and reported.
+- **Too few facts:** build what the facts support and report what is missing.
+- Facts, sources, drawings, links and checks follow the same rules as topic
+  pages. Myth cards and simulations stay on the parent.
+- Workers with several pages write one report for the group.

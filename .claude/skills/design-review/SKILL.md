@@ -91,6 +91,7 @@ One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round e
 ### Heroes
 - Home hero: navy, white headline, one white button ("Choose a learning difference"), one underlined text link ("Try a simulation"). No picture. Use only on the home page.
 - Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. So does an h2 or a card statement with a long word Chrome can't hyphenate, such as "Developmental" or "dysgraphia". ADHD adds a strip of text lines with highlights (attention).
+- Subpage hero (`hero--topic hero--sub`): the parent topic's strong color, the same shape as the topic hero but smaller. A link back to the parent page, the page name (`clamp(2.2rem, 4vw + 1rem, 3.5rem)`) and one plain sentence. No "On this page" and no picture. `other-learning-differences.html` has no topic, so it adds `hero--site`, which makes the hero navy, and links back to the home page.
 
 ### Topic tiles
 White card with a flat, straight 6px topic bar across the top (square top corners, 10px bottom corners), drawing, topic name in navy, short summary that starts with "Learn" and says only what the page covers. The whole tile is one link. Three per row on desktop, one on phones. No folder tabs. Use to choose a topic. On the home page the tiles come directly under the hero.
@@ -122,7 +123,7 @@ Put the figure in a `.split` with the paragraphs it belongs to: beside them on d
 The last section of a topic page, no sidebar. Numbered sources: number, organization and year, then a link named after the article. A plain list with a thin rule between entries and no boxes, in two columns when there is room and one on phones. Citations in the text link to these entries. The home page does the same under "Sources".
 
 ### Current page in the menu
-The page's own link has `aria-current="page"` and a thick underline. Dysgraphia, speech and language, and slow processing speed have no link of their own, so there "Other differences" has `aria-current="true"` and the same underline.
+The page's own link has `aria-current="page"` and a thick underline. On a subpage, the parent topic's link has `aria-current="true"` and the same underline. Dysgraphia, speech and language, and slow processing speed have no link of their own, so there "Other differences" has `aria-current="true"` and the same underline.
 
 ### Phone menu
 At 40rem and narrower, the navigation links sit behind a soft "Menu" button under the same header. The button has `aria-expanded` and `aria-controls`, and a chevron that points down when closed and up when open. Enter or Space opens it, Tab moves into the links, Escape closes it and returns focus to the button. The links are one per row, at least 44px tall. Without JavaScript the button is hidden and all the links show. Use on every page.
