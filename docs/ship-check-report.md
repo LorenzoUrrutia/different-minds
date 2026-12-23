@@ -102,19 +102,19 @@ Two others open but have changed. Understood's "Understanding ADHD and hyperfocu
 ## Decisions for Lorenzo
 
 1. **Add descriptions and sharing titles to every page?** Decided yes, December 23, 2026. Done, with a test. The home page's title changed too. The wording is in docs/page-descriptions-draft.md.
-2. **Which sharing picture and tab icon?** Recommend simple ones made from the site's own colors and lettering. I would show you two of each first.
-3. **Keep docs/ public?** Recommend publishing only the site's own files. The repository would still be public, so names and private notes should stay out of docs/ either way. Clearing the two names from the history means rewriting it, which I don't recommend for first names alone, unless either person asks.
-4. **Change the "Hear from people with..." links until there are stories?** Recommend "Go to the Real Voices page".
-5. **Small wording changes that touch facts.** Recommend all four:
+2. **Which sharing picture and tab icon?** **Still open, left for later (Lorenzo, December 23, 2026).** Recommend simple ones made from the site's own colors and lettering. I would show you two of each first.
+3. **Keep docs/ public?** **Still open.** Recommend publishing only the site's own files. The repository would still be public, so names and private notes should stay out of docs/ either way. Clearing the two names from the history means rewriting it, which I don't recommend for first names alone, unless either person asks.
+4. **Change the "Hear from people with..." links until there are stories?** **Done December 23, 2026** (docs/walkthrough-changes-report.md). Recommended "Go to the Real Voices page".
+5. **Small wording changes that touch facts.** **Done December 23, 2026** (docs/walkthrough-changes-report.md). All four were approved. The second is worded differently, because neither source says "public": see that report. The four were:
    - dyslexia.html, first myth card: "but these were not shown to cause dyslexia" goes past what was read of the 2026 review. Suggested: "The authors say these may make reading take more visual effort, and that more research is needed."
    - dyslexia.html: say "public schools" evaluate children for free, as the dyscalculia pages do, and add source [107].
    - dyscalculia-eval.html: other tests, such as intelligence tests, "should" be looked at with the math results. The page says they are.
    - dyscalculia.html, second myth card: "specialist help showed benefits in studies" could be "help focused on specific math skills showed benefits in studies". You approved the current wording on December 11, 2026.
-6. **Give the National Institute of Mental Health's view on cognitive tests on the ADHD evaluation page?** The page gives only the American Academy of Pediatrics' view, that such testing doesn't usually make a diagnosis more accurate. The institute says providers usually give tests of skills such as working memory. Recommend yes, after the fact is checked and added. The Gaps note in docs/facts.md that says this was "not found" needs correcting too.
-7. **Set `consent: false` on the four placeholder stories?** They are hidden now, but only because they are marked as placeholders. Recommend yes, so a story can't appear by accident.
-8. **Use the same intensity names in both simulations?** Recommend Mild, Medium, Strong.
-9. **Say how long each simulation takes?** Recommend yes, after timing a few real people.
-10. **Make the hardest pages easier to read?** Recommend starting with speech and language, then dysgraphia, and running the fact-checker on every changed sentence.
+6. **Give the National Institute of Mental Health's view on cognitive tests on the ADHD evaluation page?** **Done December 23, 2026** (docs/walkthrough-changes-report.md). It is fact A69. The page gave only the American Academy of Pediatrics' view, that such testing doesn't usually make a diagnosis more accurate. The institute says providers usually give tests of skills such as working memory. Recommend yes, after the fact is checked and added. The Gaps note in docs/facts.md that says this was "not found" needs correcting too.
+7. **Set `consent: false` on the four placeholder stories?** **Done December 23, 2026** (docs/walkthrough-changes-report.md). They are hidden now, but only because they are marked as placeholders. Recommend yes, so a story can't appear by accident.
+8. **Use the same intensity names in both simulations?** **Done December 23, 2026** (docs/walkthrough-changes-report.md). Recommended Mild, Medium, Strong.
+9. **Say how long each simulation takes?** **Still open.** Recommend yes, after timing a few real people.
+10. **Make the hardest pages easier to read?** **Still open.** Recommend starting with speech and language, then dysgraphia, and running the fact-checker on every changed sentence.
 
 ## Cleanup
 

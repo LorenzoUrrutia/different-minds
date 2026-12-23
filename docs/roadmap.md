@@ -81,7 +81,11 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [x] ship-check skill: quick review before every push, full review of the whole site. Built and run in full December 23, 2026; results and 10 decisions in docs/ship-check-report.md.
   - [ ] Lorenzo: open the 27 source links that block automated checks (listed in the report).
   - [x] Descriptions and sharing titles on every page (December 23, 2026).
-  - [ ] Sharing picture and tab icon, if Lorenzo agrees.
+  - [ ] Sharing picture and tab icon, if Lorenzo agrees. Left for later (Lorenzo, December 23, 2026).
+  - [ ] Still open from the ship-check report: whether docs/ stays public (3), saying how long each simulation takes (9), and easier wording on the hardest pages (10).
+- [x] Changes from Lorenzo's own walkthrough (December 23, 2026; docs/walkthrough-changes-report.md): simulation cards without pictures, clearer myth card results, blue simulations that open at the top of the page, one full reflection in each simulation (dyscalculia has its own now), and ship-check decisions 4 to 8.
+  - [ ] Lorenzo: check the changes and the decisions in that report before the push.
+  - [ ] Later: find a better back button.
 - [ ] Push to GitHub
 
 ## Phase 5: Keep it trustworthy
@@ -98,4 +102,4 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Class discussion simulation (processing speed, language), with an add-simulation skill
 - [ ] Dysgraphia handwriting simulation
 - [ ] Look for independent research (not advocacy) on whether structured literacy helps all readers.
-- [ ] Older simulation improvements: shared baseline and results flow, ADHD answer checking, dyscalculia everyday tasks and reflection page, consistent intensity names, redesigned reflections
+- [ ] Older simulation improvements: shared baseline and results flow, ADHD answer checking, dyscalculia everyday tasks (the dyscalculia reflection, consistent intensity names and redesigned reflections are done, December 23, 2026)

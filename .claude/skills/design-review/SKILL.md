@@ -75,6 +75,7 @@ Each topic sets four variables once with `data-topic` on `<main>` or on the elem
 - Never use the mustard or pink strong shade for text or icons on white, or behind white text.
 - Use these exact hexes. Don't brighten them or swap in other shades. If a pair fails contrast, tell the owner instead of changing it.
 - Always show the topic's name next to its color.
+- The three simulation pages use no topic color. `data-topic="simulation"` gives them navy (`--navy`) as strong and dark, white text on it, and a light blue tint, `#E1EBF8`. Their cards on other pages keep the topic color.
 
 ### Font, type and spacing
 - Atkinson Hyperlegible Next (`fonts/`, self-hosted, variable 200 to 800).
@@ -84,7 +85,7 @@ Each topic sets four variables once with `data-topic` on `<main>` or on the elem
 
 ### Drawings
 One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round ends, filled shapes in the dark shade, light fill of 35% strong. Drawings are decorative (`aria-hidden`), and the words beside them say everything. No people, no clip-art brains, no icons in circles.
-- Tiles and simulation cards: lines of text, ten-frame and number line, handwriting on ruled lines, a speech bubble, dots that arrive one by one.
+- Tiles: lines of text, ten-frame and number line, handwriting on ruled lines, a speech bubble, dots that arrive one by one.
 - ADHD types: a checklist with the last task unfinished (inattentive), one speech bubble on top of another (hyperactive-impulsive, interrupting), half of each at the same size (combined).
 - ADHD causes: many small marks on a strand of DNA (genes), two matching winding paths, one above the other, with the marker further along on the top one (brain development: the same path at a different rate, never a chart), different shapes joined by dashed lines to one point (other possible risks).
 
@@ -108,7 +109,7 @@ At least 44px tall, 6px corners, bold.
 A tinted box (white inside a tinted section) with an h3, one checked sentence and its citation, plus squares that show the ratio in the dark shade. The number itself ("1 in 9", "Nearly one-third") is large, in the dark shade, on its own line inside the sentence. On desktop the box sits to the right of the section text; on phones it goes below. Use for one number a reader should remember, at most once per section. Skip it if there is no number.
 
 ### Myth or fact card
-One card filled with the strong color, the full content width, like the simulation box. "Card 1 of 5" above, the statement very large and bold (`clamp(2rem, 4vw + 0.5rem, 3.5rem)`), `--s4` padding, three white buttons (Myth, Fact, It's complicated), "Previous card" and "Next card" below. Every card and both sides hold one height, set by the longest explanation, so the page never jumps. An answer flips the card to the explanation and moves focus to the verdict; the card position is announced. No flip under `prefers-reduced-motion`. Use on topic pages for common beliefs that have checked answers.
+One card filled with the strong color, the full content width, like the simulation box. "Card 1 of 5" above, the statement very large and bold (`clamp(2rem, 4vw + 0.5rem, 3.5rem)`), `--s4` padding, three white buttons (Myth, Fact, It's complicated), "Previous card" and "Next card" below. Every card and both sides hold one height, set by the longest explanation, so the page never jumps. An answer flips the card to the explanation and moves focus to the verdict; the card position is announced. The back says "Correct!" or "Incorrect.", then "You chose: Fact.", and after a wrong answer "The correct answer is: Myth." It is always in words, never color alone. `data-answer` on each `.flip` holds the correct answer. Previous and Next announce the result again on an answered card. No flip under `prefers-reduced-motion`. Use on topic pages for common beliefs that have checked answers.
 
 ### 100 squares
 Ten by ten squares standing for 100 children, the number that have the difference filled with the dark shade, the rest outlined. `figure.hundreds` holds `.hundreds-row`, then a `figcaption` with the citation. Each `.hundreds-item` has a `.hundred` grid (`role="img"` and an `aria-label` that says the count and the age group) and a bold label with the exact percentage. Round to the nearest whole child and say so in the caption. Use it for a checked percentage, or for two that need comparing. A "1 in 9" number uses Did you know? instead. At most one figure per page.
@@ -119,13 +120,19 @@ Put the figure in a `.split` with the paragraphs it belongs to: beside them on d
 - `ul.list`: plain bullets in the dark shade, `--s1` between items. Use for signs and for what helps, when each item is a short phrase or one sentence.
 - `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above.
 
+### Every simulation
+- Every new screen, round, question, Reset and the reflection opens at the very top of the page, with the menu and title in view. `SimSafety.newScreen` does this and moves focus to the new heading without scrolling. Never scroll to the task.
+- While a task runs, `main.is-running` makes the hero a slim strip (back link and name) so the task is near the top. It is full size again for the reflection.
+- One reflection, in `#reflection` on the same page, with the sections: what the simulation did, what it points to, something to imagine, what it can't show, where to go next, Read more. `sim-x.html#reflection` opens it without starting the simulation, and it can be read without JavaScript. The old reflection pages only redirect there.
+- Opening or closing a dialog never moves the page.
+
 ### Dyslexia simulation
 Used on `sim-dyslexia.html`: the subpage hero, then one screen at a time.
 - Symbols (`.sym`): the site's line style on a 24 by 24 grid, one per sound, sized in em so they grow with the text. They must not look like letters, copy a real writing system, or mirror or rotate each other.
 - Key (`.key`): a tinted box with each symbol, its sound and an example word. It sits right above the story, three across on phones so the key and story fit on one screen. It never sticks or covers the story.
 - Coded word (`.coded`): symbols in the dark shade, always on one line. Screen readers get the separate sounds, never the word.
 - Story (`.story`): 1.35rem with extra line height. Questions (`.question`): a fieldset with 44px radio rows, and errors in bold words, not color.
-- Under each screen (`.sim-bar`): soft "Pause or leave" and "Skip to the reflection" buttons.
+- Control bar (`.sim-bar sim-bar--stay`): soft "Pause or leave" and "Skip to the reflection" buttons, in view at the bottom of the window. The start card has no skip button.
 - Results (`.result-col`): the two stories side by side on desktop, stacked on phones, each with a rule in the dark shade. Times and answers in words, no score.
 - Start card and pause menu (`.sim-safety-*`): a white card on solid navy, so a pause covers the story.
 
@@ -133,7 +140,7 @@ Used on `sim-dyslexia.html`: the subpage hero, then one screen at a time.
 Used on `sim-adhd.html` and `sim-dyscalculia.html`: the subpage hero, then the same start card, pause menu, `.screen` and `.sim-bar` as the dyslexia simulation. A new look must never change the tasks, timing, movement, sound or flash limits.
 - Task (`.sim-task`): one tinted box, full content width, that holds the question and its answers.
 - Answers (`.options` with `.option` buttons): white, 6px corners, one per row, or side by side with `.options--row`. A selected answer has a thick inner border in the dark shade.
-- Control bar (`.sim-bar sim-bar--stay`): soft buttons and the Intensity menu. It stays at the bottom of the window, so sound and effects can always be stopped. On a short screen, or a phone with enlarged text, it sits below the task instead.
+- Control bar (`.sim-bar sim-bar--stay`): soft buttons and the Intensity menu (Mild, Medium, Strong). It stays at the bottom of the window, so sound and effects can always be stopped. On a short screen, or a phone with enlarged text, it sits below the task instead.
 - Question count (`.question-count`): "Question 1 of 4" in bold above the problem, inside the text that gets focus so screen readers read it.
 - Headings that only a script focuses (`h2[tabindex="-1"]`) show no outline, in all three simulations. Neither does the ADHD problem text (`.question-text`), except its brief highlight after an interruption. Everything a person can use keeps its outline.
 - ADHD notifications (`.toast`): bright, mixed colors on purpose, because they stand for apps competing for attention. This is the only place colors outside the system are used. Text on them is ink.
@@ -141,7 +148,7 @@ Used on `sim-adhd.html` and `sim-dyscalculia.html`: the subpage hero, then the s
 - Dyscalculia: the problem (`.symbol-expression`) and the dots are in the dark shade.
 
 ### Simulation cards
-`.sim-feature`: a tinted box in the topic color with the simulation's name, what happens in it, a navy button and a picture of it. On `simulations.html` a text link to the topic page sits beside the button (`.sim-links`).
+`.sim-feature`: a tinted box in the topic color with the simulation's name, what happens in it and a navy button (`.sim-links`), at the right on desktop and below on phones. No picture or icon. On `simulations.html` a text link to the topic page sits under the button.
 
 ### Real Voices
 - Filters (`.voices-filter`): soft buttons; the chosen one is navy and has `aria-pressed="true"`. Hidden until there is a story to filter.
