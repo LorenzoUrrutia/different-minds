@@ -1,114 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Home | Different Minds</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Different Minds</title>
+<link rel="stylesheet" href="design.css">
 </head>
-<body class="dark-site body-type">
-  <header class="topbar">
-    <div class="container">
-      <nav class="topnav">
-        <a href="index.html" class="active">About</a>
-        <a href="adhd.html">ADHD</a>
-        <a href="dyslexia.html">Dyslexia</a>
-        <a href="dyscalculia.html">Dyscalculia</a>
-        <a href="other-learning-differences.html">Other Differences</a>
-        <a href="simulations.html">Simulations</a>
-        <a href="real-voices.html">Real Voices</a>
-      </nav>
-    </div>
-  </header>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-head"><nav class="topnav" aria-label="Main"><a class="brand" href="index.html">Different Minds</a><button type="button" class="btn btn--soft menu-btn" aria-expanded="false" aria-controls="menu" hidden>Menu</button><div class="nav-links" id="menu"><a href="index.html" aria-current="page">About</a><a href="adhd.html">ADHD</a><a href="dyslexia.html">Dyslexia</a><a href="dyscalculia.html">Dyscalculia</a><a href="other-learning-differences.html">Other differences</a><a href="simulations.html">Simulations</a><a href="real-voices.html">Real Voices</a></div></nav></header>
+<main id="main">
+<section class="hero--home" aria-labelledby="home-h"><div class="wrap">
+<h1 id="home-h">Understanding learning differences</h1>
+<p class="lede">Learn about six learning differences, and try simulations of three of them.</p>
+<div class="hero-actions"><a class="btn btn--white" href="#topics">Choose a learning difference</a><a href="#sims">Try a simulation</a></div>
+</div></section>
 
-  <section class="about-hero">
-    <div class="about-hero-inner">
-      <p class="about-hero-eyebrow">Capstone Project</p>
-      <h1 class="about-hero-title">Understanding Learning Differences</h1>
-      <p class="about-hero-sub">An interactive guide to ADHD, Dyslexia, and Dyscalculia, built to build empathy.</p>
-    </div>
-    <div class="about-hero-stripe">
-      <span class="stripe-adhd"></span>
-      <span class="stripe-dyslexia"></span>
-      <span class="stripe-dyscalculia"></span>
-    </div>
-  </section>
+<section class="band band--navy-tint" id="topics" aria-labelledby="topics-h"><div class="wrap">
+<h2 id="topics-h">Choose a learning difference</h2>
+<ul class="tiles">
+<li class="tile" data-topic="adhd"><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><rect x="4" y="33" width="72" height="16" rx="3" style="fill:var(--spot-fill)"/><rect x="8" y="16" width="22" height="5" rx="2.5" fill="currentColor"/><rect x="35" y="16" width="35" height="5" rx="2.5" fill="currentColor"/><rect x="8" y="38" width="16" height="5" rx="2.5" fill="currentColor"/><rect x="29" y="38" width="33" height="5" rx="2.5" fill="currentColor"/><rect x="8" y="60" width="36" height="5" rx="2.5" fill="currentColor"/><rect x="49" y="60" width="15" height="5" rx="2.5" fill="currentColor"/></svg><h3><a href="adhd.html">ADHD</a></h3><p>Learn what ADHD is, what its three types are, how it is diagnosed, and what helps.</p></li>
+<li class="tile" data-topic="dyslexia"><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><rect x="6" y="18" width="20" height="5" rx="2.5" fill="currentColor"/><rect x="31" y="18" width="43" height="5" rx="2.5" fill="currentColor"/><rect x="6" y="40" width="24" height="5" rx="2.5" fill="currentColor"/><rect x="36" y="40" width="16" height="5" rx="2.5" fill="currentColor"/><rect x="57" y="40" width="17" height="5" rx="2.5" fill="currentColor"/><path d="M7 56 q7 9 14 0 M23 56 q4 6 7 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 56 q7 9 14 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 56 q8 9 16 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="66" width="40" height="7" rx="3.5" style="fill:var(--spot-fill)"/></svg><h3><a href="dyslexia.html">Dyslexia</a></h3><p>Learn what dyslexia is, what signs to look for in children and adults, how it is diagnosed, and what helps.</p></li>
+<li class="tile" data-topic="dyscalculia"><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><rect x="4" y="20" width="72" height="34" rx="3" style="fill:var(--spot-fill)"/><path d="M4 37 H76 M18.4 20 V54 M32.8 20 V54 M47.2 20 V54 M61.6 20 V54" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="20" width="72" height="34" rx="3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11.2" cy="28.5" r="5" fill="currentColor"/><circle cx="25.6" cy="28.5" r="5" fill="currentColor"/><circle cx="40.0" cy="28.5" r="5" fill="currentColor"/><circle cx="54.400000000000006" cy="28.5" r="5" fill="currentColor"/><circle cx="68.8" cy="28.5" r="5" fill="currentColor"/><circle cx="11.2" cy="45.5" r="5" fill="currentColor"/><circle cx="25.6" cy="45.5" r="5" fill="currentColor"/><path d="M6 66 H74" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 62 V70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 62 V70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 62 V70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M57 62 V70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 62 V70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3><a href="dyscalculia.html">Dyscalculia</a></h3><p>Learn what dyscalculia is, what signs to look for, how it is diagnosed, and what helps.</p></li>
+<li class="tile" data-topic="dysgraphia"><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path d="M2 26 H78 M2 50 H78" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/><rect x="2" y="56" width="76" height="14" rx="3" style="fill:var(--spot-fill)"/><path d="M6 48 c6 -24 16 -24 13 -6 c-2 14 9 14 13 -2 c4 -16 13 -11 12 1 c-1 12 10 12 15 -5 c3 -10 9 -8 11 2" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 63 H44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3><a href="dysgraphia.html">Dysgraphia</a></h3><p>Learn what dysgraphia is, how to spot it, why it gets missed, and what helps at school.</p></li>
+<li class="tile" data-topic="speech-language"><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path d="M6 14 H46 Q54 14 54 22 V40 Q54 48 46 48 H24 L14 58 L16 48 H14 Q6 48 6 40 V22 Q6 14 14 14 Z" style="fill:var(--spot-fill)"/><rect x="13" y="24" width="27" height="4" rx="2.5" fill="currentColor"/><rect x="13" y="34" width="17" height="4" rx="2.5" fill="currentColor"/><path d="M60 24 q6 8 0 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 18 q10 14 0 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 12 q13 20 0 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3><a href="speech-language.html">Speech and language disorders</a></h3><p>Learn the difference between speech and language, what developmental language disorder is, and how students can get support.</p></li>
+<li class="tile" data-topic="processing-speed"><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path d="M8 66 C 20 20, 50 70, 72 18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5" opacity="0.7"/><circle cx="8" cy="66" r="2.5" fill="currentColor"/><circle cx="20" cy="46" r="3.5" fill="currentColor"/><circle cx="36" cy="44" r="4.5" fill="currentColor"/><circle cx="52" cy="46" r="5.5" fill="currentColor"/><circle cx="70" cy="22" r="9" style="fill:var(--spot-fill)"/><circle cx="70" cy="22" r="4" fill="currentColor"/></svg><h3><a href="processing-speed.html">Slow processing speed</a></h3><p>Learn what slow processing speed is, how it shows up, and what helps.</p></li>
+</ul>
+</div></section>
 
-  <main class="about-body">
+<section class="band" id="about" aria-labelledby="about-h"><div class="wrap">
+<h2 id="about-h">About this project</h2>
+<p>Different Minds aims to build empathy and understanding around learning differences. It is for teachers, parents and classmates.</p>
+<p>You can read about each topic, test yourself with myth or fact cards, and try short simulations of ADHD, dyslexia and dyscalculia.</p>
+</div></section>
 
-    <section class="about-section">
-      <h2 class="about-heading">About This Project</h2>
-      <p>This website aims to build empathy and understanding around learning differences, including ADHD, dyslexia and dyscalculia.</p>
-      <p>It has information pages and short simulations that make reading, math or paying attention harder on purpose. The simulations are approximations, not the real experience of any one person.</p>
-    </section>
+<section class="band band--navy-tint" id="why" aria-labelledby="why-h"><div class="wrap">
+<h2 id="why-h">Why this matters</h2>
+<div class="two-col">
+<div><h3>Myths about ADHD and dyslexia</h3>
+<p>Some common ideas about learning differences are wrong. The website Understood says laziness and lack of motivation aren't the problem in ADHD, and that kids and adults with ADHD often try as hard as they can to pay attention. <a class="cite" href="#source-58" aria-label="Source 58">[58]</a></p>
+<p>Understood also names a common myth about dyslexia: that the main sign is reading and writing letters backwards. Only some kids with dyslexia write letters backwards, so it isn't necessarily a sign of dyslexia. <a class="cite" href="#source-82" aria-label="Source 82">[82]</a> The International Dyslexia Association calls it a myth that people with dyslexia "read backwards." <a class="cite" href="#source-9" aria-label="Source 9">[9]</a></p></div>
+<div><h3>What the numbers say</h3>
+<p>In the 2022–23 school year, about 2.4 million children and young people aged 3–21 in the U.S. (the 50 states and DC) were served under the federal special education law, IDEA, for a specific learning disability. <a class="cite" href="#source-111" aria-label="Source 111">[111]</a> That number covers one category in the law, not everyone with a learning difference.</p>
+<p>The National Institute of Child Health and Human Development says it is hard to estimate how many people might have learning disabilities, because there are many different types and some people may have more than one. <a class="cite" href="#source-112" aria-label="Source 112">[112]</a></p>
+<p class="note">This site isn't legal advice. Families can check with their school or a disability rights organization.</p></div>
+</div></div></section>
 
-    <section class="about-section">
-      <h2 class="about-heading">Why This Matters</h2>
-      <p>Some common ideas about learning differences are wrong. The website Understood says laziness and lack of motivation aren't the problem in ADHD, and that kids and adults with ADHD often try as hard as they can to pay attention. It also names a common myth about dyslexia: that the main sign is reading and writing letters backwards. See the sources on <a href="adhd.html#source-58">the ADHD page</a> and <a href="dyslexia.html#source-82">the dyslexia page</a>.</p>
-      <p>This project was built to help people understand. You can read about each topic, test yourself with myth or fact cards, and try the simulations.</p>
-    </section>
+<section class="band" id="sims" aria-labelledby="sims-h"><div class="wrap">
+<h2 id="sims-h">Try a simulation</h2>
+<p>These short activities make reading, math or paying attention harder on purpose. They are approximations, not the real experience of any one person.</p>
+<div class="sim-feature" data-topic="adhd">
+<div><h3>ADHD simulation</h3>
+<p>Answer long word problems while classroom noise plays, notifications pop up, the screen shakes a little, and messages interrupt you. You can mute the sound and change the intensity.</p>
+<a class="btn" href="sim-adhd.html">Open the ADHD simulation</a></div>
+<img src="img/sim-adhd.png" width="1920" height="1520" alt="The ADHD simulation: a long word problem with four answer choices. Two notifications have popped up, about a new assignment and a yearbook deadline, and one covers part of the problem.">
+</div>
+<div class="sim-feature" data-topic="dyslexia">
+<div><svg class="spot" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><rect x="6" y="18" width="20" height="5" rx="2.5" fill="currentColor"/><rect x="31" y="18" width="43" height="5" rx="2.5" fill="currentColor"/><rect x="6" y="40" width="24" height="5" rx="2.5" fill="currentColor"/><rect x="36" y="40" width="16" height="5" rx="2.5" fill="currentColor"/><rect x="57" y="40" width="17" height="5" rx="2.5" fill="currentColor"/><path d="M7 56 q7 9 14 0 M23 56 q4 6 7 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 56 q7 9 14 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 56 q8 9 16 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="66" width="40" height="7" rx="3.5" style="fill:var(--spot-fill)"/></svg><h3>Dyslexia simulation</h3>
+<p>Read a short passage from a book while the letters wobble. On the Strong setting, some letters are also swapped, like b and d. You can choose the book and the intensity.</p>
+<p>The moving and swapped letters are effects we added. They aren't meant to show what people with dyslexia see. Understood says dyslexia is a problem with language, not with vision. <a class="cite" href="#source-83" aria-label="Source 83">[83]</a> We're building a new version.</p>
+<a class="btn" href="sim-dyslexia.html">Open the dyslexia simulation</a></div>
+</div>
+<div class="sim-feature" data-topic="dyscalculia">
+<div><h3>Dyscalculia simulation</h3>
+<p>Solve short math problems written in Roman numerals while the math symbol briefly changes to a different one. Then count groups of dots, add or subtract a Roman numeral, and pick the highest total while the dots drift. You can change the intensity.</p>
+<a class="btn" href="sim-dyscalculia.html">Open the dyscalculia simulation</a></div>
+<img src="img/sim-dyscalculia.png" width="1920" height="1520" alt="The dyscalculia simulation: three groups of dots, each with a Roman numeral to subtract, and the instruction to choose the highest final total.">
+</div>
+</div></section>
 
-    <section class="about-section about-topics-section">
-      <h2 class="about-heading">What You'll Find Here</h2>
-
-      <div class="about-topic-row">
-        <a href="adhd.html" class="about-topic-card" style="background: var(--color-adhd);">
-          <span class="topic-card-name">ADHD</span>
-          <span class="topic-card-cta">Learn about ADHD</span>
-        </a>
-        <p class="about-topic-text">Learn what ADHD is, explore its three types, and understand how it affects attention, impulse control, and daily life.</p>
-      </div>
-
-      <div class="about-topic-row about-topic-row--flip">
-        <p class="about-topic-text">Explore the spectrum of dyslexia, its neurological roots, and the real challenges it presents for reading and language.</p>
-        <a href="dyslexia.html" class="about-topic-card" style="background: var(--color-dyslexia);">
-          <span class="topic-card-name">Dyslexia</span>
-          <span class="topic-card-cta">Learn about dyslexia</span>
-        </a>
-      </div>
-
-      <div class="about-topic-row">
-        <a href="dyscalculia.html" class="about-topic-card" style="background: var(--color-dyscalculia);">
-          <span class="topic-card-name">Dyscalculia</span>
-          <span class="topic-card-cta">Learn about dyscalculia</span>
-        </a>
-        <p class="about-topic-text">Discover how dyscalculia affects number sense, math reasoning, and everyday tasks that most people take for granted.</p>
-      </div>
-
-      <div class="about-topic-row about-topic-row--flip">
-        <p class="about-topic-text">Learn what dysgraphia is, how to spot it, and what helps in class and at home.</p>
-        <a href="dysgraphia.html" class="about-topic-card" style="background: var(--color-dysgraphia);">
-          <span class="topic-card-name">Dysgraphia</span>
-          <span class="topic-card-cta">Learn about dysgraphia</span>
-        </a>
-      </div>
-
-      <div class="about-topic-row">
-        <a href="speech-language.html" class="about-topic-card" style="background: var(--color-speech-language);">
-          <span class="topic-card-name">Speech and Language Disorders</span>
-          <span class="topic-card-cta">Learn about speech and language disorders</span>
-        </a>
-        <p class="about-topic-text">Learn the difference between speech and language, and what developmental language disorder looks like in school.</p>
-      </div>
-
-      <div class="about-topic-row about-topic-row--flip">
-        <p class="about-topic-text">Learn what slow processing speed is, how it shows up, and what helps.</p>
-        <a href="processing-speed.html" class="about-topic-card" style="background: var(--color-processing-speed);">
-          <span class="topic-card-name">Slow Processing Speed</span>
-          <span class="topic-card-cta">Learn about slow processing speed</span>
-        </a>
-      </div>
-
-      <div class="about-topic-row">
-        <a href="simulations.html" class="about-topic-card" style="background: #1C1714;">
-          <span class="topic-card-name">Simulations</span>
-          <span class="topic-card-cta">Try the simulations</span>
-        </a>
-        <p class="about-topic-text">Try short activities that make reading, math or paying attention harder on purpose. They are approximations, not the real experience of any one person.</p>
-      </div>
-    </section>
-    
-  </main>
-  <script src="js/site.js"></script>
+<section class="band band--navy-tint" id="sources" aria-labelledby="sources-h"><div class="wrap">
+<h2 id="sources-h">Sources</h2>
+<p>The sources behind the numbers and claims on this page.</p>
+<ul class="reads sources-list">
+<li class="read" id="source-9"><p class="who"><span class="num">[9]</span> International Dyslexia Association (on Reading Rockets), 2007</p><p><a href="https://www.readingrockets.org/topics/dyslexia/articles/dyslexia-basics">Dyslexia basics</a></p></li>
+<li class="read" id="source-58"><p class="who"><span class="num">[58]</span> Understood, 2019</p><p><a href="https://www.understood.org/en/articles/common-myths-about-adhd">8 common myths about ADHD</a></p></li>
+<li class="read" id="source-82"><p class="who"><span class="num">[82]</span> Understood, 2019</p><p><a href="https://www.understood.org/en/articles/common-myths-about-dyslexia-reading-issues">7 common myths about dyslexia</a></p></li>
+<li class="read" id="source-83"><p class="who"><span class="num">[83]</span> Understood, 2019</p><p><a href="https://www.understood.org/en/articles/vision-therapy-and-dyslexia-what-you-need-to-know">Vision therapy and dyslexia: what you need to know</a></p></li>
+<li class="read" id="source-111"><p class="who"><span class="num">[111]</span> National Center for Education Statistics, 2023</p><p><a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_204.30.asp">Digest of Education Statistics 2023, table 204.30: children 3 to 21 years old served under Individuals with Disabilities Education Act (IDEA), Part B, by type of disability: selected school years, 1976-77 through 2022-23</a></p></li>
+<li class="read" id="source-112"><p class="who"><span class="num">[112]</span> National Institute of Child Health and Human Development, reviewed 2018</p><p><a href="https://www.nichd.nih.gov/health/topics/learning/conditioninfo">About learning disabilities</a></p></li>
+</ul>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap"><nav aria-label="Every page on this site" class="foot-grid"><div><h2>Learning differences</h2><h3>ADHD</h3><ul><li><a href="adhd.html">ADHD overview</a></li><li><a href="adhd-inattentive.html">Predominantly inattentive type</a></li><li><a href="adhd-hyperactive-impulsive.html">Predominantly hyperactive-impulsive type</a></li><li><a href="adhd-combined.html">Combined type</a></li><li><a href="adhd-eval.html">ADHD evaluation</a></li></ul><h3>Dyslexia</h3><ul><li><a href="dyslexia.html">Dyslexia overview</a></li><li><a href="dyslexia-spectrum.html">Dyslexia: signs and symptoms</a></li><li><a href="dyslexia-eval.html">Dyslexia evaluation</a></li></ul><h3>Dyscalculia</h3><ul><li><a href="dyscalculia.html">Dyscalculia overview</a></li><li><a href="dyscalculia-symptoms.html">Dyscalculia symptoms</a></li><li><a href="dyscalculia-eval.html">Dyscalculia evaluation</a></li></ul></div><div><h2>More learning differences</h2><ul><li><a href="other-learning-differences.html">Other learning differences</a></li><li><a href="dysgraphia.html">Dysgraphia</a></li><li><a href="speech-language.html">Speech and language disorders</a></li><li><a href="processing-speed.html">Slow processing speed</a></li></ul><h3>Related skills</h3><ul><li><a href="executive-function.html">Executive function</a></li></ul></div><div><h2>Simulations</h2><ul><li><a href="simulations.html">All simulations</a></li><li><a href="sim-adhd.html">ADHD simulation</a></li><li><a href="sim-dyslexia.html">Dyslexia simulation</a></li><li><a href="sim-dyscalculia.html">Dyscalculia simulation</a></li></ul><h3>After a simulation</h3><ul><li><a href="reflection-adhd.html">ADHD reflection</a></li><li><a href="reflection-dyslexia.html">Dyslexia reflection</a></li></ul></div><div><h2>About the site</h2><ul><li><a href="index.html">About this project</a></li><li><a href="real-voices.html">Real Voices</a></li></ul></div></nav><p class="foot-note">Different Minds is a student capstone project. Simulations are approximations, not a diagnosis or the real experience.</p></div></footer>
+<script src="js/site.js"></script>
+<script src="js/menu.js"></script>
 </body>
 </html>

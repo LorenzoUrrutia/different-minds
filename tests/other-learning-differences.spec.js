@@ -56,16 +56,29 @@ test('the DLD pictures match the ASHA figures and have text alternatives', async
 
 test('the home page links to every topic with descriptive link text', async ({ page }) => {
   await page.goto('/index.html');
-  const cards = [
-    ['adhd.html', 'Learn about ADHD'],
-    ['dyslexia.html', 'Learn about dyslexia'],
-    ['dyscalculia.html', 'Learn about dyscalculia'],
-    ...topics,
-    ['simulations.html', 'Try the simulations'],
+  const main = page.locator('main');
+  // Each topic tile is one link, named after its topic.
+  const tiles = [
+    ['adhd.html', 'ADHD'],
+    ['dyslexia.html', 'Dyslexia'],
+    ['dyscalculia.html', 'Dyscalculia'],
+    ['dysgraphia.html', 'Dysgraphia'],
+    ['speech-language.html', 'Speech and language disorders'],
+    ['processing-speed.html', 'Slow processing speed'],
   ];
-  for (const [file, name] of cards) {
-    await expect(page.locator(`.about-topic-card[href="${file}"]`)).toContainText(name);
+  await expect(main.locator('.tile a')).toHaveCount(tiles.length);
+  for (const [file, name] of tiles) {
+    await expect(main.locator('.tile').getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
   }
+  const sims = [
+    ['sim-adhd.html', 'Open the ADHD simulation'],
+    ['sim-dyslexia.html', 'Open the dyslexia simulation'],
+    ['sim-dyscalculia.html', 'Open the dyscalculia simulation'],
+  ];
+  for (const [file, name] of sims) {
+    await expect(main.getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
+  }
+  await expect(page.locator('nav.topnav').getByRole('link', { name: 'Simulations', exact: true })).toHaveAttribute('href', 'simulations.html');
   await expect(page.getByText(/click here/i)).toHaveCount(0);
 });
 
