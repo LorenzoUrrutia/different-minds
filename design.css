@@ -162,6 +162,8 @@ main[data-topic] .wrap { container-type: inline-size; }
 .sim-feature figure { margin: 0; }
 .sim-feature img, .sim-banner img { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--white); }
 .sim-feature h3 { font-size: 1.6rem; }
+.sim-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); }
+.sim-links a:not(.btn) { padding: var(--s1) 0; font-weight: 700; }
 .sims { list-style: none; margin: var(--s3) 0; padding: 0; display: grid; gap: var(--s3);
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 .sim { display: flex; flex-direction: column; align-items: flex-start; background: var(--topic-tint); border-radius: var(--r-card); padding: var(--s4); }
@@ -294,6 +296,79 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .sim-safety-btn--primary { background: var(--navy); color: var(--white); }
 .sim-safety-btn--quiet { background: none; text-decoration: underline; }
 
+/* ---------- Simulation screen: the task in one tinted box, with its control bar (ADHD and dyscalculia) */
+.sim-task { background: var(--topic-tint); border-radius: var(--r-card); padding: var(--s4); }
+.sim-task > :last-child { margin-bottom: 0; }
+.sim-task p { max-width: 75ch; }
+.options { display: grid; gap: var(--s1); margin: var(--s3) 0; }
+.options--row { gap: var(--s2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); }
+.option { min-width: 0; min-height: 44px; padding: 0.6rem 1.1rem; border: 0; border-radius: var(--r); background: var(--white); color: var(--ink);
+  font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.options--row .option { text-align: center; }
+.option:hover { text-decoration: underline; }
+.option.selected { box-shadow: inset 0 0 0 4px var(--topic-dark); }
+/* The controls stay in view while the task runs, so sound and effects can always be stopped. */
+.sim-bar--stay { position: sticky; bottom: 0; z-index: 3; align-items: center; gap: var(--s1) var(--s2); margin-top: var(--s2); padding: var(--s1) 0;
+  background: var(--white); border-top: 1px solid var(--navy-line); }
+html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
+.sim-bar label { display: inline-flex; align-items: center; gap: var(--s1); font-weight: 700; }
+.sim-bar select { min-height: 44px; max-width: 100%; padding: 0.5rem 0.6rem; border: 2px solid var(--navy); border-radius: var(--r); background: var(--white); color: var(--navy); font: inherit; font-weight: 700; }
+.sim-bar select:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+/* On a short screen, or a phone with enlarged text, the bar would cover the task: it sits below instead. */
+@media (max-height: 30rem) { .sim-bar--stay { position: static; } }
+@container (max-width: 12em) { .sim-bar--stay { position: static; } }
+
+/* ---------- ADHD simulation: notifications, interruptions, a small shake. The timing is part of the
+   simulation: don't change it. body gets sim-shake, but its children move, because a
+   transform on body would pull the fixed notifications away from the corner of the screen. */
+.toast-layer { position: fixed; top: 20px; right: 20px; z-index: 5; display: flex; flex-direction: column; gap: 10px; max-width: 320px; pointer-events: none; }
+.toast { padding: 16px 20px; border-radius: var(--r-card); color: var(--ink); font-size: 1.05rem; line-height: 1.4; animation: slideIn 0.3s ease-out; pointer-events: auto; }
+.interrupt-overlay { position: fixed; inset: 0; z-index: 10; display: flex; padding: var(--s2); overflow-y: auto; background: rgba(0, 0, 0, 0.4); animation: fadeIn 0.2s ease-out; }
+.interrupt-overlay.hidden { display: none; }
+.interrupt-card { margin: auto; max-width: 30rem; min-width: 0; padding: clamp(12px, 4vw, var(--s4)); border-radius: var(--r-card); background: var(--white); }
+.task-blur { filter: blur(4px); opacity: 0.7; transition: filter 0.4s ease-out, opacity 0.4s ease-out; }
+.question-highlight { outline: 2px solid var(--topic-dark); outline-offset: 4px; border-radius: var(--r); transition: outline 0.3s ease-out; }
+.sim-shake > :not(.skip) { animation: simShake 0.25s ease; }
+.sim-shake > .interrupt-overlay { animation: fadeIn 0.2s ease-out, simShake 0.25s ease; } /* keeps the fade from starting over */
+.sim-calm.sim-shake > :not(.skip), .sim-calm .toast, .sim-calm > .interrupt-overlay { animation: none; }
+@keyframes simShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-2px); }
+  40% { transform: translateX(2px); }
+  60% { transform: translateX(-1px); }
+  80% { transform: translateX(1px); }
+}
+@keyframes slideIn { from { opacity: 0; transform: translateX(100%); } }
+@keyframes fadeIn { from { opacity: 0; } }
+
+/* ---------- Dyscalculia simulation: a problem whose sign changes, and groups of dots that drift */
+.symbol-expression { display: flex; justify-content: center; gap: 0.7rem; margin: var(--s3) 0; color: var(--topic-dark); font-size: 2rem; font-weight: 800; line-height: 1.6; }
+.operator { width: 1.2ch; text-align: center; }
+.dot-group { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; align-content: flex-start; gap: 7px; min-height: 108px;
+  padding: 0.7rem 0.65rem 0.85rem; transition: all 0.2s ease; }
+.dot-group .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--topic-dark); }
+.dot-group-modifier { display: flex; justify-content: center; align-items: baseline; gap: 0.35rem; width: 100%; margin-top: 0.45rem;
+  font-size: 1.35rem; font-weight: 800; line-height: 1.1; white-space: nowrap; }
+.dot-group-modifier .modifier-sign { font-size: 1.35em; line-height: 1; }
+.task-feedback { min-height: 1.6em; font-weight: 700; }
+
+/* ---------- Real Voices: filter buttons and story cards */
+.voices-filter-row { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.voices-filter[aria-pressed="true"] { background: var(--navy); color: var(--white); }
+.voices-status { margin: var(--s3) 0; }
+.voices-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); align-items: start;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.voices-grid-item[hidden] { display: none; }
+.voice-card { background: var(--white); border-top: 6px solid var(--topic-strong, var(--navy)); border-radius: 0 0 var(--r-card) var(--r-card); padding: var(--s3); }
+.voice-card > :last-child { margin-bottom: 0; }
+.voice-role { font-weight: 400; }
+.voice-quote { margin: 0; font-size: 1.35rem; font-weight: 700; line-height: 1.4; }
+.voice-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0 var(--s2); margin: 0 0 var(--s2); padding: 0; }
+.voice-tag { color: var(--topic-dark, var(--navy)); font-weight: 700; }
+.voice-card h4 { margin: 0 0 0.25rem; font-size: 1.125rem; line-height: 1.4; }
+.voice-helps { margin: 0 0 var(--s2); padding-left: var(--s3); }
+.voice-full-story { margin-top: var(--s2); }
+
 /* ---------- Read more at the end: a plain numbered list, two columns when there is room */
 .reads { list-style: none; margin: var(--s3) 0 0; padding: 0; columns: 2 24rem; column-gap: var(--s6); }
 .read { position: relative; break-inside: avoid; border-top: 1px solid var(--navy-line); padding: 0.6rem 0 0.6rem 3rem; }
@@ -309,12 +384,15 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
   .wrap { padding: 0 clamp(12px, 4vw, 24px); }
   .band { padding: var(--s5) 0; }
   .hero--home { padding: var(--s5) 0; }
-  .face, .sim-feature, .sim, .sim-banner, .dyk, .link-card, .types li { padding: clamp(12px, 4vw, 24px); }
+  .face, .sim-feature, .sim, .sim-banner, .sim-task, .dyk, .link-card, .types li, .voice-card { padding: clamp(12px, 4vw, 24px); }
+  .toast-layer { top: 10px; right: 10px; max-width: 280px; }
+  .toast { padding: 10px 14px; font-size: 1rem; }
   .has-menu .menu-btn { display: inline-flex; }
   .has-menu .nav-links { display: none; }
   .has-menu .nav-links.is-open { display: flex; flex-direction: column; width: 100%; margin-top: var(--s1); }
   .has-menu .nav-links a { display: flex; align-items: center; min-height: 44px; border-top: 1px solid var(--navy-line); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .flip-inner { transition: none; }
+  .flip-inner, .dot-group, .task-blur, .question-highlight { transition: none; }
+  .toast, .interrupt-overlay, .sim-shake > :not(.skip), .sim-shake > .interrupt-overlay { animation: none; }
 }

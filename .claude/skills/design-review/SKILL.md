@@ -129,6 +129,22 @@ Used on `sim-dyslexia.html`: the subpage hero, then one screen at a time.
 - Results (`.result-col`): the two stories side by side on desktop, stacked on phones, each with a rule in the dark shade. Times and answers in words, no score.
 - Start card and pause menu (`.sim-safety-*`): a white card on solid navy, so a pause covers the story.
 
+### ADHD and dyscalculia simulations
+Used on `sim-adhd.html` and `sim-dyscalculia.html`: the subpage hero, then the same start card, pause menu, `.screen` and `.sim-bar` as the dyslexia simulation. A new look must never change the tasks, timing, movement, sound or flash limits.
+- Task (`.sim-task`): one tinted box, full content width, that holds the question and its answers.
+- Answers (`.options` with `.option` buttons): white, 6px corners, one per row, or side by side with `.options--row`. A selected answer has a thick inner border in the dark shade.
+- Control bar (`.sim-bar sim-bar--stay`): soft buttons and the Intensity menu. It stays at the bottom of the window, so sound and effects can always be stopped. On a short screen, or a phone with enlarged text, it sits below the task instead.
+- ADHD notifications (`.toast`): bright, mixed colors on purpose, because they stand for apps competing for attention. This is the only place colors outside the system are used. Text on them is ink.
+- ADHD interruption (`.interrupt-overlay`): a white card over the dimmed page.
+- Dyscalculia: the problem (`.symbol-expression`) and the dots are in the dark shade.
+
+### Simulation cards
+`.sim-feature`: a tinted box in the topic color with the simulation's name, what happens in it, a navy button and a picture of it. On `simulations.html` a text link to the topic page sits beside the button (`.sim-links`).
+
+### Real Voices
+- Filters (`.voices-filter`): soft buttons; the chosen one is navy and has `aria-pressed="true"`. Hidden until there is a story to filter.
+- Story cards (`.voice-card`): like topic tiles, with a line in the topic color on top (navy for other differences), the person, a bold quote, the topic names in words, and "Read more" as a soft button.
+
 ### Read more at the end
 The last section of a topic page, no sidebar. Numbered sources: number, organization and year, then a link named after the article. A plain list with a thin rule between entries and no boxes, in two columns when there is room and one on phones. Citations in the text link to these entries. The home page does the same under "Sources".
 
