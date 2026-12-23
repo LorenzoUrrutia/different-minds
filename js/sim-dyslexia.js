@@ -222,4 +222,5 @@ SimSafety.init({
   isPaused: () => paused,
   onEscape: () => escClosedMenu,
 });
-$('pauseBtn').addEventListener('click', () => SimSafety.openPauseMenu());
+// Safari doesn't focus a clicked button, so focus would have nowhere to return to on Resume.
+$('pauseBtn').addEventListener('click', () => { $('pauseBtn').focus(); SimSafety.openPauseMenu(); });
