@@ -7,7 +7,7 @@ December 23, 2026. Lorenzo reviewed the six pages and approved them with four fi
 1. **reflection-dyslexia.html** is about half as long. It keeps every credit and hedge on what stayed. Sources [1], [1b] and [80] left the page with the text that cited them.
 2. **The dyscalculia instructions and feedback** are in plain words. For the changing symbols, the page says to use "the original symbol, the one you see most of the time". That is true at every intensity: a wrong symbol shows for at most 0.2 seconds, then changes back. In 25 seconds at each setting, the original was on screen 82% to 98% of the time.
 3. **"Question 1 of 4"** is above each problem in the ADHD simulation. It is part of the text that gets keyboard focus, so screen readers read it with each new question.
-4. **Headings that only a script focuses** no longer show a black box, in all three simulations. They still get focus. Buttons, links, answers and menus keep their outline. The ADHD problem text also gets focus from the script and still shows its box after a keyboard answer, because it isn't a heading.
+4. **Headings that only a script focuses** no longer show a black box, in all three simulations. They still get focus. Buttons, links, answers and menus keep their outline. The ADHD problem text lost its box too (Lorenzo, December 23, 2026). It keeps the brief outline in the ADHD color after an interruption, which is part of the task.
 
 Fact S3 in docs/facts.md has the corrected credit too. The two simulation pictures were retaken, because the old ones showed the old wording.
 
@@ -17,7 +17,7 @@ The fact-checker read the shortened page and S3 once. It found nothing false and
 
 | Check | Result |
 | --- | --- |
-| `npm test` | Exit code 0, 272 passed |
+| `npm test` | Exit code 0, 273 passed |
 | 18 finished pages, before and after, at 1440px and 390px | 0 pixels different. Measured before the new simulation pictures went on the home, ADHD and dyscalculia pages and before one credit was corrected on the dyscalculia page. Nothing else on them has changed since, except that the dyslexia simulation lost the box around its headings |
 | axe on the six pages, 1440px and 390px | No problems. The simulations were also checked while running, paused and at the end |
 | Dyscalculia simulation, old and new played side by side | All 12 runs identical, apart from the plainer wording |
@@ -104,7 +104,7 @@ Added:
 - ADHD simulation: the new ending, sound off and nothing restarting after it, an interruption that is open at the end, keyboard focus, "Question 1 of 4", Reset right after an answer, and no brand names in the 16 messages.
 - ADHD reflection: the decided wording, the limits and the links. Dyslexia reflection: the link to the simulation and what it leaves out.
 - Dyscalculia simulation: all six rounds with the keyboard, the screen-reader label on each group of dots, and the plain instructions and feedback.
-- All three simulations: focused headings show no box, and each kind of control still does.
+- All three simulations: focused headings show no box, and each kind of control still does. The ADHD problem text shows none either, and keeps its highlight.
 - Both simulations: no sideways scroll and every control reachable at 360px, at normal and 200% text.
 
 No test about safety, flash limits, pausing, sound, consent or accessibility was removed or loosened.

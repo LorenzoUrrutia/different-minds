@@ -135,7 +135,7 @@ Used on `sim-adhd.html` and `sim-dyscalculia.html`: the subpage hero, then the s
 - Answers (`.options` with `.option` buttons): white, 6px corners, one per row, or side by side with `.options--row`. A selected answer has a thick inner border in the dark shade.
 - Control bar (`.sim-bar sim-bar--stay`): soft buttons and the Intensity menu. It stays at the bottom of the window, so sound and effects can always be stopped. On a short screen, or a phone with enlarged text, it sits below the task instead.
 - Question count (`.question-count`): "Question 1 of 4" in bold above the problem, inside the text that gets focus so screen readers read it.
-- Headings that only a script focuses (`h2[tabindex="-1"]`) show no outline, in all three simulations. Everything a person can use keeps its outline.
+- Headings that only a script focuses (`h2[tabindex="-1"]`) show no outline, in all three simulations. Neither does the ADHD problem text (`.question-text`), except its brief highlight after an interruption. Everything a person can use keeps its outline.
 - ADHD notifications (`.toast`): bright, mixed colors on purpose, because they stand for apps competing for attention. This is the only place colors outside the system are used. Text on them is ink.
 - ADHD interruption (`.interrupt-overlay`): a white card over the dimmed page.
 - Dyscalculia: the problem (`.symbol-expression`) and the dots are in the dark shade.

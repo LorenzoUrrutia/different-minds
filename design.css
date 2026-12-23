@@ -41,8 +41,8 @@ a:hover { text-decoration-thickness: 3px; }
 main[data-topic] a:not(.btn) { color: var(--topic-dark); }
 a:focus-visible, button:focus-visible, [tabindex="-1"]:focus-visible {
   outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
-/* Simulation headings that only a script focuses, for screen readers. Nothing to press, so no outline. */
-h2[tabindex="-1"]:focus-visible { outline: none; }
+/* Simulation headings, and the ADHD problem text, that only a script focuses, for screen readers. Nothing to press, so no outline. */
+h2[tabindex="-1"]:focus-visible, .question-text:focus-visible { outline: none; }
 h1, h2, h3 { line-height: 1.15; margin: 0 0 var(--s2); font-weight: 800; }
 h1 { font-size: clamp(2.4rem, 4vw + 1.2rem, 4.25rem); letter-spacing: -0.01em; }
 h2 { font-size: clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem); }
@@ -332,7 +332,7 @@ html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
 .interrupt-card h2 { font-size: min(clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem), 12vw); } /* the vw limit only acts on enlarged text on a phone */
 .question-count { display: block; margin-bottom: var(--s1); font-weight: 700; }
 .task-blur { filter: blur(4px); opacity: 0.7; transition: filter 0.4s ease-out, opacity 0.4s ease-out; }
-.question-highlight { outline: 2px solid var(--topic-dark); outline-offset: 4px; border-radius: var(--r); transition: outline 0.3s ease-out; }
+.question-text.question-highlight { outline: 2px solid var(--topic-dark); outline-offset: 4px; border-radius: var(--r); transition: outline 0.3s ease-out; }
 .sim-shake > :not(.skip) { animation: simShake 0.25s ease; }
 .sim-shake > .interrupt-overlay { animation: fadeIn 0.2s ease-out, simShake 0.25s ease; } /* keeps the fade from starting over */
 .sim-calm.sim-shake > :not(.skip), .sim-calm .toast, .sim-calm > .interrupt-overlay { animation: none; }

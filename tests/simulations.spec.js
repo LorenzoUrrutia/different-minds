@@ -244,6 +244,26 @@ test.describe('ADHD simulation details', () => {
     await expect(page.locator('#reflection-h')).toBeFocused();
   });
 
+  test('the problem text shows no focus box after a keyboard answer, but keeps the highlight after an interruption', async ({ page }) => {
+    await start(page, sim);
+    const question = page.locator('#question-text');
+    const answer = page.locator('#answer-buttons button').first();
+    const outline = () => question.evaluate((el) => {
+      const s = getComputedStyle(el);
+      return `${el.matches(':focus-visible')} ${s.outlineStyle} ${s.outlineWidth}`;
+    });
+    await page.keyboard.press('Tab');
+    await answer.focus();
+    expect(await answer.evaluate((el) => getComputedStyle(el).outlineStyle)).toBe('solid');
+    await page.keyboard.press('Enter');
+    await expect(question).toContainText('Question 2 of 4');
+    await expect(question).toBeFocused();
+    expect(await outline()).toMatch(/^true none/);
+    // The brief highlight is part of the task, and shows even while the text has focus.
+    await question.evaluate((el) => el.classList.add('question-highlight'));
+    await expect.poll(outline).toBe('true solid 2px');
+  });
+
   test('pause menu does not undo a pause made with the Pause button', async ({ page }) => {
     await start(page, sim);
     await page.locator('#pauseBtn').click();
