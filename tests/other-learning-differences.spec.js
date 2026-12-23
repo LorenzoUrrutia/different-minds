@@ -4,9 +4,9 @@ const { test, expect } = require('@playwright/test');
 const pages = require('./pages');
 
 const topics = [
-  ['dysgraphia.html', 'Learn about dysgraphia'],
-  ['speech-language.html', 'Learn about speech and language disorders'],
-  ['processing-speed.html', 'Learn about slow processing speed'],
+  ['dysgraphia.html', 'Dysgraphia'],
+  ['speech-language.html', 'Speech and language disorders'],
+  ['processing-speed.html', 'Slow processing speed'],
 ];
 
 test('every page with the main nav links to Other Differences', async ({ page }) => {
@@ -21,9 +21,11 @@ test('every page with the main nav links to Other Differences', async ({ page })
 
 test('the hub links to each topic page with descriptive link text', async ({ page }) => {
   await page.goto('/other-learning-differences.html');
-  await expect(page.locator('nav.topnav a[aria-current="page"]')).toHaveText('Other Differences');
+  await expect(page.locator('nav.topnav a[aria-current="page"]')).toHaveText('Other differences');
+  // Each topic tile is one link, named after its topic, as on the home page.
+  await expect(page.locator('main .tile a')).toHaveCount(topics.length);
   for (const [file, name] of topics) {
-    const link = page.getByRole('link', { name: new RegExp(name) });
+    const link = page.locator('main .tile').getByRole('link', { name, exact: true });
     await expect(link).toHaveAttribute('href', file);
     const res = await page.request.get(`/${file}`);
     expect(res.status(), file).toBe(200);
@@ -95,7 +97,7 @@ test('the logo never covers a nav link', async ({ page }) => {
   for (const width of [1440, 1024, 768, 390]) {
     await page.setViewportSize({ width, height: 800 });
     // A page that still has the old logo. Rebuilt pages don't; drop this test when none has it.
-    await page.goto('/other-learning-differences.html');
+    await page.goto('/simulations.html');
     await expect(page.locator('.site-logo')).toBeVisible();
     const covered = await page.evaluate(() => {
       const logo = document.querySelector('.site-logo');
