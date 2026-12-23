@@ -41,6 +41,8 @@ a:hover { text-decoration-thickness: 3px; }
 main[data-topic] a:not(.btn) { color: var(--topic-dark); }
 a:focus-visible, button:focus-visible, [tabindex="-1"]:focus-visible {
   outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+/* Simulation headings that only a script focuses, for screen readers. Nothing to press, so no outline. */
+h2[tabindex="-1"]:focus-visible { outline: none; }
 h1, h2, h3 { line-height: 1.15; margin: 0 0 var(--s2); font-weight: 800; }
 h1 { font-size: clamp(2.4rem, 4vw + 1.2rem, 4.25rem); letter-spacing: -0.01em; }
 h2 { font-size: clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem); }
@@ -311,7 +313,8 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .sim-bar--stay { position: sticky; bottom: 0; z-index: 3; align-items: center; gap: var(--s1) var(--s2); margin-top: var(--s2); padding: var(--s1) 0;
   background: var(--white); border-top: 1px solid var(--navy-line); }
 html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
-.sim-bar label { display: inline-flex; align-items: center; gap: var(--s1); font-weight: 700; }
+/* the wrap and the cqi limit below only act on enlarged text on a phone */
+.sim-bar label { display: inline-flex; flex-wrap: wrap; max-width: 100%; align-items: center; gap: var(--s1); font-weight: 700; }
 .sim-bar select { min-height: 44px; max-width: 100%; padding: 0.5rem 0.6rem; border: 2px solid var(--navy); border-radius: var(--r); background: var(--white); color: var(--navy); font: inherit; font-weight: 700; }
 .sim-bar select:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 /* On a short screen, or a phone with enlarged text, the bar would cover the task: it sits below instead. */
@@ -326,6 +329,8 @@ html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
 .interrupt-overlay { position: fixed; inset: 0; z-index: 10; display: flex; padding: var(--s2); overflow-y: auto; background: rgba(0, 0, 0, 0.4); animation: fadeIn 0.2s ease-out; }
 .interrupt-overlay.hidden { display: none; }
 .interrupt-card { margin: auto; max-width: 30rem; min-width: 0; padding: clamp(12px, 4vw, var(--s4)); border-radius: var(--r-card); background: var(--white); }
+.interrupt-card h2 { font-size: min(clamp(1.6rem, 1.5vw + 1.1rem, 2.2rem), 12vw); } /* the vw limit only acts on enlarged text on a phone */
+.question-count { display: block; margin-bottom: var(--s1); font-weight: 700; }
 .task-blur { filter: blur(4px); opacity: 0.7; transition: filter 0.4s ease-out, opacity 0.4s ease-out; }
 .question-highlight { outline: 2px solid var(--topic-dark); outline-offset: 4px; border-radius: var(--r); transition: outline 0.3s ease-out; }
 .sim-shake > :not(.skip) { animation: simShake 0.25s ease; }
@@ -342,8 +347,9 @@ html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
 @keyframes fadeIn { from { opacity: 0; } }
 
 /* ---------- Dyscalculia simulation: a problem whose sign changes, and groups of dots that drift */
-.symbol-expression { display: flex; justify-content: center; gap: 0.7rem; margin: var(--s3) 0; color: var(--topic-dark); font-size: 2rem; font-weight: 800; line-height: 1.6; }
+.symbol-expression { display: flex; justify-content: center; gap: 0.7rem; margin: var(--s3) 0; color: var(--topic-dark); font-size: min(2rem, 12.5cqi); font-weight: 800; line-height: 1.6; }
 .operator { width: 1.2ch; text-align: center; }
+.dot-groups { max-width: 51.7rem; } /* keeps the boxes, and so the rows of dots, the size they were designed at */
 .dot-group { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; align-content: flex-start; gap: 7px; min-height: 108px;
   padding: 0.7rem 0.65rem 0.85rem; transition: all 0.2s ease; }
 .dot-group .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--topic-dark); }
@@ -366,7 +372,7 @@ html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
 .voice-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0 var(--s2); margin: 0 0 var(--s2); padding: 0; }
 .voice-tag { color: var(--topic-dark, var(--navy)); font-weight: 700; }
 .voice-card h4 { margin: 0 0 0.25rem; font-size: 1.125rem; line-height: 1.4; }
-.voice-helps { margin: 0 0 var(--s2); padding-left: var(--s3); }
+.voice-helps { list-style: disc; margin: 0 0 var(--s2); padding-left: var(--s3); }
 .voice-full-story { margin-top: var(--s2); }
 
 /* ---------- Read more at the end: a plain numbered list, two columns when there is room */
