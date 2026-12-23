@@ -93,21 +93,27 @@ for (const file of ['other-learning-differences.html', ...topics.map(([f]) => f)
   });
 }
 
-test('the logo never covers a nav link', async ({ page }) => {
-  for (const width of [1440, 1024, 768, 390]) {
-    await page.setViewportSize({ width, height: 800 });
-    // A page that still has the old logo. Rebuilt pages don't; drop this test when none has it.
-    await page.goto('/simulations.html');
-    await expect(page.locator('.site-logo')).toBeVisible();
-    const covered = await page.evaluate(() => {
-      const logo = document.querySelector('.site-logo');
-      if (!logo) return [];
-      const L = logo.getBoundingClientRect();
-      return [...document.querySelectorAll('.topnav a')].filter((a) => {
-        const r = a.getBoundingClientRect();
-        return r.left < L.right && r.right > L.left && r.top < L.bottom && r.bottom > L.top;
-      }).map((a) => a.textContent);
-    });
-    expect(covered, `at ${width}px`).toEqual([]);
+// Replaces "the logo never covers a nav link": no page has the old logo now, and
+// the reflection card used to cover the menu on phones.
+test('nothing covers the menu', async ({ page }) => {
+  for (const file of ['simulations.html', 'real-voices.html', 'reflection-adhd.html', 'reflection-dyslexia.html']) {
+    for (const width of [1440, 1024, 768, 390]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`/${file}`);
+      await expect(page.locator('.site-logo')).toHaveCount(0);
+      if (width === 390) await page.getByRole('button', { name: 'Menu' }).click();
+      const { count, covered } = await page.evaluate(() => {
+        const links = [...document.querySelectorAll('.topnav a')].filter((a) => a.checkVisibility());
+        return {
+          count: links.length,
+          covered: links.filter((a) => {
+            const r = a.getBoundingClientRect();
+            return !a.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+          }).map((a) => a.textContent),
+        };
+      });
+      expect(count, `${file} at ${width}px`).toBe(8);
+      expect(covered, `${file} at ${width}px`).toEqual([]);
+    }
   }
 });

@@ -197,6 +197,53 @@ test.describe('ADHD simulation details', () => {
     await expect(page.locator('#toastLayer .toast')).toHaveCount(1);
   });
 
+  test('Reset right after an answer starts at question 1, from the first question and the last', async ({ page }) => {
+    await start(page, sim);
+    const question = page.locator('#question-text');
+    const firstQuestion = (await question.textContent()) || '';
+    for (const index of [0, 3]) {
+      // Answer and reset at once, inside the 0.2 seconds before the next question.
+      await page.evaluate((i) => {
+        eval(`currentQuestionIndex = ${i}; showQuestion()`);
+        /** @type {HTMLElement} */ (document.querySelector('#answer-buttons button')).click();
+        /** @type {HTMLElement} */ (document.querySelector('#resetBtn')).click();
+      }, index);
+      await page.waitForTimeout(400);
+      await expect(question).toHaveText(firstQuestion);
+      expect(await page.evaluate(() => eval('currentQuestionIndex'))).toBe(0);
+    }
+    // Answering still moves on, by one question.
+    await page.locator('#answer-buttons button').first().click();
+    await expect(question).not.toHaveText(firstQuestion);
+    expect(await page.evaluate(() => eval('currentQuestionIndex'))).toBe(1);
+  });
+
+  test('"Question 1 of 4" is above each problem, and screen readers get it with the problem', async ({ page }) => {
+    await start(page, sim);
+    const question = page.locator('#question-text');
+    for (let n = 1; n <= 4; n++) {
+      const count = question.locator('.question-count');
+      await expect(count).toBeVisible();
+      await expect(count).toHaveText(`Question ${n} of 4`);
+      // Above the problem, on a line of its own.
+      const [countBox, textTop] = await question.evaluate((el) => {
+        const range = document.createRange();
+        range.selectNodeContents(/** @type {Node} */ (el.lastChild));
+        return [/** @type {Element} */ (el.querySelector('.question-count')).getBoundingClientRect().bottom, range.getBoundingClientRect().top];
+      });
+      expect(countBox).toBeLessThanOrEqual(textTop);
+      // It is real text at the start of the element that gets focus with each new question.
+      await expect(question).toHaveText(new RegExp(`^\\s*Question ${n} of 4 \\S`));
+      await expect(question.locator('[aria-hidden]')).toHaveCount(0);
+      if (n > 1) await expect(question).toBeFocused();
+      const answer = page.locator('#answer-buttons button').first();
+      await answer.focus();
+      await page.keyboard.press('Enter');
+      if (n < 4) await expect(question).toContainText(`Question ${n + 1} of 4`);
+    }
+    await expect(page.locator('#reflection-h')).toBeFocused();
+  });
+
   test('pause menu does not undo a pause made with the Pause button', async ({ page }) => {
     await start(page, sim);
     await page.locator('#pauseBtn').click();
@@ -256,7 +303,93 @@ test.describe('ADHD simulation details', () => {
     const toast = page.locator('#toastLayer .toast').first();
     await expect(toast).toBeVisible();
     expect(await toast.evaluate((t) => getComputedStyle(t).animationName)).toBe('none');
-    expect(await page.evaluate(() => getComputedStyle(document.body).animationName)).toBe('none');
+    // The shake moves the parts of the page, so check every part, with the shake switched on.
+    const moving = () => page.evaluate(() => {
+      document.body.classList.add('sim-shake');
+      return [document.body, ...document.body.children].map((e) => getComputedStyle(e).animationName).filter((n) => n.includes('simShake')).length;
+    });
+    expect(await moving()).toBe(0);
+    // The standard version does shake, so this check means something.
+    await start(page, sim);
+    expect(await moving()).toBeGreaterThan(0);
+  });
+
+  const answer = (page) => page.locator('#answer-buttons button').first().click();
+  async function finish(page) {
+    for (let i = 0; i < 4; i++) {
+      const before = await page.locator('#question-text').textContent();
+      await answer(page);
+      if (i < 3) await expect(page.locator('#question-text')).not.toHaveText(before || '');
+    }
+    await expect(page.locator('#reflection')).toBeVisible();
+  }
+  const soundIsOff = (page) => page.locator('#adhdAmbientAudio').evaluate((a) => /** @type {HTMLAudioElement} */ (a).paused);
+
+  test('the end shows a short reflection on the same page, with a link to the full one', async ({ page }) => {
+    await start(page, sim);
+    expect(await soundIsOff(page)).toBe(false);
+    await page.evaluate(() => eval('spawnToast()'));
+    await finish(page);
+    await expect(page).toHaveURL(/sim-adhd\.html$/);
+    await expect(page.locator('#reflection-h')).toBeFocused();
+    await expect(page.locator('#reflection')).toContainText('This simulation is an approximation');
+    await expect(page.getByRole('link', { name: 'Read the full ADHD reflection' })).toHaveAttribute('href', 'reflection-adhd.html');
+    await expect(page.locator('#screens')).toBeHidden();
+    await expect(page.locator('.toast')).toHaveCount(0);
+    expect(await soundIsOff(page)).toBe(true);
+    await expectNoAxeViolations(page);
+  });
+
+  test('nothing starts again after the end, even after Esc and Resume', async ({ page }) => {
+    await page.clock.install();
+    await start(page, sim);
+    await page.locator('#intensitySelect').selectOption('strong');
+    for (let i = 0; i < 4; i++) {
+      await page.evaluate(() => /** @type {HTMLElement} */ (document.querySelector('#answer-buttons button')).click());
+      await page.clock.runFor(300);
+    }
+    await expect(page.locator('#reflection')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'Resume' }).click();
+    await page.clock.runFor(60000);
+    expect(await soundIsOff(page)).toBe(true);
+    await expect(page.locator('.toast')).toHaveCount(0);
+    await expect(page.locator('#interruptOverlay')).toBeHidden();
+  });
+
+  test('an interruption that opens as the simulation ends is closed, and the page still works', async ({ page }) => {
+    await start(page, sim);
+    for (let i = 0; i < 3; i++) {
+      const before = await page.locator('#question-text').textContent();
+      await answer(page);
+      await expect(page.locator('#question-text')).not.toHaveText(before || '');
+    }
+    await page.evaluate(() => {
+      /** @type {HTMLElement} */ (document.querySelector('#answer-buttons button')).click();
+      eval('showInterrupt()');
+    });
+    await expect(page.locator('#reflection')).toBeVisible();
+    await expect(page.locator('#interruptOverlay')).toBeHidden();
+    await expect(page.locator('#reflection-h')).toBeFocused();
+    expect(await page.locator('main').evaluate((m) => /** @type {HTMLElement} */ (m).inert)).toBe(false);
+  });
+
+  test('keyboard focus moves to the next question after an answer', async ({ page }) => {
+    await start(page, sim);
+    await page.locator('#answer-buttons button').first().focus();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#question-text')).toContainText('Every day after school');
+    await expect(page.locator('#question-text')).toBeFocused();
+  });
+
+  test('no real people or brands in the pop-ups and questions, and the same number of each', async ({ page }) => {
+    await page.goto(`/${sim.file}`);
+    const { toasts, all } = await page.evaluate(() => ({
+      toasts: eval('toastMessages').length,
+      all: JSON.stringify([eval('toastMessages'), eval('interruptMessages'), eval('questions')]),
+    }));
+    expect(toasts).toBe(16);
+    expect(all).not.toMatch(/snapchat|messi|quizlet|youtube|instagram|tiktok|google/i);
   });
 
   test('every notification color has readable text contrast', async ({ page }) => {
@@ -606,6 +739,37 @@ test.describe('Dyscalculia simulation details', () => {
     expectAtMostPerSecond(times, 2);
   });
 
+  test('all six rounds work by keyboard, Next waits for the right answer, and nothing restarts after the end', async ({ page }) => {
+    await start(page, sim);
+    const nextButton = page.locator('#nextTaskBtn');
+    for (let round = 0; round < 6; round++) {
+      await expect(page.locator('#simTaskArea h2')).toBeFocused();
+      await expect(nextButton).toHaveAttribute('aria-disabled', 'true');
+      const marker = await page.locator('#simTaskArea').innerHTML();
+      await nextButton.focus();
+      await page.keyboard.press('Enter');
+      await expect(page.locator('#simTaskArea h2')).toBeVisible(); // still in the same round
+      expect((await page.locator('#simTaskArea p strong').first().textContent()) || '').toBe((marker.match(/Round \d of 3/) || [])[0]);
+      const options = page.locator('#simTaskArea .option');
+      // Try each answer until Next is available.
+      for (let i = 0; i < 3 && (await nextButton.getAttribute('aria-disabled')); i++) {
+        await options.nth(i).focus();
+        await page.keyboard.press('Enter');
+        await expect(options.nth(i)).toHaveAttribute('aria-pressed', 'true');
+      }
+      await expect(page.locator('#taskFeedback')).toContainText('Correct');
+      await nextButton.focus();
+      await page.keyboard.press('Enter');
+    }
+    await expect(page.locator('#reflection-h')).toBeFocused();
+    await expect(page.locator('#reflectionCard')).toContainText('This simulation is an approximation');
+    await expect(page.locator('#screens')).toBeHidden();
+    await expectNoAxeViolations(page);
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'Resume' }).click();
+    expect(await page.evaluate(() => eval('animationTimerId'))).toBeNull();
+  });
+
   test('Esc pause stops the symbol swapping', async ({ page }) => {
     await start(page, sim);
     await page.locator('#intensitySelect').selectOption('high');
@@ -613,7 +777,155 @@ test.describe('Dyscalculia simulation details', () => {
     const times = await recordSwaps(page, 1000);
     expect(times).toEqual([]);
   });
+
+  test('each group of dots has a screen-reader label that matches its dots and Roman numeral', async ({ page }) => {
+    await start(page, sim);
+    // The options are random, so draw the task several times.
+    for (let draw = 0; draw < 10; draw++) {
+      await page.evaluate(() => eval('renderQuantityMatchingTask()'));
+      const groups = page.locator('.dot-group');
+      await expect(groups).toHaveCount(3);
+      for (let i = 0; i < 3; i++) {
+        const dots = await groups.nth(i).locator('.dot').count();
+        const sign = (await groups.nth(i).locator('.modifier-sign').textContent()) === '+' ? 'plus' : 'minus';
+        const roman = await groups.nth(i).locator('.modifier-roman').textContent();
+        await expect(groups.nth(i)).toHaveAccessibleName(`${dots} ${dots === 1 ? 'dot' : 'dots'}, ${sign} ${roman}`);
+      }
+    }
+    await expectNoAxeViolations(page);
+  });
 });
+
+// The ADHD and dyscalculia simulations used to be locked to one screen, which cut them off on phones.
+for (const sim of [SIMS[0], SIMS[2]]) {
+  for (const size of ['100%', '200%']) {
+    test(`${sim.name} simulation fits a 360px phone at ${size} text, and every control can be reached`, async ({ page }) => {
+      await page.setViewportSize({ width: 360, height: 740 });
+      await page.goto(`/${sim.file}`);
+      await page.evaluate((s) => { document.documentElement.style.fontSize = s; }, size);
+      await page.locator('[data-start="standard"]').click();
+      await sim.started(page);
+      if (sim.name === 'Dyscalculia') await page.evaluate(() => { document.querySelectorAll('.symbol-expression span').forEach((s, i) => { if (i !== 1) s.textContent = 'XXVIII'; }); });
+      const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      expect(over).toBeLessThanOrEqual(0);
+      for (const control of await page.locator('#screens').locator('button, select').all()) {
+        await control.focus();
+        await expect(control).toBeInViewport({ ratio: 0.9 });
+        // Not hidden behind the control bar either.
+        expect(await control.evaluate((e) => {
+          const r = e.getBoundingClientRect();
+          return e.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+        }), (await control.textContent()) || '').toBe(true);
+      }
+    });
+  }
+}
+
+test('each simulation says it can stop: the controls stay in view while the task runs', async ({ page }) => {
+  for (const sim of [SIMS[0], SIMS[2]]) {
+    for (const size of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
+      await page.setViewportSize(size);
+      await start(page, sim);
+      await expect(page.locator('#pauseBtn')).toBeInViewport({ ratio: 1 });
+      if (sim.name === 'ADHD') await expect(page.locator('#muteBtn')).toBeInViewport({ ratio: 1 });
+    }
+  }
+});
+
+// The two full reflections: the wording Lorenzo decided on December 16, 2026, and their links.
+test('ADHD reflection: decided wording, limits, and links', async ({ page }) => {
+  await page.goto('/reflection-adhd.html');
+  const main = page.locator('main');
+  for (const text of ['often lasts into adulthood', 'often easily distracted', 'often forgetful in daily activities', 'is an approximation']) {
+    await expect(main).toContainText(text);
+  }
+  await expect(main).not.toContainText(/whole li(fe|ves)|constantly|every day|newer tests|everyone with ADHD (has|does|struggles)/i);
+  await expect(page.getByRole('heading', { name: "What the simulation can't show" })).toBeVisible();
+  // One "imagine" paragraph, and it says what it isn't.
+  const imagine = main.locator('p', { hasText: /\bimagine\b/i });
+  await expect(imagine).toHaveCount(1);
+  await expect(imagine).toContainText("isn't what everyone with ADHD goes through");
+  // "Lasts into adulthood" is credited to both sources.
+  const adulthood = main.locator('li', { hasText: 'often lasts into adulthood' });
+  for (const n of ['50', '55']) await expect(adulthood.locator(`a.cite[href="#source-${n}"]`).first()).toBeVisible();
+  await expect(main.getByRole('link', { name: 'Back to the ADHD simulation' })).toHaveAttribute('href', 'sim-adhd.html');
+});
+
+test('dyslexia reflection links to the simulation and says what it leaves out', async ({ page }) => {
+  await page.goto('/reflection-dyslexia.html');
+  const main = page.locator('main');
+  await expect(main).toContainText('is an approximation');
+  await expect(main.locator('a[href="sim-dyslexia.html"]').first()).toBeVisible();
+  await expect(page.getByRole('heading', { name: "What the simulation can't show" })).toBeVisible();
+  await expect(main.locator('p', { hasText: /^Imagine\b/ })).toHaveCount(1);
+  await expect(main.locator('p', { hasText: /^Imagine\b/ })).toContainText('not everyone with dyslexia goes through it');
+});
+
+// Headings that only a script focuses get focus for screen readers but show no box. Controls keep their outline.
+for (const sim of SIMS) {
+  test(`${sim.name}: focused headings show no outline, and every kind of control still does`, async ({ page }) => {
+    await start(page, sim);
+    await page.keyboard.press('Tab'); // keyboard use, so :focus-visible applies
+    const outlineOf = (locator) => locator.evaluate((/** @type {HTMLElement} */ el) => {
+      el.focus();
+      const s = getComputedStyle(el);
+      return { focused: document.activeElement === el, visible: el.matches(':focus-visible'), box: s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) > 0 };
+    });
+    // Show every screen, including the reflection, so all the headings and controls can take focus.
+    const controls = {
+      ADHD: ['#answer-buttons button', '#pauseBtn', '#intensitySelect', '#reflection .btn', '#reflection a.cite'],
+      Dyslexia: ['#story1 .btn', '#simBar .btn', '#questions1 input', '#reflection .btn', '#reflection a.cite'],
+      Dyscalculia: ['#simTaskArea .option', '#pauseBtn', '#intensitySelect', '#reflectionCard .btn', '#reflectionCard a.cite'],
+    }[sim.name] || [];
+    await page.evaluate(() => document.querySelectorAll('main [hidden]').forEach((e) => { /** @type {HTMLElement} */ (e).hidden = false; }));
+    const headings = page.locator('main h2[tabindex="-1"]');
+    expect(await headings.count()).toBeGreaterThan(1);
+    for (let i = 0; i < await headings.count(); i++) {
+      expect(await outlineOf(headings.nth(i)), `heading ${i}`).toEqual({ focused: true, visible: true, box: false });
+    }
+    for (const c of controls) {
+      expect(await outlineOf(page.locator(c).first()), c).toEqual({ focused: true, visible: true, box: true });
+    }
+  });
+}
+
+test('dyscalculia simulation: plain instructions and feedback in both tasks', async ({ page }) => {
+  const sim = SIMS[2];
+  await start(page, sim);
+  const task = page.locator('#simTaskArea');
+  const feedback = page.locator('#taskFeedback');
+  const old = /operator|expression|modifier|resulting quantity/i;
+  // Press a wrong answer, then the right one.
+  const answerBoth = async (/** @type {string} */ wrong) => {
+    const options = task.locator('.option');
+    let sawWrong = false;
+    for (let i = 0; i < 3 || !sawWrong; i++) {
+      await options.nth(i % 3).click();
+      const text = (await feedback.textContent()) || '';
+      expect(text).not.toMatch(old);
+      if (text === wrong) sawWrong = true;
+      else expect(text).toMatch(/^Correct\./);
+    }
+  };
+  await expect(task).toContainText('The math symbol may change for a moment, then change back. Use the original symbol, the one you see most of the time.');
+  await expect(task).not.toContainText(old);
+  await answerBoth('Not quite. Use the original symbol, the one you see most of the time.');
+  await page.evaluate(() => eval('renderQuantityMatchingTask()'));
+  await expect(task).toContainText('Count the dots in each box. Then add or subtract the Roman numeral. Pick the box with the highest total.');
+  await expect(task).not.toContainText(old);
+  await answerBoth('Not quite. Count the dots in each box again. Then add or subtract the Roman numeral.');
+});
+
+for (const file of ['simulations.html', 'real-voices.html', 'reflection-adhd.html', 'reflection-dyslexia.html']) {
+  test(`${file}: no sideways scroll on a 360px phone, at normal and 200% text size`, async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 740 });
+    await page.goto(`/${file}`);
+    for (const size of ['100%', '200%']) {
+      await page.evaluate((s) => { document.documentElement.style.fontSize = s; }, size);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), size).toBeLessThanOrEqual(0);
+    }
+  });
+}
 
 function expectAtMostPerSecond(times, max) {
   for (let i = 0; i < times.length; i++) {
