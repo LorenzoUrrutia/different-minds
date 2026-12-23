@@ -2,10 +2,13 @@
 // State variables
 let hasStarted = false;
 let currentQuestionIndex = 0;
+let advanceTimerId = null; // the short wait between an answer and the next question
 let paused = false;
 let intensity = 'mild';
 let distractionEnabled = false;
 let isAdvancingQuestion = false;
+let finished = false; // true once the reflection shows; nothing may start again after that
+let refocusQuestion = false; // the pressed answer disappeared while a dialog was open
 
 // DOM elements
 let questionTextEl;
@@ -19,8 +22,8 @@ let interruptTextEl;
 let dismissInterruptBtnEl;
 let ambientAudioEl;
 let simHudEl;
-let taskContainerEl;
-let reflectionCardEl;
+let screensEl;
+let reflectionEl;
 
 // Distraction scheduler
 let toastIntervalId = null;
@@ -36,7 +39,7 @@ const toastMessages = [
   "Reminder: Math homework due tonight",
   "Class website: New assignment posted",
   "Text from Mom: What time is practice over?",
-  "Team chat: Quizlet link for vocab quiz",
+  "Team chat: Link to the vocab flashcards",
   "School app: Bus route delayed 10 minutes",
   "Coach: Practice starts 30 min earlier today",
   "Friend: Can you send me yesterday's notes?",
@@ -47,7 +50,7 @@ const toastMessages = [
   "Notification: Yearbook order deadline Friday",
   "Text from Dad: I'm here for pickup",
   "Club chat: Meeting after school in Room 203",
-  "New Snapchat from Messi"
+  "New photo message from a friend"
 ];
 
 // Interruption messages pool
@@ -79,7 +82,7 @@ const questions = [
   answers: ["Dog", "Cat", "Fish", "All equally"]
   },
   {
-  question: "In class, Jordan follows a different routine each day. On Monday, Jordan writes notes, then reads a page. On Tuesday, Jordan reads a page, then solves one problem. On Wednesday, Jordan writes notes, then reads a page, and then watches a YouTube video. On Thursday, Jordan reads a page, then solves one problem again. On Friday, Jordan writes notes, then solves one problem, then reads a page. On Saturday and Sunday, Jordan follows the same pattern he does on Monday. How many days total is Jordan's last activity reading a page?",
+  question: "In class, Jordan follows a different routine each day. On Monday, Jordan writes notes, then reads a page. On Tuesday, Jordan reads a page, then solves one problem. On Wednesday, Jordan writes notes, then reads a page, and then watches a video. On Thursday, Jordan reads a page, then solves one problem again. On Friday, Jordan writes notes, then solves one problem, then reads a page. On Saturday and Sunday, Jordan follows the same pattern he does on Monday. How many days total is Jordan's last activity reading a page?",
   answers: ["3", "4", "5", "6"]
   },
 ];
@@ -97,9 +100,8 @@ function setup() {
   dismissInterruptBtnEl = document.getElementById('dismissInterruptBtn');
   ambientAudioEl = document.getElementById('adhdAmbientAudio');
   simHudEl = document.getElementById('simHud');
-  taskContainerEl = document.getElementById('task-container');
-  reflectionCardEl = document.getElementById('reflectionCard');
-    if (reflectionCardEl) { reflectionCardEl.hidden = true; }
+  screensEl = document.getElementById('screens');
+  reflectionEl = document.getElementById('reflection');
 
   // Configure audio settings
   if (ambientAudioEl) {
@@ -130,11 +132,17 @@ function setup() {
   // Initialize the simulation
   initState();
   handleStart();
+
+  // Bring the task to the top of the window, so the effects cover it.
+  const heading = document.getElementById('task-h');
+  heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: 'start' });
 }
 
 function initState() {
   hasStarted = false;
   currentQuestionIndex = 0;
+  clearTimeout(advanceTimerId); // or an answer pressed just before Reset skips question 1
   paused = false;
   intensity = 'mild';
   distractionEnabled = false;
@@ -148,18 +156,15 @@ function initState() {
     answerButtonsEl.innerHTML = '';
   }
 
-  if (taskContainerEl) {
-    taskContainerEl.hidden = false;
+  if (screensEl) {
+    screensEl.hidden = false;
   }
   if (simHudEl) {
     simHudEl.hidden = false;
   }
-  if (reflectionCardEl) {
-    reflectionCardEl.hidden = true;
+  if (reflectionEl) {
+    reflectionEl.hidden = true;
   }
-
-  // Keep simulation page locked during task phase
-  document.body.style.overflow = 'hidden';
 
   // Clear toasts and interruption
   clearAllToasts();
@@ -211,21 +216,52 @@ function showQuestion() {
 
   // Display question text
   if (questionTextEl) {
-    questionTextEl.textContent = currentQuestion.question;
+    // The count is inside the text that gets keyboard focus, so screen readers read it with each new question.
+    const count = document.createElement('span');
+    count.className = 'question-count';
+    count.textContent = `Question ${currentQuestionIndex + 1} of ${questions.length}`;
+    questionTextEl.replaceChildren(count, ' ', currentQuestion.question);
   }
 
   // Clear and create answer buttons
+  const focusWasHere = focusIsLost() || answerButtonsEl.contains(document.activeElement);
   if (answerButtonsEl) {
     answerButtonsEl.innerHTML = '';
 
     currentQuestion.answers.forEach((answer) => {
       const btn = document.createElement('button');
-      btn.className = 'answer-btn';
+      btn.type = 'button';
+      btn.className = 'option answer-btn';
       btn.textContent = answer;
       btn.addEventListener('click', () => handleAnswerClick());
       answerButtonsEl.appendChild(btn);
     });
   }
+
+  // The first question's focus and position are handled by setup().
+  if (currentQuestionIndex > 0) showNewQuestion(focusWasHere);
+}
+
+// ---- Keyboard focus and scroll position when the question changes ----
+function focusIsLost() {
+  const el = document.activeElement;
+  return !el || el === document.body || !el.getClientRects().length; // a hidden button keeps focus for a moment
+}
+
+function bringQuestionIntoView() {
+  const top = questionTextEl.getBoundingClientRect().top;
+  if (top < 0 || top > window.innerHeight * 0.75) {
+    document.getElementById('task-h').scrollIntoView({ block: 'start' });
+  }
+}
+
+function showNewQuestion(moveFocus) {
+  if (document.querySelector('main').inert) {
+    refocusQuestion = true; // a dialog is open: wait until it closes
+  } else if (moveFocus) {
+    questionTextEl.focus({ preventScroll: true });
+  }
+  bringQuestionIntoView();
 }
 
 function handleAnswerClick() {
@@ -233,7 +269,7 @@ function handleAnswerClick() {
   isAdvancingQuestion = true;
 
   // Auto-advance to next question after brief delay
-  setTimeout(() => {
+  advanceTimerId = setTimeout(() => {
     currentQuestionIndex++;
     showQuestion();
   }, 200);
@@ -250,25 +286,38 @@ function handleReset() {
   initState();
   // Start again from question 1, the same way the simulation starts after Start.
   handleStart();
+  bringQuestionIntoView();
 }
 
 function showCompletionMessage() {
-  // Stop distractions when completed
+  // Stop everything for good: after this, Pause, Resume and Esc can't restart it.
+  finished = true;
+  hasStarted = false;
+  distractionEnabled = false;
   stopDistractionScheduler();
   clearAllToasts();
+  document.body.classList.remove('sim-shake');
+  // An interruption can open just before the end. Close it as a dialog, or the page stays inert.
+  hideInterrupt();
+  SimSafety.closeModal(interruptOverlayEl);
 
   if (ambientAudioEl) {
     ambientAudioEl.pause();
   }
 
-  if (taskContainerEl) {
-    taskContainerEl.hidden = true;
+  if (screensEl) {
+    screensEl.hidden = true;
   }
   if (simHudEl) {
     simHudEl.hidden = true;
   }
-  // Navigate to standalone reflection page instead of revealing inline panel
-  window.location.href = 'reflection-adhd.html';
+  if (reflectionEl) {
+    reflectionEl.hidden = false;
+  }
+  const heading = document.getElementById('reflection-h');
+  if (document.querySelector('main').inert) refocusQuestion = true; // the pause menu is open
+  else heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: 'start' });
 }
 
 // Control handlers
@@ -276,7 +325,7 @@ function handlePause() {
   paused = !paused;
   
   // Pause/resume audio
-  if (ambientAudioEl) {
+  if (ambientAudioEl && !finished) {
     if (paused) {
       ambientAudioEl.pause();
     } else {
@@ -519,3 +568,57 @@ function applyTaskSwitchingFriction() {
     
   }, blurDuration);
 }
+
+// ---- Sound button, dialogs and the shared safety layer ----
+document.getElementById('muteBtn').addEventListener('click', (e) => {
+  const audio = document.getElementById('adhdAmbientAudio');
+  audio.muted = !audio.muted;
+  e.currentTarget.textContent = audio.muted ? 'Unmute' : 'Mute';
+});
+document.getElementById('againBtn').addEventListener('click', () => window.location.reload());
+
+// Treat the interruption as a real dialog: move focus in, then back out.
+const interruptDialog = document.getElementById('interruptOverlay');
+new MutationObserver(() => {
+  if (interruptDialog.classList.contains('hidden')) {
+    const y = window.scrollY; // returning focus must not scroll the page away from where the reader was
+    SimSafety.closeModal(interruptDialog);
+    window.scrollTo(0, y);
+  } else {
+    SimSafety.openModal(interruptDialog, document.getElementById('dismissInterruptBtn'));
+  }
+}).observe(interruptDialog, { attributes: true, attributeFilter: ['class'] });
+
+// When the last dialog closes and the button that had focus is gone, focus the
+// question that replaced it, or the reflection.
+new MutationObserver(() => {
+  if (document.querySelector('main').inert || !refocusQuestion) return;
+  refocusQuestion = false;
+  if (focusIsLost()) document.getElementById(finished ? 'reflection-h' : 'question-text').focus({ preventScroll: true });
+}).observe(document.querySelector('main'), { attributes: true, attributeFilter: ['inert'] });
+
+// Esc first closes the phone menu if it's open there, and pauses only on the next press.
+let escClosedMenu = false;
+document.addEventListener('keydown', (e) => {
+  escClosedMenu = !!e.target.closest('.topnav') && !!document.querySelector('.menu-btn[aria-expanded="true"]');
+}, true);
+
+SimSafety.init({
+  name: 'ADHD',
+  warningPoints: [
+    '<strong>Play classroom background sound.</strong> You can turn it off with the Mute button.',
+    'Show notification pop-ups and give the screen a small shake.',
+    'Interrupt you with messages you have to dismiss while you answer questions.',
+  ],
+  note: 'This is an approximation. The sound, pop-ups and shaking are effects added for this page.',
+  start: () => setup(),
+  pause: () => { if (!paused) handlePause(); },
+  resume: () => { if (paused) handlePause(); },
+  isPaused: () => paused,
+  onEscape: () => {
+    if (escClosedMenu) return true;
+    if (!isInterruptVisible()) return false;
+    document.getElementById('dismissInterruptBtn').click();
+    return true;
+  },
+});
