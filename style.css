@@ -1843,6 +1843,7 @@ body.sim-calm .interrupt-overlay { animation: none !important; }
   .sim-reflection { width: calc(100vw - 36px); padding: 22px; }
   .sim-reflection :is(h1, h2, h3) { font-size: 1.12rem; }
   .sim-reflection .sim-reflection-body { font-size: 1.06rem; }
+  .sim-no-scroll:not(.sim-adhd-page, .sim-dyslexia-page) > #reflectionCard { max-height: calc(100vh - 140px); } /* leaves room for the Back button */
 }
 
 @media (max-width: 900px) {
