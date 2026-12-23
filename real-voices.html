@@ -1,73 +1,64 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Real Voices | Different Minds</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Real Voices | Different Minds</title>
+<link rel="stylesheet" href="design.css">
 </head>
-<body class="dark-site body-type">
-  <header class="topbar">
-    <div class="container">
-      <nav class="topnav">
-        <a href="index.html">About</a>
-        <a href="adhd.html">ADHD</a>
-        <a href="dyslexia.html">Dyslexia</a>
-        <a href="dyscalculia.html">Dyscalculia</a>
-        <a href="other-learning-differences.html">Other Differences</a>
-        <a href="simulations.html">Simulations</a>
-        <a href="real-voices.html" class="active" aria-current="page">Real Voices</a>
-      </nav>
-    </div>
-  </header>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-head"><nav class="topnav" aria-label="Main"><a class="brand" href="index.html">Different Minds</a><button type="button" class="btn btn--soft menu-btn" aria-expanded="false" aria-controls="menu" hidden>Menu</button><div class="nav-links" id="menu"><a href="index.html">About</a><a href="adhd.html">ADHD</a><a href="dyslexia.html">Dyslexia</a><a href="dyscalculia.html">Dyscalculia</a><a href="other-learning-differences.html">Other differences</a><a href="simulations.html">Simulations</a><a href="real-voices.html" aria-current="page">Real Voices</a></div></nav></header>
+<main id="main">
+<section class="hero--topic hero--sub hero--site" aria-labelledby="page-h"><div class="wrap">
+<p class="back"><a href="index.html">Back to the home page</a></p>
+<h1 id="page-h">Real Voices</h1>
+<p class="lede">A page for people with learning differences, and for parents and teachers, to tell their stories in their own words.</p>
+</div></section>
 
-  <section class="page-hero page-hero--voices">
-    <div class="page-hero-inner">
-      <h1 class="page-hero-title">Real Voices</h1>
-      <p class="page-hero-sub">Hear from people with ADHD, dyslexia and dyscalculia, in their own words.</p>
-    </div>
-  </section>
+<section class="band" id="why" aria-labelledby="why-h"><div class="wrap">
+<h2 id="why-h">Why this page is here</h2>
+<p>The rest of this site explains learning differences and has simulations to try. Neither one can tell you what a particular person's days are like. This page is for hearing that from the person.</p>
+</div></section>
 
-  <main class="about-body">
+<!-- js/real-voices.js shows one of the three data-voices blocks: "ready" when js/voices-data.js
+     has a story that can be shown, "empty" when it has none, "failed" when it didn't load. -->
+<section class="band band--navy-tint" id="stories" aria-labelledby="stories-h"><div class="wrap">
+<h2 id="stories-h">Stories</h2>
+<div data-voices="empty" hidden>
+<p>Stories are coming, but there aren't any here yet. Each one will be shared only with the person's permission.</p>
+<p>Until then, you can <a href="index.html#topics">choose a learning difference to read about</a> or <a href="simulations.html">try a simulation</a>.</p>
+</div>
+<div data-voices="failed" hidden>
+<p>The stories could not be loaded.</p>
+</div>
+<div data-voices="ready" hidden>
+<p>Every story here is shared with the person's permission.</p>
+<div class="voices-filters" role="group" aria-labelledby="voices-filter-label">
+<p id="voices-filter-label">Show stories about:</p>
+<div class="voices-filter-row">
+<button class="btn btn--soft voices-filter" type="button" data-condition="all" aria-pressed="true">All</button>
+<button class="btn btn--soft voices-filter" type="button" data-condition="adhd" aria-pressed="false">ADHD</button>
+<button class="btn btn--soft voices-filter" type="button" data-condition="dyslexia" aria-pressed="false">Dyslexia</button>
+<button class="btn btn--soft voices-filter" type="button" data-condition="dyscalculia" aria-pressed="false">Dyscalculia</button>
+<button class="btn btn--soft voices-filter" type="button" data-condition="other" aria-pressed="false">Other</button>
+</div>
+</div>
+<p class="voices-status" id="voices-status" role="status"></p>
+<ul class="voices-grid" id="voices-grid" aria-labelledby="stories-h"></ul>
+</div>
+<noscript><p>This part of the page needs JavaScript. Stories are shared here only with the person's permission.</p></noscript>
+</div></section>
 
-    <section class="about-section" aria-labelledby="voices-intro-heading">
-      <h2 class="about-heading" id="voices-intro-heading">Why these stories are here</h2>
-      <p>The rest of this site explains learning differences and lets you try simulations of them. This page is for hearing from real people who live with them: students, parents and teachers, in their own words.</p>
-      <p>Every story here is shared with the permission of the person who wrote it.</p>
-    </section>
-
-    <section class="about-section" aria-labelledby="stories-heading">
-      <h2 class="about-heading" id="stories-heading">Stories</h2>
-
-      <div class="voices-filters" role="group" aria-labelledby="voices-filter-label">
-        <p class="voices-filter-label" id="voices-filter-label">Show stories about:</p>
-        <div class="voices-filter-row">
-          <button class="voices-filter" type="button" data-condition="all" aria-pressed="true">All</button>
-          <button class="voices-filter" type="button" data-condition="adhd" aria-pressed="false">ADHD</button>
-          <button class="voices-filter" type="button" data-condition="dyslexia" aria-pressed="false">Dyslexia</button>
-          <button class="voices-filter" type="button" data-condition="dyscalculia" aria-pressed="false">Dyscalculia</button>
-          <button class="voices-filter" type="button" data-condition="other" aria-pressed="false">Other</button>
-        </div>
-      </div>
-
-      <p class="voices-status" id="voices-status" role="status"></p>
-      <ul class="voices-grid" id="voices-grid" aria-labelledby="stories-heading"></ul>
-      <noscript><p>Turn on JavaScript to see the stories.</p></noscript>
-    </section>
-
-    <section class="about-section about-section--last" aria-labelledby="share-heading">
-      <h2 class="about-heading" id="share-heading">Share your story</h2>
-      <div class="voices-share">
-        <p id="share-note">Do you have ADHD, dyslexia or dyscalculia, or teach or parent someone who does? We would like to hear from you. We only share a story with the permission of the person who wrote it.</p>
-        <p>[Placeholder: how stories will be collected, and how permission is recorded, including a parent's or guardian's permission for anyone under 18.]</p>
-        <button class="cta-button voices-share-button" type="button" aria-disabled="true" aria-describedby="share-note">Share your story (coming soon)</button>
-      </div>
-    </section>
-
-  </main>
-
-  <script src="js/site.js"></script>
-  <script src="js/voices-data.js"></script>
-  <script src="js/real-voices.js"></script>
+<section class="band" id="share" aria-labelledby="share-h"><div class="wrap">
+<h2 id="share-h">Share your story</h2>
+<p>Do you have a learning difference, or are you the parent or teacher of someone who does? We would like to hear from you, but there's no way to send in a story yet. When there is, this page will say how.</p>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap"><nav aria-label="Every page on this site" class="foot-grid"><div><h2>Learning differences</h2><h3>ADHD</h3><ul><li><a href="adhd.html">ADHD overview</a></li><li><a href="adhd-inattentive.html">Predominantly inattentive type</a></li><li><a href="adhd-hyperactive-impulsive.html">Predominantly hyperactive-impulsive type</a></li><li><a href="adhd-combined.html">Combined type</a></li><li><a href="adhd-eval.html">ADHD evaluation</a></li></ul><h3>Dyslexia</h3><ul><li><a href="dyslexia.html">Dyslexia overview</a></li><li><a href="dyslexia-spectrum.html">Dyslexia signs and symptoms</a></li><li><a href="dyslexia-eval.html">Dyslexia evaluation</a></li></ul><h3>Dyscalculia</h3><ul><li><a href="dyscalculia.html">Dyscalculia overview</a></li><li><a href="dyscalculia-symptoms.html">Dyscalculia signs and symptoms</a></li><li><a href="dyscalculia-eval.html">Dyscalculia evaluation</a></li></ul></div><div><h2>More learning differences</h2><ul><li><a href="other-learning-differences.html">Other learning differences</a></li><li><a href="dysgraphia.html">Dysgraphia</a></li><li><a href="speech-language.html">Speech and language disorders</a></li><li><a href="processing-speed.html">Slow processing speed</a></li></ul><h3>Related skills</h3><ul><li><a href="executive-function.html">Executive function</a></li></ul></div><div><h2>Simulations</h2><ul><li><a href="simulations.html">All simulations</a></li><li><a href="sim-adhd.html">ADHD simulation</a></li><li><a href="sim-dyslexia.html">Dyslexia simulation</a></li><li><a href="sim-dyscalculia.html">Dyscalculia simulation</a></li></ul><h3>After a simulation</h3><ul><li><a href="reflection-adhd.html">ADHD reflection</a></li><li><a href="reflection-dyslexia.html">Dyslexia reflection</a></li></ul></div><div><h2>About the site</h2><ul><li><a href="index.html">About this project</a></li><li><a href="real-voices.html">Real Voices</a></li></ul></div></nav><p class="foot-note">Different Minds is a student capstone project. Simulations are approximations, not a diagnosis or the real experience.</p></div></footer>
+<script src="js/site.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/voices-data.js"></script>
+<script src="js/real-voices.js"></script>
 </body>
 </html>

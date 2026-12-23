@@ -121,15 +121,53 @@ test('"Read more" expands the full story and is announced as expanded', async ({
   await expect(page.locator('.voice-card', { hasText: 'Quote B' }).getByRole('button')).toHaveCount(0);
 });
 
-test('the shipped data file has only obvious placeholders, including one under Other', async ({ page }) => {
+// The page while js/voices-data.js has no real story. When the first approved story is
+// added, this test and the next one need new data: ask Lorenzo.
+test('the shipped data file has only obvious placeholders, and none of them show', async ({ page }) => {
   await page.goto('/real-voices.html');
-  await expect(cards(page)).toHaveCount(4);
-  for (const quote of await page.locator('.voice-quote').allTextContents()) {
-    expect(quote.trim()).toMatch(/^\[Placeholder: .+\]$/);
-  }
-  await page.getByRole('button', { name: 'Other' }).click();
+  // @ts-ignore
+  const quotes = await page.evaluate(() => window.REAL_VOICES.map((s) => s.quote));
+  expect(quotes).toHaveLength(4);
+  for (const quote of quotes) expect(quote.trim()).toMatch(/^\[Placeholder: .+\]$/);
+  await expect(page.locator('.voice-card')).toHaveCount(0);
+  await expect(page.locator('main')).not.toContainText(/[[\]]|placeholder/i);
+});
+
+for (const query of ['', '?condition=adhd', '?condition=other']) {
+  test(`with no stories, real-voices.html${query} says they are coming, with permission, and has no filters`, async ({ page }) => {
+    await page.goto(`/real-voices.html${query}`);
+    const stories = page.getByRole('region', { name: 'Stories' });
+    await expect(stories.getByText('Stories are coming')).toBeVisible();
+    await expect(stories.getByText("only with the person's permission")).toBeVisible();
+    // Nothing empty is left for a screen reader or the keyboard either.
+    await expect(stories.getByRole('button')).toHaveCount(0);
+    await expect(stories.getByRole('list')).toHaveCount(0);
+    await expect(stories.getByRole('status')).toHaveCount(0);
+    await expect(page.getByText('Every story here')).toBeHidden();
+  });
+}
+
+test('placeholders stay hidden when a real story is added, and the filters come back', async ({ page }) => {
+  const mixed = [
+    TEST_STORIES[0],
+    { ...TEST_STORIES[1], id: 'placeholder-entry' },
+    { ...TEST_STORIES[2], strength: '[Placeholder: a strength]' },
+  ];
+  await page.route('**/js/voices-data.js', (route) =>
+    route.fulfill({ contentType: 'application/javascript', body: `window.REAL_VOICES = ${JSON.stringify(mixed)};` }));
+  await page.goto('/real-voices.html');
   await expect(cards(page)).toHaveCount(1);
-  await expect(cards(page).locator('.voice-quote')).toHaveText('[Placeholder: student quote about dysgraphia]');
+  await expect(cards(page)).toContainText('Quote A');
+  await expect(page.locator('#voices-status')).toHaveText('Showing 1 story.');
+  await expect(page.locator('.voices-filter:visible')).toHaveCount(5);
+  await expect(page.getByText('Stories are coming')).toBeHidden();
+});
+
+test('the page says so when the stories fail to load', async ({ page }) => {
+  await page.route('**/js/voices-data.js', (route) => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.goto('/real-voices.html');
+  await expect(page.getByText('The stories could not be loaded.')).toBeVisible();
+  await expect(page.locator('.voices-filter:visible')).toHaveCount(0);
 });
 
 for (const [file, condition, label] of [
@@ -141,7 +179,8 @@ for (const [file, condition, label] of [
     await page.goto(`/${file}`);
     const link = page.getByRole('link', { name: `Hear from people with ${label}`, includeHidden: true });
     await expect(link).toHaveAttribute('href', `real-voices.html?condition=${condition}`);
-    await page.goto(`/${await link.getAttribute('href')}`);
+    // With stories to show, the link opens them filtered. (The shipped data has none yet.)
+    await openWithTestStories(page, `?condition=${condition}`);
     await expect(page.locator(`.voices-filter[data-condition="${condition}"]`)).toHaveAttribute('aria-pressed', 'true');
     const shown = page.locator('.voices-grid-item:not([hidden])');
     expect(await shown.count()).toBeGreaterThan(0);

@@ -1,6 +1,7 @@
 // Real Voices page: builds the story cards from window.REAL_VOICES
-// (js/voices-data.js), shows only stories with consent, and runs the
-// condition filter and the "Read more" toggles.
+// (js/voices-data.js), shows only real stories with consent, and runs the
+// condition filter and the "Read more" toggles. With no story to show, the
+// page says that stories are coming, and there are no filters or cards.
 document.addEventListener('DOMContentLoaded', () => {
   const grid = document.getElementById('voices-grid');
   const status = document.getElementById('voices-status');
@@ -8,6 +9,19 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!grid || !status) return;
 
   const CONDITIONS = { adhd: 'ADHD', dyslexia: 'Dyslexia', dyscalculia: 'Dyscalculia', other: 'Other' };
+
+  // Shows the part of the page that fits the data: 'ready', 'empty' or 'failed'.
+  function showState(state) {
+    document.querySelectorAll('[data-voices]').forEach((part) => {
+      part.hidden = part.dataset.voices !== state;
+    });
+  }
+
+  // Placeholder entries in the data file are never shown.
+  function isPlaceholder(story) {
+    return /^placeholder/i.test(String(story.id || ''))
+      || Object.values(story).flat().some((value) => /\[placeholder/i.test(String(value)));
+  }
 
   // A story is shown only with consent === true and a consent date.
   function hasConsent(story) {
@@ -59,7 +73,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const item = el('li', 'voices-grid-item');
     item.dataset.conditions = conditions.join(' ');
 
-    const card = el('article', `voice-card voice-card--${main}`);
+    const card = el('article', 'voice-card');
+    if (main !== 'other') card.dataset.topic = main; // sets the topic color
     const personId = `voice-${slug}-person`;
     card.setAttribute('aria-labelledby', personId);
 
@@ -77,12 +92,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const tags = el('ul', 'voice-tags');
     tags.setAttribute('aria-label', 'Conditions');
-    conditions.forEach((c) => tags.append(el('li', `voice-tag voice-tag--${c}`, CONDITIONS[c])));
+    conditions.forEach((c) => {
+      const tag = el('li', 'voice-tag', CONDITIONS[c]);
+      if (c !== 'other') tag.dataset.topic = c;
+      tags.append(tag);
+    });
     card.append(tags);
 
     const helps = asList(story.whatHelps);
     if (helps.length) {
-      card.append(el('h4', 'voice-subheading', 'What helps me'));
+      card.append(el('h4', '', 'What helps me'));
       if (helps.length === 1) {
         card.append(el('p', '', helps[0]));
       } else {
@@ -93,14 +112,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (story.strength) {
-      card.append(el('h4', 'voice-subheading', 'A strength I want people to know about'));
+      card.append(el('h4', '', 'A strength I want people to know about'));
       card.append(el('p', '', story.strength));
     }
 
     const fullStory = String(story.fullStory || '').trim();
     if (fullStory) {
       const regionId = `voice-${slug}-full`;
-      const toggle = el('button', 'voice-toggle', 'Read more');
+      const toggle = el('button', 'btn btn--soft voice-toggle', 'Read more');
       toggle.type = 'button';
       toggle.setAttribute('aria-expanded', 'false');
       toggle.setAttribute('aria-controls', regionId);
@@ -127,11 +146,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const stories = Array.isArray(window.REAL_VOICES) ? window.REAL_VOICES : null;
   if (!stories) {
-    status.textContent = 'The stories could not be loaded.';
+    showState('failed');
     return;
   }
 
-  stories.filter(hasConsent).forEach((story, i) => grid.append(buildCard(story, i)));
+  const shownStories = stories.filter((story) => !isPlaceholder(story) && hasConsent(story));
+  if (!shownStories.length) {
+    showState('empty');
+    return;
+  }
+  showState('ready');
+
+  shownStories.forEach((story, i) => grid.append(buildCard(story, i)));
   const items = Array.from(grid.children);
 
   function applyFilter(condition) {
