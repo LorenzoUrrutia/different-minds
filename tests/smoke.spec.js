@@ -87,3 +87,21 @@ test('an "On this page" link moves the keyboard to its section', async ({ page }
   await page.keyboard.press('Tab');
   expect(await page.evaluate(() => document.activeElement?.closest('section')?.id)).toBe('diagnosis');
 });
+
+// What search engines and shared links show.
+test('every page has its own title and description, and the same ones for sharing', async ({ page }) => {
+  const titles = new Set(), descriptions = new Set();
+  for (const file of pages) {
+    await page.goto(`/${file}`);
+    const meta = (/** @type {string} */ q) => page.locator(`head meta[${q}]`).getAttribute('content');
+    const title = await page.title(), description = (await meta('name="description"')) || '';
+    expect(title, file).toContain('Different Minds');
+    expect(description.length, file).toBeGreaterThan(50);
+    expect(description.length, file).toBeLessThanOrEqual(155);
+    expect(await meta('property="og:title"'), file).toBe(title);
+    expect(await meta('property="og:description"'), file).toBe(description);
+    titles.add(title); descriptions.add(description);
+  }
+  expect(titles.size).toBe(pages.length);
+  expect(descriptions.size).toBe(pages.length);
+});

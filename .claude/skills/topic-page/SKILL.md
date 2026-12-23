@@ -82,6 +82,8 @@ Start from the header, footer and section markup in `adhd.html`, then:
 - Load `design.css`, and `js/site.js`, `js/menu.js` and, if the page has myth
   cards, `js/deck.js`, at the end of `<body>`.
 - Set `data-topic` on `<main>`, and `<title>` to "<Topic> | Different Minds".
+- Keep the page's description and its two sharing tags (`og:title`,
+  `og:description`) in step with the page. Ask before changing a description.
 - The strip of text lines in the hero is ADHD only.
 - Images go in `img/`. If the topic has a simulation and no
   `img/sim-<topic>.png`, screenshot the simulation and add it.

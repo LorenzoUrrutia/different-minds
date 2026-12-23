@@ -101,7 +101,7 @@ const jobs = {
     const sorted = [...d.listed].sort((x, y) => { const [a, c] = order(x), [e, f] = order(y); return a - e || c.localeCompare(f); });
     say(d.listed.join() === sorted.join() && [...d.cited].sort().join() === [...d.listed].sort().join(), 'Read more lists exactly the cited sources, in order', `cited ${d.cited.join()} | listed ${d.listed.join()}`);
     say(!d.unlabelled, 'every section is named by its heading');
-    say(/ \| Different Minds$/.test(d.title), 'title', d.title);
+    say(/ \| Different Minds$|^Different Minds: /.test(d.title), 'title', d.title);
     console.log('info words per card explanation:', d.cards.join(', '), '\ninfo headings:\n  ' + d.headings.join('\n  '));
   },
 };
