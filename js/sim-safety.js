@@ -71,6 +71,7 @@
   function buildWarning(opts) {
     const calmFirst = reducedMotion;
     const points = opts.warningPoints.map((p) => `<li>${p}</li>`).join('');
+    const note = opts.note ? `<p>${opts.note}</p>` : ''; // optional: what the effects do and don't mean
     const standardBtn = '<button type="button" class="sim-safety-btn" data-start="standard">Start</button>';
     const calmBtn = '<button type="button" class="sim-safety-btn" data-start="calm">Start calmer version</button>';
     const node = el(`
@@ -81,6 +82,7 @@
           <div id="simWarningBody">
             <p>This simulation is meant to feel hard. It will:</p>
             <ul>${points}</ul>
+            ${note}
             <p>Press <kbd>Esc</kbd> at any time to pause or leave.</p>
             <p>The calmer version keeps the same tasks with less movement.${
               calmFirst ? ' Your device is set to reduce motion, so we suggest it.' : ''
