@@ -81,11 +81,13 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [x] ship-check skill: quick review before every push, full review of the whole site. Built and run in full December 23, 2026; results and 10 decisions in docs/ship-check-report.md.
   - [ ] Lorenzo: open the 27 source links that block automated checks (listed in the report).
   - [x] Descriptions and sharing titles on every page (December 23, 2026).
-  - [ ] Sharing picture and tab icon, if Lorenzo agrees. Left for later (Lorenzo, December 23, 2026).
-  - [ ] Still open from the ship-check report: whether docs/ stays public (3), saying how long each simulation takes (9), and easier wording on the hardest pages (10).
-- [x] Changes from Lorenzo's own walkthrough (December 23, 2026; docs/walkthrough-changes-report.md): simulation cards without pictures, clearer myth card results, blue simulations that open at the top of the page, one full reflection in each simulation (dyscalculia has its own now), and ship-check decisions 4 to 8.
-  - [ ] Lorenzo: check the changes and the decisions in that report before the push.
-  - [ ] Later: find a better back button.
+- [x] Changes from Lorenzo's own walkthrough (December 23, 2026; docs/walkthrough-changes-report.md): simulation cards without pictures, clearer myth card results, blue simulations that open at the top of the page, one full reflection in each simulation (dyscalculia has its own now), and ship-check decisions 4 to 8. Approved by Lorenzo, including the light blue. Live since December 23, 2026 (345bbb7) and checked on the live site.
+- Later (Lorenzo, December 23, 2026; numbers are decisions in docs/ship-check-report.md):
+  - [ ] Sharing picture and tab icon (2).
+  - [ ] Say how long each simulation takes, after timing a few real people (9).
+  - [ ] Easier wording on the hardest pages, starting with speech and language, then dysgraphia (10).
+  - [ ] Decide whether docs/ stays public (3).
+  - [ ] Find a better back button.
 - [ ] Push to GitHub
 
 ## Phase 5: Keep it trustworthy
