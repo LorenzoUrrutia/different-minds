@@ -233,3 +233,146 @@ Numbers in brackets point to the decision list.
     card 4's wording and the one-sentence cards.
 13. **The logo test.** **Recommend:** point it at a page that still has the old
     logo, until every page is rebuilt.
+
+## Update: second round (December 22, 2026)
+
+Lorenzo accepted the recommendations on decisions 2 to 13. This round applied
+them and improved the five newer pages. Nothing was pushed.
+
+**Committed:** design.css fixes (9ec5c04), facts.md corrections and G42, G43
+(2e538db), logo test (3eb2b63), topic-page skill and `tools/check-page.js`
+(9adcfb8), .gitignore (7b90b62), and the roadmap.
+
+**Committed after Lorenzo's go-ahead, the same day:** the five pages, the
+simulation text, the figure layout in design.css, one note in facts.md, the
+figure note in the design-review skill, and this section.
+
+### Old and new openings
+
+**Dyslexia**
+- Hero, old: Dyslexia is a specific learning disability that makes it hard to read words, spell them, or both. [1] [1b]
+- Hero, new: Dyslexia makes it hard to read words, spell them, or both. [1] [1b]
+- First paragraph, old: The difficulty can be with accuracy, speed or both, and it varies by writing system. [1] [1b] In languages where letters and sounds match more consistently, such as Spanish and Italian, problems with speed are more common than problems with accuracy. [1b] [1c] [3]
+- First paragraph, new: People with dyslexia may read or spell words slowly, get them wrong, or both. [1] [1b] Some people have more severe difficulties than others. [1] Dyslexia is lifelong, [3] [9] but many people with dyslexia can learn to read and write well if they get proper help. [9]
+
+**Dyscalculia**
+- Hero, old: Understood describes dyscalculia as a lifelong learning disorder that makes it hard to understand math concepts and work with numbers. [91]
+- Hero, new: With dyscalculia, math ideas are hard to understand and numbers are hard to work with. [91]
+- First paragraph, old: People with dyscalculia have marked, persistent problems with basic arithmetic and with knowing math facts, such as the multiplication table. [21] Understood says even the most basic skills can be hard, such as telling which number is bigger or estimating an amount. [91]
+- First paragraph, new: The website Understood says even the most basic skills can be hard, such as telling which number is bigger or estimating an amount. It describes dyscalculia as a lifelong learning disorder. [91]
+
+**Dysgraphia**
+- Hero, old: The International Dyslexia Association says dysgraphia is a specific learning disability. It describes dysgraphia as impaired letter writing by hand, or "disabled handwriting." [48]
+- Hero, new: Dysgraphia mainly affects writing. [106] One of the main signs is messy handwriting. [26]
+- First paragraph, old: The International Dyslexia Association says impaired handwriting can get in the way of learning to spell words in writing and of writing speed. A child with dysgraphia may have impaired handwriting only, impaired spelling only (without reading problems), or both. [48]
+- First paragraph, new: The International Dyslexia Association says a child with dysgraphia may have trouble with handwriting only, with spelling only (without reading problems), or with both. Trouble with handwriting can get in the way of learning to spell words in writing and of writing speed. [48]
+
+**Speech and language**
+- Hero, old: A speech disorder usually means trouble producing certain sounds accurately. A language disorder can mean trouble understanding what's being said, trouble communicating your own thoughts, or both at the same time. [34] [36]
+- Hero, new: A speech disorder usually makes it hard to say certain sounds correctly. A language disorder can make it hard to understand what people say, to share your own thoughts, or both. [34] [36]
+- First paragraph, old: A child can pronounce words correctly and still have poor language. [36]
+- First paragraph, new: A child can say words correctly and still have trouble with language. [36]
+
+**Slow processing speed**
+- Hero, old: Slow processing speed is when people need a lot of time to take in, make sense of, and respond to information. [39]
+- Hero, new: People with slow processing speed need a lot of time to take in information, make sense of it and respond to it. [39]
+- First paragraph, old: Slow processing speed is a lifelong challenge that doesn't go away with age. It often occurs along with ADHD. [39]
+- First paragraph, new: Slow processing speed is lifelong. People don't grow out of it, but strategies and supports can help make it easier to manage. It often occurs along with ADHD. [39]
+
+### New "What helps" text: dyslexia
+
+The International Dyslexia Association says it is important, at any age, to identify dyslexia and teach to the person's needs. Support with language and literacy is particularly effective before and during the early years of school. [1]
+
+**Teachers**
+
+The association says an approach called Structured Literacy helps students with dyslexia. It prepares them to decode words in an explicit and systematic way. [67] Decoding means sounding out words. [1c]
+
+To learn to recognize words automatically, students with dyslexia often need a lot of structured practice, and feedback that corrects mistakes right away. [9]
+
+Changes at school can include: [9]
+
+- extra time
+- help with note-taking
+- modified assignments
+- audiobooks, or computer programs that read text aloud
+- writing on a computer
+- other ways to show what they've learned
+
+**Parents**
+
+Families can get an evaluation for free at school. [70]
+
+Students found eligible for special education under the Individuals with Disabilities Education Act (IDEA), a federal law, get an individualized education program (IEP). A child with dyslexia may not always qualify. [103]
+
+Some children with dyslexia have a Section 504 plan instead. They need certain accommodations and modifications, such as extended time, but don't need special education services to benefit from the regular curriculum. Section 504 is a federal civil rights law that protects people with disabilities from discrimination. [103]
+
+This site isn't legal advice. Families can check with their school or a disability rights organization.
+
+### New "What helps" text: dyscalculia
+
+Understood says dyscalculia doesn't just go away, but teaching approaches can make learning math easier. In daily life, simple tools such as a calculator or a timer can help too. [91]
+
+**Teachers**
+
+A 2021 guide from the U.S. Department of Education is for teachers who give extra math help, in small groups or one-on-one, to struggling students in kindergarten through 6th grade. It doesn't mention dyscalculia by name. It recommends: [24]
+
+- teaching in a systematic way
+- using clear, concise math language
+- showing math with well-chosen objects and pictures, such as base 10 blocks or simple drawings
+- using the number line
+- teaching word problems deliberately
+- regular timed activities, as one way to build fluency
+
+Understood says accommodations (supports at school) can include graphic organizers, extra time to finish work, and using a calculator on tests. [91]
+
+**Parents**
+
+Understood says public schools evaluate children for dyscalculia for free. [91]
+
+It also says dyscalculia can lower self-esteem and limit choices later in life, and that support at school can help prevent this. [91]
+
+The American Psychiatric Association says multisensory instruction is often part of treatment for dyscalculia. The goal is to help kids understand math ideas. [88] This kind of teaching has kids use their senses to learn. [91]
+
+### Dyscalculia simulation: before and after
+
+- Screen-reader description. Removed: "It shows how numbers and symbols can feel unstable."
+- Reflection in the HTML, before: "...can feel unstable or harder to process. For many people with dyscalculia that is every math class, every bill to pay, every time someone asks them to split the check at a restaurant. And unlike you, they cannot reset and try again with a clear head."
+- After: "...can feel harder to process. And unlike you, people with dyscalculia cannot reset and try again with a clear head."
+- Results message in js/sim-dyscalculia.js (this replaces the HTML text, so it is what visitors see), before: "can feel unstable or harder to process". After: "can feel harder to process".
+
+### Fact-checker's findings
+
+Round 1 found no wrong numbers, ages, countries or citation numbers.
+- One sentence changed its source's meaning (dyslexia, practice "before they recognize words automatically"). Fixed.
+- The 504 plan sentence on dyslexia left out part of the source's condition. Fixed.
+- About ten sentences were too close to their source's wording. Reworded.
+- Dyscalculia: the federal guide never uses the word "dyscalculia". The page now says so.
+- DLD caption: the studies are estimates. It now says "are estimated to have DLD".
+
+Round 2 found no errors in meaning, numbers, scope or citations, and two unclear
+credits on dyscalculia. Both now name Understood. Those last edits, and
+shortening the guide sentence to "It doesn't mention dyscalculia by name", came
+after round 2 and use its suggested credits.
+
+### Checks
+
+- `npm test`: all 209 passed on the final text, run in three parts, each with exit code 0.
+- `tools/check-page.js` on all six pages: no failures (axe, keyboard focus, links, sources, sideways scroll at phone width and 200% text).
+- Six pages compared side by side at 1440px and 390px. Screenshots replaced under the same names.
+- Not checked: a real screen reader, or any browser other than Chrome.
+
+### Small choices made
+
+- "What helps" comes before the quiz, as on ADHD, so the section colors after it swapped. The dyscalculia simulation box now uses ADHD's tinted style.
+- Beside the figures, the paragraph with the numbers goes last, so on a phone it sits right above the figure.
+- DLD figure labels are shorter: age, country and percentage. The caption explains the squares.
+- Dysgraphia cards 3 and 4 dropped two older supporting sentences when the new sources went in, to stay short.
+- The IDA fact sheet used on dysgraphia card 3 is about dyslexia "and other learning disabilities". The card says so.
+
+### Decisions for you
+
+1. **Rest of the dyscalculia simulation text.** Unsupported claims remain: "cannot reset and try again with a clear head", anxiety that builds up, "a fear of looking incompetent", and numbers feeling "less consistent". "That kind of constant numerical confusion" also has nothing to refer to now. `simulations.html` line 73 still says "feel slightly unstable" and that many people feel this hesitation every day. Recommendation: rewrite all of it from checked facts.
+2. **DLD caption.** You accepted "about how many have DLD". Keep the added "are estimated to"? Recommendation: yes.
+3. **Fact C3** (how many boys and girls have dyscalculia) credits the German guideline, but the claim is the article authors', the same problem as C2. Recommendation: correct it.
+4. **School changes list on dyslexia** comes from a 2007 source. Recommendation: check it against the International Dyslexia Association's 2020 sheet [118] and switch if it covers the list.
+5. **Source [23]** was checked by its abstract and Crossref record only. Recommendation: open the full article through a library.
