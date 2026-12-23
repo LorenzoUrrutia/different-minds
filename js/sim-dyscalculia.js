@@ -6,7 +6,6 @@ let animationTimerId = null;
 const totalTasks = 2;
 const totalSymbolRounds = 3;
 const totalQuantityRounds = 3;
-const taskDurationHint = 'Take your time. The full simulation usually takes about 2–3 minutes.';
 
 const intensityMap = {
   mild: { tickMs: 260, amp: 1.2, chance: 0.06 },
@@ -83,16 +82,11 @@ function buildAnswerChoices(correctValue) {
 }
 
 function clearTaskEffects() {
-  const unstableEls = simTaskAreaEl.querySelectorAll('.unstable-number, .unstable-expression, .unstable-dots, .number-line-shell, .line-marker, .dot');
+  const unstableEls = simTaskAreaEl.querySelectorAll('.unstable-dots, .dot');
   unstableEls.forEach((el) => {
     el.style.transform = '';
-    el.style.filter = '';
     el.style.opacity = '';
     el.style.gap = '';
-  });
-  const ticks = simTaskAreaEl.querySelectorAll('.number-line-tick');
-  ticks.forEach((tick) => {
-    tick.style.opacity = '';
   });
 }
 
@@ -200,50 +194,9 @@ function renderTask() {
   }
 }
 
-function renderNumberComparisonTask() {
-  const pair = [7, 9];
-  simTaskAreaEl.innerHTML = `
-    <div class="dyscalc-task-card" data-task="compare">
-      <h3>Number Comparison</h3>
-      <p>Which number is larger?</p>
-      <div class="compare-row">
-        <button type="button" class="dyscalc-option-btn unstable-number" data-value="${pair[0]}">${pair[0]}</button>
-        <button type="button" class="dyscalc-option-btn unstable-number" data-value="${pair[1]}">${pair[1]}</button>
-      </div>
-      <p class="task-feedback" id="taskFeedback">Select one option.</p>
-      <button type="button" class="cta-button" id="nextTaskBtn" disabled>Next Task</button>
-    </div>
-  `;
-
-  const buttons = simTaskAreaEl.querySelectorAll('.dyscalc-option-btn');
-  const feedback = document.getElementById('taskFeedback');
-  const nextBtn = document.getElementById('nextTaskBtn');
-
-  buttons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      buttons.forEach((b) => b.classList.remove('selected'));
-      btn.classList.add('selected');
-      const chosen = Number(btn.dataset.value);
-      const isCorrect = chosen === Math.max(...pair);
-      if (feedback) {
-        feedback.textContent = isCorrect
-          ? 'You picked the larger number.'
-          : 'This choice is understandable under instability. Review and continue when ready.';
-      }
-      if (nextBtn) nextBtn.disabled = false;
-    });
-  });
-
-  if (nextBtn) nextBtn.addEventListener('click', nextTask);
-}
-
 function renderSymbolInstabilityTask() {
-  const operatorPool = [
-    { symbol: '+', label: 'Addition (+)' },
-    { symbol: '-', label: 'Subtraction (-)' },
-    { symbol: '×', label: 'Multiplication (×)' }
-  ];
-  const intendedOp = operatorPool[Math.floor(Math.random() * operatorPool.length)].symbol;
+  const operatorPool = ['+', '-', '×'];
+  const intendedOp = operatorPool[Math.floor(Math.random() * operatorPool.length)];
 
   let leftNum;
   let rightNum;
@@ -418,20 +371,6 @@ function applyDistortionEffects() {
   const amp = settings.amp;
   const chance = settings.chance;
   const taskName = simTaskAreaEl.querySelector('.dyscalc-task-card')?.dataset.task;
-
-  if (taskName === 'compare') {
-    const nums = simTaskAreaEl.querySelectorAll('.unstable-number');
-    nums.forEach((num) => {
-      const x = randBetween(-amp, amp);
-      const y = randBetween(-amp * 0.6, amp * 0.6);
-      const scale = randBetween(0.98, 1.04);
-      const blur = randBetween(0, amp * 0.25);
-      const fade = randBetween(0.86, 1);
-      num.style.transform = `translate(${x}px, ${y}px) scale(${scale})`;
-      num.style.filter = `blur(${blur}px)`;
-      num.style.opacity = `${fade}`;
-    });
-  }
 
   if (taskName === 'symbol') {
     const operatorEl = document.getElementById('operatorEl');
