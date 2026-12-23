@@ -8,6 +8,11 @@
 //   - simple modal handling (focus in, focus back, background made inert)
 //
 // Each page calls SimSafety.init({...}) with small adapters for its simulation.
+//
+// Optional, for a simulation whose start card needs its own words and buttons:
+//   - bodyHtml: replaces the standard text of the card (warningPoints and note are then unused)
+//   - actions: [{ choice, label, calm }] replaces the two start buttons. With reduced
+//     motion, a calm action comes first. The choice is passed on to start(calm, choice).
 (function () {
   const reducedMotion = window.matchMedia
     ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -20,6 +25,7 @@
     init,
     openModal,
     closeModal,
+    openPauseMenu: null, // set by init, for a page with its own Pause button
   };
   window.SimSafety = SimSafety;
 
@@ -70,6 +76,7 @@
 
   function buildWarning(opts) {
     const calmFirst = reducedMotion;
+    if (opts.bodyHtml) return buildCustomWarning(opts, calmFirst);
     const points = opts.warningPoints.map((p) => `<li>${p}</li>`).join('');
     const note = opts.note ? `<p>${opts.note}</p>` : ''; // optional: what the effects do and don't mean
     const standardBtn = '<button type="button" class="sim-safety-btn" data-start="standard">Start</button>';
@@ -90,6 +97,26 @@
           </div>
           <div class="sim-safety-actions">
             ${calmFirst ? calmBtn + standardBtn : standardBtn + calmBtn}
+            <a class="sim-safety-btn sim-safety-btn--quiet" href="simulations.html">Go back</a>
+          </div>
+        </div>
+      </div>`);
+    node.querySelector('.sim-safety-btn').classList.add('sim-safety-btn--primary');
+    return node;
+  }
+
+  function buildCustomWarning(opts, calmFirst) {
+    const actions = calmFirst
+      ? [...opts.actions].sort((a, b) => Number(!!b.calm) - Number(!!a.calm))
+      : opts.actions;
+    const node = el(`
+      <div id="simWarning" class="sim-safety-overlay" role="dialog" aria-modal="true"
+           aria-labelledby="simWarningTitle" aria-describedby="simWarningBody">
+        <div class="sim-safety-card">
+          <h2 id="simWarningTitle">Before you start: ${opts.name} simulation</h2>
+          <div id="simWarningBody">${opts.bodyHtml}</div>
+          <div class="sim-safety-actions">
+            ${actions.map((a) => `<button type="button" class="sim-safety-btn" data-start="${a.choice}">${a.label}</button>`).join('')}
             <a class="sim-safety-btn sim-safety-btn--quiet" href="simulations.html">Go back</a>
           </div>
         </div>
@@ -122,18 +149,18 @@
     document.body.appendChild(pauseMenu);
     let pausedByMenu = false;
 
-    function start(calm) {
+    function start(calm, choice) {
       SimSafety.calm = calm;
       SimSafety.started = true;
       document.body.classList.toggle('sim-calm', calm);
       closeModal(warning);
       warning.remove();
-      opts.start(calm);
+      opts.start(calm, choice);
     }
 
     warning.addEventListener('click', (e) => {
       const btn = e.target.closest('[data-start]');
-      if (btn) start(btn.dataset.start === 'calm');
+      if (btn) start(btn.dataset.start === 'calm', btn.dataset.start);
     });
 
     function openPauseMenu() {
@@ -142,6 +169,8 @@
       pauseMenu.hidden = false;
       openModal(pauseMenu);
     }
+
+    SimSafety.openPauseMenu = openPauseMenu;
 
     function resumeFromMenu() {
       pauseMenu.hidden = true;

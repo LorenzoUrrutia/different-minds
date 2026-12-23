@@ -253,6 +253,47 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .sim-banner { display: grid; gap: var(--s4); align-items: center; background: var(--white); border-radius: var(--r-card); padding: var(--s4);
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 
+/* ---------- Dyslexia simulation: one screen at a time, a key of symbols, coded words */
+.story { font-size: 1.35rem; line-height: 2.1; max-width: 48ch; margin: var(--s3) 0; }
+.sym { width: 1.35em; height: 1.35em; vertical-align: -0.35em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sym .fill { fill: color-mix(in srgb, var(--topic-strong) 35%, var(--white)); }
+.sym .dot { fill: currentColor; }
+.coded { color: var(--topic-dark); }
+.coded .sym { margin-right: 0.12em; }
+.coded-group, .key li > span { white-space: nowrap; }
+.key { list-style: none; margin: 0 0 var(--s2); padding: var(--s2); background: var(--topic-tint); border-radius: var(--r-card);
+  display: grid; gap: var(--s1) var(--s2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); }
+.key li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s1); line-height: 1.3; }
+.key .sym { width: 1.7em; height: 1.7em; color: var(--topic-dark); }
+@media (forced-colors: active) { .key .sym { color: CanvasText; } }
+.practice { margin: 0 0 var(--s4); padding-left: var(--s3); }
+.practice li { margin-bottom: var(--s2); }
+.practice .coded { display: inline-block; min-width: 6.2em; font-size: 1.35rem; }
+.practice .btn { margin-right: var(--s2); }
+.question { border: 0; margin: 0 0 var(--s3); padding: 0; min-width: 0; }
+.question legend { padding: 0; font-weight: 700; }
+.question label { display: flex; align-items: center; gap: var(--s1); min-height: 44px; width: fit-content; cursor: pointer; }
+.question input { flex: none; width: 1.3rem; height: 1.3rem; margin: 0; accent-color: var(--topic-dark); }
+.question input:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.question .error { margin: 0; font-weight: 700; }
+.sim-bar { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s4); }
+.sim-bar[hidden] { display: none; }
+.result-col { border-top: 4px solid var(--topic-dark); padding-top: var(--s2); }
+.result-col dl, .result-col dd { margin: 0; }
+.result-col dt { margin-top: var(--s2); font-weight: 700; }
+
+/* ---------- Start card and pause menu (js/sim-safety.js). The background is solid, so a pause covers the story. */
+.sim-safety-overlay { position: fixed; inset: 0; z-index: 20; display: flex; overflow-y: auto; padding: var(--s2); background: var(--navy); }
+.sim-safety-overlay[hidden] { display: none; }
+.sim-safety-card { margin: auto; width: 100%; max-width: 42rem; min-width: 0; background: var(--white); border-radius: var(--r-card); padding: clamp(12px, 4vw, var(--s4)); }
+.sim-safety-card kbd { font: inherit; font-weight: 700; }
+.sim-safety-actions { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
+.sim-safety-btn { max-width: 100%; min-height: 44px; padding: 0.6rem 1.1rem; border: 0; border-radius: var(--r); background: var(--navy-soft); color: var(--navy);
+  font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; }
+.sim-safety-btn:hover { text-decoration: underline; }
+.sim-safety-btn--primary { background: var(--navy); color: var(--white); }
+.sim-safety-btn--quiet { background: none; text-decoration: underline; }
+
 /* ---------- Read more at the end: a plain numbered list, two columns when there is room */
 .reads { list-style: none; margin: var(--s3) 0 0; padding: 0; columns: 2 24rem; column-gap: var(--s6); }
 .read { position: relative; break-inside: avoid; border-top: 1px solid var(--navy-line); padding: 0.6rem 0 0.6rem 3rem; }
@@ -262,6 +303,9 @@ main[data-topic] .face a, .face a { color: var(--topic-on); }
 .read p:last-child { margin: 0; }
 
 @media (max-width: 40rem) {
+  /* three across, so the key and the story fit on one phone screen */
+  .key { grid-template-columns: repeat(auto-fill, minmax(min(100%, 5.6rem), 1fr)); padding: var(--s1); gap: var(--s1); font-size: 1rem; }
+  .story { margin: var(--s2) 0; line-height: 1.9; }
   .wrap { padding: 0 clamp(12px, 4vw, 24px); }
   .band { padding: var(--s5) 0; }
   .hero--home { padding: var(--s5) 0; }

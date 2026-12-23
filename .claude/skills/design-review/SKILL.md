@@ -119,6 +119,16 @@ Put the figure in a `.split` with the paragraphs it belongs to: beside them on d
 - `ul.list`: plain bullets in the dark shade, `--s1` between items. Use for signs and for what helps, when each item is a short phrase or one sentence.
 - `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above.
 
+### Dyslexia simulation
+Used on `sim-dyslexia.html`: the subpage hero, then one screen at a time.
+- Symbols (`.sym`): the site's line style on a 24 by 24 grid, one per sound, sized in em so they grow with the text. They must not look like letters, copy a real writing system, or mirror or rotate each other.
+- Key (`.key`): a tinted box with each symbol, its sound and an example word. It sits right above the story, three across on phones so the key and story fit on one screen. It never sticks or covers the story.
+- Coded word (`.coded`): symbols in the dark shade, always on one line. Screen readers get the separate sounds, never the word.
+- Story (`.story`): 1.35rem with extra line height. Questions (`.question`): a fieldset with 44px radio rows, and errors in bold words, not color.
+- Under each screen (`.sim-bar`): soft "Pause or leave" and "Skip to the reflection" buttons.
+- Results (`.result-col`): the two stories side by side on desktop, stacked on phones, each with a rule in the dark shade. Times and answers in words, no score.
+- Start card and pause menu (`.sim-safety-*`): a white card on solid navy, so a pause covers the story.
+
 ### Read more at the end
 The last section of a topic page, no sidebar. Numbered sources: number, organization and year, then a link named after the article. A plain list with a thin rule between entries and no boxes, in two columns when there is room and one on phones. Citations in the text link to these entries. The home page does the same under "Sources".
 
