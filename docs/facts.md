@@ -1962,7 +1962,7 @@ Not confirmed (don't use): stuttering and voice problems as types of speech diso
 | L4 | A spoken language disorder is a persistent difficulty in learning and using listening and speaking skills. | [34] |
 | L5 | Studies found DLD in 7.58% to 8.5% of 4- to 6-year-olds in the United Kingdom and China (Norbury et al., 2016; Wu et al., 2023), and in 6.4% of 10-year-olds in Australia (Calder et al., 2022). | [34] |
 
-On the site, L5 is shown as two grids of 100 children (about 8 and about 6 filled in), labelled with the exact percentages. The caption says "about how many", not "rounded to the nearest whole child", because 8.5% would normally round to 9 (Lorenzo, December 22, 2026).
+On the site, L5 is shown as two grids of 100 children (about 8 and about 6 filled in), labelled with the exact percentages. The caption says "about how many are estimated to have DLD", not "rounded to the nearest whole child", because 8.5% would normally round to 9 (Lorenzo, December 22, 2026). "Are estimated to" was added after the fact-check the same day; Lorenzo hasn't approved it yet.
 
 | ID | Fact | Source |
 | --- | --- | --- |
