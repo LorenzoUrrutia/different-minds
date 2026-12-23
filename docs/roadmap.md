@@ -80,7 +80,8 @@ For each page: list every factual claim, check whether it matches a checked fact
 ## Phase 4: Ship
 - [x] ship-check skill: quick review before every push, full review of the whole site. Built and run in full December 23, 2026; results and 10 decisions in docs/ship-check-report.md.
   - [ ] Lorenzo: open the 27 source links that block automated checks (listed in the report).
-  - [ ] Descriptions, sharing picture and tab icon, if Lorenzo agrees.
+  - [x] Descriptions and sharing titles on every page (December 23, 2026).
+  - [ ] Sharing picture and tab icon, if Lorenzo agrees.
 - [ ] Push to GitHub
 
 ## Phase 5: Keep it trustworthy

@@ -2,7 +2,7 @@
 
 December 23, 2026. All 24 pages. Nothing was pushed.
 
-**Result:** the site is in good shape. No false claims, no broken links, and every page works by keyboard and at 200% text. The check found one bug on every page, the skip link, and it is fixed. What is missing is mostly what people see before they open the site: descriptions, a sharing picture and a tab icon.
+**Result:** the site is in good shape. No false claims, no broken links, and every page works by keyboard and at 200% text. The check found one bug on every page, the skip link, and it is fixed. What is still missing is mostly what people see before they open the site: a sharing picture and a tab icon. (Descriptions were added the same day.)
 
 ## What passed
 
@@ -35,13 +35,13 @@ No existing test was changed.
 ## Still wrong, most important first
 
 1. **The docs folder is public.** Anyone can open docs/facts.md, docs/roadmap.md and these reports on the live site, and in the GitHub repository. Two first names stay in the roadmap's history. The commits also show your school email, as they always have.
-2. **Sharing a link shows almost nothing.** No page has a description, sharing title or sharing picture. A message shows "Home | Different Minds" at most. Search engines have to make up a summary.
+2. **A shared link has no picture.** Descriptions and sharing titles were added to every page on December 23, 2026 (decision 1). There is still no sharing picture.
 3. **No tab icon.** The browser shows a blank page symbol.
 4. **Real Voices is empty, and other pages point to it.** Three links say "Hear from people with ADHD" (or dyslexia, or dyscalculia) and lead to a page with no stories. Nearby text says the stories are still to come, but the page feels unfinished.
 5. **Some pages are hard for a middle school student.** By a standard reading formula, speech and language, dysgraphia and the three evaluation pages read at about grade 10 to 11. The ADHD, dyslexia and dyscalculia pages are at about 9 to 10. The simulations and slow processing speed are at about 5 to 8. The formula is rough, and long words like "dyscalculia" raise the number.
 6. **A few things differ between pages.**
    - Intensity is Mild, Moderate, Strong in the ADHD simulation and Mild, Medium, High in the dyscalculia one.
-   - "About" in the menu opens the home page, whose tab says "Home".
+   - "About" in the menu opens the home page.
    - The home page calls its source list "Sources". Every other page says "Read more".
    - The task name "Quantity Matching" doesn't describe the task, which is counting and comparing. That simulation also uses capitals in "Next Round" and "Finish Simulation".
    - Dyscalculia has no reflection page of its own. The other two simulations do.
@@ -101,7 +101,7 @@ Two others open but have changed. Understood's "Understanding ADHD and hyperfocu
 
 ## Decisions for Lorenzo
 
-1. **Add descriptions and sharing titles to every page?** Recommend yes. I would write one plain sentence per page from its opening line, for you to approve.
+1. **Add descriptions and sharing titles to every page?** Decided yes, December 23, 2026. Done, with a test. The home page's title changed too. The wording is in docs/page-descriptions-draft.md.
 2. **Which sharing picture and tab icon?** Recommend simple ones made from the site's own colors and lettering. I would show you two of each first.
 3. **Keep docs/ public?** Recommend publishing only the site's own files. The repository would still be public, so names and private notes should stay out of docs/ either way. Clearing the two names from the history means rewriting it, which I don't recommend for first names alone, unless either person asks.
 4. **Change the "Hear from people with..." links until there are stories?** Recommend "Go to the Real Voices page".
