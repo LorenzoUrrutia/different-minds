@@ -70,7 +70,8 @@ const jobs = {
       });
       if (!s) break; stops++; if (!s.ok) bad.push(s.name);
     }
-    say(!bad.length && stops > 10, `visible focus on ${stops} tab stops`, bad.join('; '));
+    // A simulation opens on its start card, which keeps Tab inside: only its few buttons count.
+    say(!bad.length && stops > (await p.locator('#simWarning').count() ? 1 : 10), `visible focus on ${stops} tab stops`, bad.join('; '));
   },
   async linksAndSources(b) {
     const p = await open(b, 1440);
@@ -86,7 +87,7 @@ const jobs = {
     }));
     const bad = [];
     for (const h of d.hrefs.filter((x) => !/^https?:/.test(x))) {
-      const [f, id] = h.split('#');
+      const [address, id] = h.split('#'), f = address.split('?')[0];
       if (!f) { if (!d.ids.includes(id)) bad.push(h); continue; }
       if (!fs.existsSync(f)) { bad.push(h); continue; }
       if (id && !fs.readFileSync(f, 'utf8').includes(`id="${id}"`)) bad.push(h);

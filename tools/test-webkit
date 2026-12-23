@@ -1,0 +1,17 @@
+#!/bin/sh
+# Run the main tests in WebKit, Safari's engine. Usage: tools/test-webkit [playwright options]
+# Playwright's WebKit for macOS 14 is an older build, so this works on a temporary
+# copy of the project and changes three things there. The real tests stay as they are.
+#   1. Playwright's request for a setting that build doesn't have (PushAPIEnabled) is left out.
+#   2. axe runs in one page. Its usual second, blank page never opens in that build.
+#   3. Tab is pressed as Option+Tab, which is how Safari reaches buttons and links
+#      unless "Press Tab to highlight each item on a webpage" is on in its settings.
+set -eu
+project=$(cd "$(dirname "$0")/.." && pwd)
+copy=$(mktemp -d)
+trap 'rm -rf "$copy"' EXIT
+rsync -a --exclude .git --exclude docs --exclude screenshots --exclude test-results "$project/" "$copy/"
+cd "$copy"
+sed -i '' 's/promises2\.push(session\.send("Page\.overrideSetting", { setting: "PushAPIEnabled"[^;]*;//' node_modules/playwright-core/lib/coreBundle.js
+sed -i '' -e 's/new AxeBuilder({ page\(: p\)\{0,1\} })/&.setLegacyMode(true)/' -e "s/'Tab'/'Alt+Tab'/g" -e "s/'Shift+Tab'/'Alt+Shift+Tab'/g" tests/*.spec.js
+npx playwright test -c playwright.browsers.config.js --project=webkit --workers=4 "$@"

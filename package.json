@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "test": "playwright test",
-    "test:browsers": "playwright test -c playwright.browsers.config.js",
+    "test:firefox": "playwright test -c playwright.browsers.config.js --project=firefox --workers=4",
+    "test:webkit": "tools/test-webkit",
     "serve": "http-server -p 8000 -c-1 ."
   },
   "devDependencies": {

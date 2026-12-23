@@ -22,11 +22,17 @@ PATTERNS = {
     "email address": r"[\w.+-]+@[\w-]+\.\w+",
     "phone number": r"\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b",
     "path on a computer": r"/Users/\w+|/home/\w+|/private/(?:tmp|var)|C:\\{1,2}Users",
-    "key or secret text": r"(?i)(?:api[_-]?key|secret|password|access[_-]?token)[\"']?\s*[:=]|ghp_\w{20}|github_pat_\w{10}|sk-[\w-]{20}|AKIA\w{16}|BEGIN [A-Z ]*PRIVATE KEY",
+    "key or secret text": r"(?i)(?:api[_-]?key|secret|passw(?:or)?d|token|private[_-]?key|access[_-]?key)[\w-]*[\"']?\s*[:=]|gh[pousr]_\w{20}|github_pat_\w{10}|sk-[\w-]{20}|AKIA\w{16}|BEGIN [A-Z ]*PRIVATE KEY",
     "street address": r"\b\d+ [A-Z]\w+ (?:Street|St|Avenue|Ave|Road|Rd|Lane|Drive)\b",
 }
 # Only whole email addresses can be waved through, never the other kinds.
 ALLOWED_EMAIL = re.compile(r"noreply@anthropic\.com|[\w.+-]+@example\.(?:com|org)")
+# Where each kind of file keeps names, places and notes.
+JPEG = (b"Exif\0\0", b"<x:xmpmeta", b"http://ns.adobe.com/xap")
+HIDDEN = {
+    ".png": (b"eXIf", b"tEXt", b"iTXt", b"zTXt"), ".jpg": JPEG, ".jpeg": JPEG, ".webp": (b"EXIF", b"XMP "),
+    ".pdf": (b"/Author", b"/Creator", b"/Metadata"), ".mp3": (b"ID3", b"TAG"),
+}
 found = 0
 
 
@@ -46,7 +52,7 @@ def self_test():
         "email address": ["pat" + "@school.org", "x noreply@anthropic.com pat" + "@school.org"],
         "phone number": ["212-555" + "-0100", "(212) 555" + "-0100"],
         "path on a computer": ["/Users" + "/pat/file", "C:" + "\\Users\\pat"],
-        "key or secret text": ['"api_key"' + ': "x"', "DB_PASSWORD" + "=x", "ghp" + "_" + "a" * 20],
+        "key or secret text": ['"api_key"' + ': "x"', "DB_PASSWORD" + "=x", "AWS_SECRET_ACCESS" + "_KEY=x", "ghp" + "_" + "a" * 20],
         "street address": ["12 Main" + " Street"],
     }
     for name, lines in samples.items():
@@ -68,16 +74,21 @@ for commit in commits:
             path = line[6:]
         elif line.startswith("+"):
             look(f"{commit} {path}", line[1:])
-    for path in git("show", "--format=", "--name-only", "-z", "--no-renames", "--diff-filter=AM", commit).split("\0"):
-        if re.search(r"\.(png|jpe?g|webp|pdf|mp3)$", path, re.I):
-            data = git("show", f"{commit}:{path}", raw=True)
-            for tag in (b"Exif\0\0", b"GPSLatitude", b"<x:xmpmeta", b"tEXt", b"iTXt"):
-                if tag in data:
-                    found += 1
-                    print(f"hidden text in a file ({tag.decode('latin1').strip(chr(0))}): {path} ({commit})")
+    for entry in git("show", "--format=", "--numstat", "-z", "--no-renames", commit).split("\0"):
+        added, _, path = entry.strip("\n").split("\t") if entry.count("\t") == 2 else ("", "", "")
+        if added != "-":
+            continue  # text, already read above
+        blob = subprocess.run(["git", "show", f"{commit}:{path}"], capture_output=True)
+        if blob.returncode:
+            continue  # deleted in this commit
+        kind = next((k for k in HIDDEN if path.lower().endswith(k)), None)
+        tags = [t for t in HIDDEN.get(kind, ()) if t in blob.stdout]
+        if tags or not kind:
+            found += 1
+            print(f"{'hidden text in' if kind else 'open by hand, can not scan'} {path} ({commit})")
 
-known = set(git("log", base, "--format=%ae").split())
-for address in sorted(set(git("log", f"{base}..HEAD", "--format=%ae").split())):
+known = set(git("log", base, "--format=%ae%n%ce").split())
+for address in sorted(set(git("log", f"{base}..HEAD", "--format=%ae%n%ce").split())):
     if address in known:
         print(f"note: author address {address} is already on public commits")
     else:

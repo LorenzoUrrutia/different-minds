@@ -48,8 +48,10 @@ there and say what you saw.
 
 ## Full
 Everything in Quick, on every page and every claim, plus:
-1. `npm run test:browsers` (Firefox and WebKit). If a browser is missing, ask
-   before installing it. Run heavy browser checks one at a time.
+1. `npm run test:firefox`, then `npm run test:webkit`, one after the other. If a
+   browser is missing, ask before installing it. One Firefox test is known to
+   fail: axe crashes Playwright's Firefox on the ADHD simulation's last screen
+   (docs/ship-check-report.md). Any other failure is new.
 2. `$NP node tools/check-site.js`: titles, descriptions, sharing tags, tab icon,
    weight and load time. Look into any page over 1 MB, or one much heavier than
    its siblings. Repeat with `BASE=` set to the live address for real speed.
