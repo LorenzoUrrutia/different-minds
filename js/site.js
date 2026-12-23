@@ -13,12 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
       history.replaceState(null, '', href);
-      // Citations move focus to the source, so keyboard and screen-reader
-      // users land on (and hear) the entry they followed.
-      if (a.classList.contains('cite')) {
-        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
-        target.focus({ preventScroll: true });
-      }
+      // Focus moves too, so keyboard and screen-reader users go on from the
+      // place they followed: a source, a section, or the main text (skip link).
+      if (!target.matches('a[href], button, input, select, textarea') && !target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
     }
   });
 });

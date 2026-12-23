@@ -66,3 +66,24 @@ for (const motion of ['reduce', 'no-preference']) {
     await expect(page.locator(target)).toBeFocused();
   });
 }
+
+// Following a link within the page moves keyboard focus too, so the next Tab goes on from there.
+test('the skip link takes the keyboard past the menu', async ({ page }) => {
+  for (const file of pages) {
+    await page.goto(`/${file}`);
+    await page.evaluate(() => document.querySelectorAll('[inert]').forEach((e) => { /** @type {HTMLElement} */ (e).inert = false; }));
+    await page.locator('a.skip').focus();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('main'), file).toBeFocused();
+    expect(await page.locator('main').evaluate((el) => getComputedStyle(el).outlineStyle), file).toBe('none');
+  }
+});
+
+test('an "On this page" link moves the keyboard to its section', async ({ page }) => {
+  await page.goto('/adhd.html');
+  await page.locator('main a[href="#diagnosis"]').first().focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#diagnosis')).toBeFocused();
+  await page.keyboard.press('Tab');
+  expect(await page.evaluate(() => document.activeElement?.closest('section')?.id)).toBe('diagnosis');
+});
