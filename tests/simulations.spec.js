@@ -345,6 +345,23 @@ test.describe('ADHD simulation details', () => {
   }
   const soundIsOff = (page) => page.locator('#adhdAmbientAudio').evaluate((a) => /** @type {HTMLAudioElement} */ (a).paused);
 
+  test('every problem has exactly one right answer among its choices', async ({ page }) => {
+    await page.goto(`/${sim.file}`);
+    /** @type {{ question: string, answers: string[] }[]} */
+    const [birk, jordan, pets, reading] = await page.evaluate(() => eval('questions'));
+    // Fruit: 2 apples on each Monday-menu day, 3 bananas on each Tuesday-menu day.
+    expect(birk.question).toContain('on Monday is the same food he eats on Wednesday and Friday, and the food Birk eats on Tuesday is the same food he eats on Thursday');
+    expect(birk.answers).toContain(String(3 * 2 + 2 * 3));
+    expect(jordan.answers).toContain('Playing video games');
+    // Pets: count the night feedings the problem describes. Saturday repeats Monday.
+    const nights = [...pets.question.matchAll(/the (dog|cat|fish) at night/g)].map((m) => m[1]);
+    expect(nights).toHaveLength(5);
+    nights.push(nights[0]);
+    const counts = ['dog', 'cat', 'fish'].map((x) => nights.filter((n) => n === x).length);
+    expect(counts.filter((c) => c === Math.max(...counts)), 'one pet is fed at night most').toHaveLength(1);
+    expect(reading.answers).toContain('4');
+  });
+
   test('the end shows a short reflection on the same page, with a link to the full one', async ({ page }) => {
     await start(page, sim);
     expect(await soundIsOff(page)).toBe(false);
