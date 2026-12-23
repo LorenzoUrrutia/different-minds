@@ -396,7 +396,7 @@ Researched December 8, 2026 for audit batch 2 (adhd.html diagnosis and causes se
 Gaps (claims on the pages that no source here supports):
 - adhd-eval.html "multiple sessions totaling 3-6 hours": not found. Understood says "usually around three hours" (A24). CDC gives no length.
 - adhd-eval.html "neuropsychologist" as an evaluator: not found. CDC names psychologist, psychiatrist and pediatrician (A20).
-- adhd-eval.html card 3, cognitive testing of working memory, processing speed, attention and executive function: not found. The AAP guideline [53] addresses it in A32: neuropsychological testing has not been found to improve diagnostic accuracy in most cases, though it may help clarify learning strengths and weaknesses. This cuts against card 3 if card 3 presents cognitive testing as a standard part of diagnosing ADHD. Lorenzo needs to decide how to handle card 3.
+- Corrected December 23, 2026: adhd-eval.html card 3, cognitive testing of working memory, processing speed, attention and executive function. This note first said "not found", which was wrong: NIMH [55] says a provider usually gives tests of cognitive skills such as working memory and executive functioning (A69). It doesn't name processing speed or attention, so those two are still not found. The AAP guideline [53] gives a different emphasis (A32). Lorenzo decided December 23, 2026 to give both views on the page.
 - adhd-eval.html card 4, other conditions "must be eliminated before a diagnosis is confirmed": not supported as worded. The sources say other conditions may explain the symptoms better or may occur along with ADHD (A22, A26, A27, A31), so they're checked for, not always eliminated.
 - adhd-eval.html card 5, "A short screening alone can lead to misdiagnosis": not found.
 - adhd.html:77 "primarily influenced by genetic and neurodevelopmental factors": not supported as worded. The CDC says the causes are unknown and genes play an important role (A28); A10 gives heritability. "Neurodevelopmental" describes the kind of disorder (A29), not a cause.
@@ -666,6 +666,23 @@ Notes from the fact-check (December 23, 2026), checked against the saved copy of
 - A68 confirmed. All four source sentences are in the copy word for word (lines 11–14). Keep "may experience".
 - Don't read A68 as saying everyone with ADHD has all three. The same page says some people mostly have symptoms of inattention, others mostly have hyperactivity and impulsivity, and some have both (see A34).
 - Conflicts with existing facts: none.
+
+### ADHD evaluation: tests of thinking skills (December 23, 2026; checked against sources December 23, 2026: 1 confirmed, 0 corrected, 0 not confirmed)
+
+Drafted December 23, 2026 at Lorenzo's request (decision 6 in docs/ship-check-report.md), from the saved copy of [55]. For the ADHD evaluation page, next to A32.
+
+| ID | Fact | Source |
+| --- | --- | --- |
+| A69 | The National Institute of Mental Health (NIMH) says that during an ADHD evaluation, a provider usually gives psychological tests that look at cognitive skills, such as working memory, executive functioning (abilities such as planning and decision-making), visual and spatial abilities, or reasoning. It says such tests can help identify psychological or cognitive (thinking-related) strengths and challenges, and identify or rule out possible learning disabilities. | [55] |
+
+Source sentences ([55], under "How is ADHD diagnosed?"):
+- "During an evaluation, a provider usually:"
+- "Administers psychological tests that look at cognitive skills, such as working memory, executive functioning (abilities such as planning and decision-making), visual and spatial abilities, or reasoning. Such tests can help identify psychological or cognitive (thinking-related) strengths and challenges and identify or rule out possible learning disabilities."
+
+Notes from the fact-check (December 23, 2026), checked against the saved copy of [55]:
+- A69 confirmed. Both source sentences are in the copy word for word (lines 51 and 55).
+- Scope: people of any age, not children only. "Usually" covers giving the tests; the skills are examples ("such as").
+- A32 [53] differs in emphasis, not a direct contradiction. The AAP says neuropsychological testing hasn't been found to make diagnosis more accurate in most cases. NIMH says a provider usually gives tests of cognitive skills, and doesn't say they make an ADHD diagnosis more accurate. Give both views, each credited, and don't say the two kinds of testing are the same.
 
 ## Dyslexia
 

@@ -56,7 +56,7 @@ window.REAL_VOICES = [
       '[Placeholder: another accommodation or strategy that helped]',
     ],
     strength: '[Placeholder: a strength this student wants people to know about]',
-    consent: true,
+    consent: false,
     consentDate: '2026-11-18', // placeholder date
   },
   {
@@ -69,7 +69,7 @@ window.REAL_VOICES = [
     fullStory: '[Placeholder: the parent\'s full story about ADHD, in their own words.]',
     whatHelps: '[Placeholder: a strategy that worked for this parent]',
     strength: '[Placeholder: a strength this parent wants people to know about]',
-    consent: true,
+    consent: false,
     consentDate: '2026-11-18', // placeholder date
   },
   {
@@ -84,7 +84,7 @@ window.REAL_VOICES = [
       '[Placeholder: an accommodation or strategy that helped]',
     ],
     strength: '[Placeholder: a strength this teacher wants people to know about]',
-    consent: true,
+    consent: false,
     consentDate: '2026-11-18', // placeholder date
   },
   {
@@ -96,7 +96,7 @@ window.REAL_VOICES = [
     quote: '[Placeholder: student quote about dysgraphia]',
     whatHelps: '[Placeholder: an accommodation or strategy that helped]',
     strength: '[Placeholder: a strength this student wants people to know about]',
-    consent: true,
+    consent: false,
     consentDate: '2026-11-18', // placeholder date
   },
 ];
