@@ -92,7 +92,7 @@ Use these skills instead of improvising the steps:
 - /research-facts: find and record facts for a topic
 - /topic-page: rebuild one learning-difference page from checked facts in the approved design
 - /add-voice-story: add an approved interview story to Real Voices (not built yet)
-- /ship-check: final review before Lorenzo pushes (not built yet)
+- /ship-check: quick review before every push, or a full review of the whole site
 
 For checking facts, use the fact-checker agent, so facts are verified by
 something that didn't write them.
@@ -108,5 +108,6 @@ something that didn't write them.
 - docs/roadmap.md: the overall project roadmap; docs/audit-plan.md: the current fact audit
 - js/voices-data.js: Real Voices stories
 - design.css: styles and topic colors for every page
+- tools/: scripts the skills use to check pages, links and unpushed commits
 - tests/: Playwright tests (axe, citations, smoke, layout)
 - screenshots/: screenshots from checks
