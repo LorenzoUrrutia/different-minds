@@ -181,6 +181,10 @@ main[data-topic] .wrap { container-type: inline-size; }
 .hundred { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; max-width: 15rem; }
 .hundred .sq { aspect-ratio: 1; border-radius: 3px; background: var(--white); box-shadow: inset 0 0 0 2px var(--topic-dark); }
 .hundred .sq.on { background: var(--topic-dark); }
+/* Beside its text on desktop, below it on phones, like Did you know? */
+.split > .hundreds { flex: 1 1 17rem; margin: 0; }
+.split > .hundreds .hundreds-row { gap: var(--s3); }
+.split > .hundreds .hundreds-item { flex: 1 1 7rem; }
 .hundreds figcaption { margin-top: var(--s2); max-width: 65ch; font-size: 1rem; color: var(--ink-2); }
 
 /* ---------- Link cards, types, causes */

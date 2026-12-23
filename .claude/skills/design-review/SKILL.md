@@ -112,6 +112,8 @@ One card filled with the strong color, the full content width, like the simulati
 ### 100 squares
 Ten by ten squares standing for 100 children, the number that have the difference filled with the dark shade, the rest outlined. `figure.hundreds` holds `.hundreds-row`, then a `figcaption` with the citation. Each `.hundreds-item` has a `.hundred` grid (`role="img"` and an `aria-label` that says the count and the age group) and a bold label with the exact percentage. Round to the nearest whole child and say so in the caption. Use it for a checked percentage, or for two that need comparing. A "1 in 9" number uses Did you know? instead. At most one figure per page.
 
+Put the figure in a `.split` with the paragraphs it belongs to: beside them on desktop, below them on phones. The paragraph with the numbers goes last, so on a phone it sits right above the figure.
+
 ### Lists and columns
 - `ul.list`: plain bullets in the dark shade, `--s1` between items. Use for signs and for what helps, when each item is a short phrase or one sentence.
 - `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above.
