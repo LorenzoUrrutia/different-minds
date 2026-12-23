@@ -91,7 +91,9 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 
 /* ---------- Hero: home (navy, no picture) */
 .hero--home { background: var(--navy); color: var(--white); padding: var(--s6) 0; }
-.hero--home h1 { max-width: 18ch; }
+.hero--home h1 { max-width: 18ch;
+  /* the vw limit only acts on enlarged text on a phone: long words shrink to fit instead of splitting */
+  font-size: min(clamp(2.4rem, 4vw + 1.2rem, 4.25rem), 13vw); }
 .hero--home .lede { font-size: 1.35rem; max-width: 44ch; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--s4); }
 .hero--home a:not(.btn) { color: var(--white); font-weight: 700; }
@@ -128,7 +130,7 @@ main[data-topic] .wrap { container-type: inline-size; }
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
 .tile { position: relative; display: flex; flex-direction: column; background: var(--white); border-radius: 0 0 var(--r-card) var(--r-card);
   padding: var(--s3); border-top: 6px solid var(--topic-strong); }
-.tile h3 { font-size: 1.5rem; margin-bottom: var(--s1); }
+.tile h3 { font-size: min(1.5rem, 12vw); /* same limit as the home h1 */ margin-bottom: var(--s1); }
 .tile h3 a { color: var(--navy); text-decoration: none; }
 .tile h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-card); }
 .tile:hover h3 a { text-decoration: underline; }
