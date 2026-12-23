@@ -25,7 +25,9 @@ For each page: list every factual claim, check whether it matches a checked fact
   - Done and committed: the design, the topic-page skill, and first rebuilds of all six main topic pages (ADHD 5b37310; dysgraphia 5ed0205; speech and language c00e21d; processing speed 1001cbe; dyslexia 206de60; dyscalculia a446dc2). Shared fixes after the review: 9ec5c04, 2e538db, 3eb2b63, 9adcfb8, 7b90b62.
   - Second round, also committed December 22, 2026: changes on the five newer pages (plainer openings, What helps on dyslexia and dyscalculia, figures beside their text, fewer repeated credits, new sources for two dysgraphia cards) and the removal of two unsupported claims from the dyscalculia simulation. See "Update" in docs/swarm-report.md.
   - Third round, approved by Lorenzo and committed December 23, 2026: the nine subpages (three ADHD type pages 26ff0a9; three evaluation pages b172a97; the dyslexia and dyscalculia signs pages 0d983d8; executive function) and the other learning differences page (926cfd0), with tests (2ea5639). All 11 decisions in docs/swarm-round-2-report.md were accepted and applied the same day: plainer and shorter sections, a drawing for each age group on the two signs pages, near copies of source sentences reworded on every topic page and the home page, and corrections in docs/facts.md.
-  - Left: the simulations page and the reflection pages. The new dyslexia simulation is done (December 23, 2026). The home page is done (December 22, 2026). Real Voices still has the old design.
+  - Last six pages, approved by Lorenzo December 23, 2026 after four fixes: simulations, Real Voices, the ADHD and dyscalculia simulations (new look, same tasks) and both reflection pages. Every page on the site now has the new design. The fixes, the comparison with the old versions and the decisions are in docs/last-pages-report.md.
+  - No page uses style.css or js/myth-fact.js anymore. Delete them only after Lorenzo says so.
+  - The new dyslexia simulation is done (December 23, 2026). The home page is done (December 22, 2026).
   - For later: read source [23] (the 2018 paper on dyscalculia and math anxiety, fact C5) in full through a library. Only its abstract and Crossref record were checked.
 - [x] Experiment: try parallel workers for the page rewrites. Done December 22, 2026 with five subagents, not agent teams; result and lessons in docs/swarm-report.md (6723a36).
   - Run it after the ADHD page is done and the topic-page skill has been fixed from that result.
@@ -71,9 +73,9 @@ For each page: list every factual claim, check whether it matches a checked fact
       - axe passes on the deck after answering
       - a citation in an explanation moves focus to its Read more entry
     - Done December 22, 2026 (7b1b10f): Later rebuilds will break the same myth-fact.spec.js loop (dyslexia, dyscalculia, dysgraphia, speech-language, processing-speed), its dyslexia-only card test, and "every Myth/Fact card is a myth answered from cited facts" in tests/other-learning-differences.spec.js.
-- [ ] Rewrite the home page, simulations page and reflection pages to their decisions (docs/audit-plan.md, "Simulations, reflections and the home page" > Decided, and the batch decisions under Batches). Added December 16, 2026.
+- [x] Rewrite the home page, simulations page and reflection pages to their decisions (docs/audit-plan.md, "Simulations, reflections and the home page" > Decided, and the batch decisions under Batches). Added December 16, 2026.
   - [x] Home page: rebuilt in the approved design, reviewed and approved by Lorenzo December 22, 2026 (4eed461).
-  - [ ] Left: the simulations page and the two reflection pages.
+  - [x] Simulations page and the two reflection pages: approved December 23, 2026 (docs/last-pages-report.md).
 
 ## Phase 4: Ship
 - [ ] ship-check skill: final review before every push
@@ -88,6 +90,7 @@ For each page: list every factual claim, check whether it matches a checked fact
 - [ ] Causes and Diagnosis research: speech and language, processing speed
 - [ ] Research what helps with executive function. The executive function page has no section on it yet, because docs/facts.md has no checked facts for one (Lorenzo, December 23, 2026).
 - [ ] Research how to ask for an ADHD evaluation. The ADHD evaluation page now uses the CDC's advice (A23) and general advice on school evaluations (G14br); find sources that are about ADHD (Lorenzo, December 23, 2026).
+- [ ] Real Voices: decide how stories are collected and how permission is recorded, including a parent's or guardian's for anyone under 18 (December 23, 2026).
 - [ ] Real Voices: get Brooke's and Ezra's approval; build add-voice-story; add their stories
 - [ ] Class discussion simulation (processing speed, language), with an add-simulation skill
 - [ ] Dysgraphia handwriting simulation
