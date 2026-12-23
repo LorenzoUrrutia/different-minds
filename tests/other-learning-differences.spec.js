@@ -39,7 +39,7 @@ for (const [file] of topics) {
     const cards = page.locator('.deck .flip');
     expect(await cards.count()).toBeGreaterThan(0);
     for (const card of await cards.all()) {
-      await expect(card.locator('.verdict')).toHaveText("It's a myth.");
+      await expect(card).toHaveAttribute('data-answer', 'myth');
       expect(await card.locator('.face.back > p').textContent(), 'explanation cites a source').toMatch(/\[\d+[a-z]?\]/);
     }
   });
@@ -77,6 +77,8 @@ test('the home page links to every topic with descriptive link text', async ({ p
     ['sim-dyslexia.html', 'Open the dyslexia simulation'],
     ['sim-dyscalculia.html', 'Open the dyscalculia simulation'],
   ];
+  await expect(main.locator('.sim-feature')).toHaveCount(sims.length);
+  await expect(main.locator('.sim-feature :is(img, svg)')).toHaveCount(0);
   for (const [file, name] of sims) {
     await expect(main.getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
   }
@@ -96,7 +98,7 @@ for (const file of ['other-learning-differences.html', ...topics.map(([f]) => f)
 // Replaces "the logo never covers a nav link": no page has the old logo now, and
 // the reflection card used to cover the menu on phones.
 test('nothing covers the menu', async ({ page }) => {
-  for (const file of ['simulations.html', 'real-voices.html', 'reflection-adhd.html', 'reflection-dyslexia.html']) {
+  for (const file of ['simulations.html', 'real-voices.html', 'sim-adhd.html#reflection', 'sim-dyslexia.html#reflection', 'sim-dyscalculia.html#reflection']) {
     for (const width of [1440, 1024, 768, 390]) {
       await page.setViewportSize({ width, height: 800 });
       await page.goto(`/${file}`);

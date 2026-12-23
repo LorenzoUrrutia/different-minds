@@ -21,7 +21,7 @@ test.describe('Myth/Fact cards with a third answer and citations', () => {
     // Feedback is in words (not just color), and focus lands on the verdict.
     const verdict = card.locator('.verdict');
     await expect(verdict).toBeFocused();
-    await expect(verdict).toHaveText("It's complicated.");
+    await expect(verdict).toHaveText('Correct!');
     await expect(card.locator('.picked p:not(.sizer)')).toHaveText("You chose: It's complicated.");
     await expect(verdict).toHaveAccessibleDescription(/^You chose: It's complicated\. A review of 334 studies/);
 
@@ -52,8 +52,8 @@ test.describe('Myth/Fact cards with a third answer and citations', () => {
     await page.goto('/adhd.html');
     const card = page.locator('.deck .flip:not([hidden])');
     await card.getByRole('button', { name: 'Myth' }).click();
-    await expect(card.locator('.verdict')).toHaveText("It's complicated.");
-    await expect(card.locator('.picked p:not(.sizer)')).toHaveText('You chose: Myth.');
+    await expect(card.locator('.verdict')).toHaveText('Incorrect.');
+    await expect(card.locator('.picked p:not(.sizer)')).toHaveText("You chose: Myth. The correct answer is: It's complicated.");
   });
 
   test('every card has all three buttons', async ({ page }) => {
@@ -76,7 +76,7 @@ test.describe('Myth/Fact cards with a third answer and citations', () => {
       await page.getByRole('button', { name: 'Next card' }).click();
     }
     await card.getByRole('button', { name: 'Myth' }).click();
-    await expect(card.locator('.verdict')).toHaveText("It's a myth.");
+    await expect(card.locator('.verdict')).toHaveText('Correct!');
     await expect(card.locator('.picked p:not(.sizer)')).toHaveText('You chose: Myth.');
     await expect(card.getByRole('link', { name: 'Source 14' })).toBeVisible();
   });

@@ -7,7 +7,7 @@ const fs = require('fs');
 const base = process.env.BASE || 'http://127.0.0.1:4173/';
 const args = process.argv.slice(2), links = args.includes('--links');
 const named = args.filter((a) => !a.startsWith('--'));
-const pages = named.length ? named : fs.readdirSync('.').filter((f) => f.endsWith('.html')).map((f) => f.slice(0, -5));
+const pages = named.length ? named : fs.readdirSync('.').filter((f) => f.endsWith('.html') && !/http-equiv="refresh"/.test(fs.readFileSync(f, 'utf8'))).map((f) => f.slice(0, -5));
 
 async function details() {
   const b = await chromium.launch();

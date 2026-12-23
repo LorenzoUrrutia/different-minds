@@ -362,7 +362,7 @@ test.describe('ADHD simulation details', () => {
     expect(reading.answers).toContain('4');
   });
 
-  test('the end shows a short reflection on the same page, with a link to the full one', async ({ page }) => {
+  test('the end shows the full reflection on the same page', async ({ page }) => {
     await start(page, sim);
     expect(await soundIsOff(page)).toBe(false);
     await page.evaluate(() => eval('spawnToast()'));
@@ -370,7 +370,8 @@ test.describe('ADHD simulation details', () => {
     await expect(page).toHaveURL(/sim-adhd\.html$/);
     await expect(page.locator('#reflection-h')).toBeFocused();
     await expect(page.locator('#reflection')).toContainText('This simulation is an approximation');
-    await expect(page.getByRole('link', { name: 'Read the full ADHD reflection' })).toHaveAttribute('href', 'reflection-adhd.html');
+    await expect(page.locator('#reflection')).toContainText("What the simulation can't show");
+    await expect(page.getByRole('link', { name: /full.*reflection/i })).toHaveCount(0);
     await expect(page.locator('#screens')).toBeHidden();
     await expect(page.locator('.toast')).toHaveCount(0);
     expect(await soundIsOff(page)).toBe(true);
@@ -639,11 +640,10 @@ test.describe('Dyslexia simulation details', () => {
     }
   });
 
-  test('Skip to the reflection works from the start card and from every screen', async ({ page }) => {
+  test('Skip to the reflection works from every screen, and is not on the start card', async ({ page }) => {
     await page.goto(`/${sim.file}`);
-    await page.locator('#simWarning').getByRole('button', { name: 'Skip to the reflection' }).click();
-    await expectScreen(page, 'reflection');
-    await expect(page.getByRole('link', { name: 'Read the full dyslexia reflection' })).toHaveAttribute('href', 'reflection-dyslexia.html');
+    await expect(page.locator('#simWarning')).toBeVisible();
+    await expect(page.locator('#simWarning').getByRole('button', { name: /skip/i })).toHaveCount(0);
     for (const id of SCREENS.slice(0, -1)) {
       await goTo(page, id);
       await page.locator('#skipBtn').click();
@@ -701,8 +701,7 @@ test.describe('Dyslexia simulation details', () => {
   });
 
   test('citations match Read more', async ({ page }) => {
-    await page.goto(`/${sim.file}`);
-    await page.getByRole('button', { name: 'Skip to the reflection' }).first().click();
+    await page.goto(`/${sim.file}#reflection`);
     const ids = (sel, attr) => page.locator(sel).evaluateAll((els, a) => [...new Set(els.map((e) => (e.getAttribute(a) || '').replace('#', '')))].sort(), attr);
     const cited = await ids('main a.cite', 'href');
     expect(cited.length).toBeGreaterThan(0);
@@ -799,7 +798,7 @@ test.describe('Dyscalculia simulation details', () => {
       await page.keyboard.press('Enter');
     }
     await expect(page.locator('#reflection-h')).toBeFocused();
-    await expect(page.locator('#reflectionCard')).toContainText('This simulation is an approximation');
+    await expect(page.locator('#reflection')).toContainText('This simulation is an approximation');
     await expect(page.locator('#screens')).toBeHidden();
     await expectNoAxeViolations(page);
     await page.keyboard.press('Escape');
@@ -859,7 +858,7 @@ for (const sim of [SIMS[0], SIMS[2]]) {
 }
 
 test('each simulation says it can stop: the controls stay in view while the task runs', async ({ page }) => {
-  for (const sim of [SIMS[0], SIMS[2]]) {
+  for (const sim of SIMS) {
     for (const size of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
       await page.setViewportSize(size);
       await start(page, sim);
@@ -867,35 +866,6 @@ test('each simulation says it can stop: the controls stay in view while the task
       if (sim.name === 'ADHD') await expect(page.locator('#muteBtn')).toBeInViewport({ ratio: 1 });
     }
   }
-});
-
-// The two full reflections: the wording Lorenzo decided on December 16, 2026, and their links.
-test('ADHD reflection: decided wording, limits, and links', async ({ page }) => {
-  await page.goto('/reflection-adhd.html');
-  const main = page.locator('main');
-  for (const text of ['often lasts into adulthood', 'often easily distracted', 'often forgetful in daily activities', 'is an approximation']) {
-    await expect(main).toContainText(text);
-  }
-  await expect(main).not.toContainText(/whole li(fe|ves)|constantly|every day|newer tests|everyone with ADHD (has|does|struggles)/i);
-  await expect(page.getByRole('heading', { name: "What the simulation can't show" })).toBeVisible();
-  // One "imagine" paragraph, and it says what it isn't.
-  const imagine = main.locator('p', { hasText: /\bimagine\b/i });
-  await expect(imagine).toHaveCount(1);
-  await expect(imagine).toContainText("isn't what everyone with ADHD goes through");
-  // "Lasts into adulthood" is credited to both sources.
-  const adulthood = main.locator('li', { hasText: 'often lasts into adulthood' });
-  for (const n of ['50', '55']) await expect(adulthood.locator(`a.cite[href="#source-${n}"]`).first()).toBeVisible();
-  await expect(main.getByRole('link', { name: 'Back to the ADHD simulation' })).toHaveAttribute('href', 'sim-adhd.html');
-});
-
-test('dyslexia reflection links to the simulation and says what it leaves out', async ({ page }) => {
-  await page.goto('/reflection-dyslexia.html');
-  const main = page.locator('main');
-  await expect(main).toContainText('is an approximation');
-  await expect(main.locator('a[href="sim-dyslexia.html"]').first()).toBeVisible();
-  await expect(page.getByRole('heading', { name: "What the simulation can't show" })).toBeVisible();
-  await expect(main.locator('p', { hasText: /^Imagine\b/ })).toHaveCount(1);
-  await expect(main.locator('p', { hasText: /^Imagine\b/ })).toContainText('not everyone with dyslexia goes through it');
 });
 
 // Headings that only a script focuses get focus for screen readers but show no box. Controls keep their outline.
@@ -912,7 +882,7 @@ for (const sim of SIMS) {
     const controls = {
       ADHD: ['#answer-buttons button', '#pauseBtn', '#intensitySelect', '#reflection .btn', '#reflection a.cite'],
       Dyslexia: ['#story1 .btn', '#simBar .btn', '#questions1 input', '#reflection .btn', '#reflection a.cite'],
-      Dyscalculia: ['#simTaskArea .option', '#pauseBtn', '#intensitySelect', '#reflectionCard .btn', '#reflectionCard a.cite'],
+      Dyscalculia: ['#simTaskArea .option', '#pauseBtn', '#intensitySelect', '#reflection .btn', '#reflection a.cite'],
     }[sim.name] || [];
     await page.evaluate(() => document.querySelectorAll('main [hidden]').forEach((e) => { /** @type {HTMLElement} */ (e).hidden = false; }));
     const headings = page.locator('main h2[tabindex="-1"]');
@@ -953,7 +923,7 @@ test('dyscalculia simulation: plain instructions and feedback in both tasks', as
   await answerBoth('Not quite. Count the dots in each box again. Then add or subtract the Roman numeral.');
 });
 
-for (const file of ['simulations.html', 'real-voices.html', 'reflection-adhd.html', 'reflection-dyslexia.html']) {
+for (const file of ['simulations.html', 'real-voices.html']) {
   test(`${file}: no sideways scroll on a 360px phone, at normal and 200% text size`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 });
     await page.goto(`/${file}`);

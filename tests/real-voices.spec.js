@@ -128,6 +128,8 @@ test('the shipped data file has only obvious placeholders, and none of them show
   // @ts-ignore
   const quotes = await page.evaluate(() => window.REAL_VOICES.map((s) => s.quote));
   expect(quotes).toHaveLength(4);
+  // @ts-ignore
+  expect(await page.evaluate(() => window.REAL_VOICES.map((s) => s.consent))).toEqual([false, false, false, false]);
   for (const quote of quotes) expect(quote.trim()).toMatch(/^\[Placeholder: .+\]$/);
   await expect(page.locator('.voice-card')).toHaveCount(0);
   await expect(page.locator('main')).not.toContainText(/[[\]]|placeholder/i);
@@ -170,14 +172,14 @@ test('the page says so when the stories fail to load', async ({ page }) => {
   await expect(page.locator('.voices-filter:visible')).toHaveCount(0);
 });
 
-for (const [file, condition, label] of [
-  ['reflection-adhd.html', 'adhd', 'ADHD'],
-  ['reflection-dyslexia.html', 'dyslexia', 'dyslexia'],
-  ['sim-dyscalculia.html', 'dyscalculia', 'dyscalculia'],
+for (const [file, condition] of [
+  ['sim-adhd.html', 'adhd'],
+  ['sim-dyslexia.html', 'dyslexia'],
+  ['sim-dyscalculia.html', 'dyscalculia'],
 ]) {
   test(`the end of the ${condition} simulation links to Real Voices filtered to ${condition}`, async ({ page }) => {
-    await page.goto(`/${file}`);
-    const link = page.getByRole('link', { name: `Hear from people with ${label}`, includeHidden: true });
+    await page.goto(`/${file}#reflection`);
+    const link = page.getByRole('link', { name: 'Go to the Real Voices page' });
     await expect(link).toHaveAttribute('href', `real-voices.html?condition=${condition}`);
     // With stories to show, the link opens them filtered. (The shipped data has none yet.)
     await openWithTestStories(page, `?condition=${condition}`);
@@ -195,8 +197,8 @@ test('the dyscalculia link stays in the reflection after the simulation ends', a
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   // Run the page's own end-of-simulation code, which rewrites the reflection text.
   await page.evaluate(() => { /* @ts-ignore */ showReflection(); });
-  await expect(page.locator('#reflectionCard')).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Hear from people with dyscalculia' })).toBeVisible();
+  await expect(page.locator('#reflection')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Go to the Real Voices page' })).toBeVisible();
 });
 
 test('every page with the main nav links to Real Voices', async ({ page }) => {

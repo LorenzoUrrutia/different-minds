@@ -7,7 +7,7 @@ const base = require('./playwright.config.js');
 
 module.exports = defineConfig({
   ...base,
-  testMatch: ['smoke.spec.js', 'accessibility.spec.js', 'deck.spec.js', 'simulations.spec.js', 'real-voices.spec.js'],
+  testMatch: ['smoke.spec.js', 'accessibility.spec.js', 'deck.spec.js', 'simulations.spec.js', 'real-voices.spec.js', 'reflections.spec.js', 'top-of-page.spec.js'],
   projects: [
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
     { name: 'webkit', use: { ...devices['Desktop Safari'] } },

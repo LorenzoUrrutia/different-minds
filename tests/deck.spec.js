@@ -6,6 +6,16 @@ const AxeBuilder = require('@axe-core/playwright').default;
 
 const rebuilt = ['adhd.html', 'dyslexia.html', 'dyscalculia.html', 'dysgraphia.html', 'speech-language.html', 'processing-speed.html'];
 
+// The right answer to every card, in order. Change one only with Lorenzo's approval.
+const ANSWERS = {
+  'adhd.html': ['complicated', 'myth', 'fact', 'myth', 'myth'],
+  'dyslexia.html': ['myth', 'myth', 'myth', 'myth', 'fact'],
+  'dyscalculia.html': ['myth', 'fact', 'myth', 'myth', 'myth'],
+  'dysgraphia.html': ['myth', 'myth', 'myth', 'myth', 'myth'],
+  'speech-language.html': ['myth', 'myth', 'myth'],
+  'processing-speed.html': ['myth', 'myth', 'myth'],
+};
+
 /** @param {import('@playwright/test').Page} page */
 const shownCard = (page) => page.locator('.deck .flip:not([hidden])');
 
@@ -70,11 +80,41 @@ for (const file of rebuilt) {
         await expect(verdict).toBeFocused();
         // The answered card's front can't be reached any more.
         await expect(card.locator('[data-choice]').first()).toBeHidden();
-        await expect(verdict).toHaveText(/^It's (a myth|a fact|complicated)\.$/);
-        await expect(verdict).toHaveAccessibleDescription(/^You chose: Fact\. /);
+        const right = (await card.getAttribute('data-answer')) === 'fact';
+        await expect(verdict).toHaveText(right ? 'Correct!' : 'Incorrect.');
+        await expect(verdict).toHaveAccessibleDescription(right ? /^You chose: Fact\. (?!The correct answer)/ : /^You chose: Fact\. The correct answer is: (Myth|It's complicated)\. /);
         const description = await verdict.evaluate((v) =>
           (v.getAttribute('aria-describedby') || '').split(' ').map((id) => document.getElementById(id)?.textContent).join(' '));
         expect(description).toContain(firstSentence);
+        await nextCard(page);
+      }
+    });
+
+    test('every answer on every card says whether it was right, and Previous and Next announce it again', async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.reload();
+      const count = await cardCount(page);
+      const names = { myth: 'Myth', fact: 'Fact', complicated: "It's complicated" };
+      const status = page.locator('.deck [role="status"]');
+      for (let i = 0; i < count; i++) {
+        const card = shownCard(page);
+        const statement = String(await card.locator('.statement').textContent());
+        const answer = ANSWERS[file][i];
+        for (const choice of Object.keys(names)) {
+          await card.locator(`[data-choice="${choice}"]`).click();
+          const verdict = choice === answer ? 'Correct!' : 'Incorrect.';
+          const picked = `You chose: ${names[choice]}.${choice === answer ? '' : ` The correct answer is: ${names[answer]}.`}`;
+          await expect(card.locator('.verdict'), `${statement}: ${choice}`).toHaveText(verdict);
+          await expect(card.locator('.verdict')).toBeFocused();
+          await expect(card.locator('.picked p:not(.sizer)')).toHaveText(picked);
+          await expect(card.locator('.picked p:not(.sizer)')).toBeVisible();
+          // Leave the answered card and come back to it.
+          const away = i < count - 1 ? ['1', '-1'] : ['-1', '1'];
+          await page.locator(`[data-step="${away[0]}"]`).click();
+          await page.locator(`[data-step="${away[1]}"]`).click();
+          await expect(status).toHaveText(`Card ${i + 1} of ${count}. ${statement}. ${verdict} ${picked}`);
+          await card.locator('.again').click();
+        }
         await nextCard(page);
       }
     });
