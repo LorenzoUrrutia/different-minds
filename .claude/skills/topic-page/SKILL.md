@@ -94,14 +94,18 @@ Start from the header, footer and section markup in `adhd.html`, then:
 - Use only facts in the facts.md tables, never "Gaps" or "Claims to avoid".
 - Keep numbers and hedging words exactly ("often", "about", "may", "some
   people propose").
-- When shortening, keep every layer of credit ("Understood says studies show")
-  and describe people as the fact does ("children with inattentive ADHD", not
+- State the fact and let the citation show the source. "Stating facts and
+  naming sources" in CLAUDE.md says when a name stays. This replaces older notes
+  in facts.md and audit-plan.md that ask for a credit in the sentence.
+- When leaving out a name, keep every hedge that came with it ("studies link",
+  "many experts see", "in one study"). If the claim would sound more certain
+  than the source, add the hedge the source supports or report it.
+- Describe people as the fact does ("children with inattentive ADHD", not
   "inattentive children").
 - Before finishing, compare each sentence with its fact row: hedges, numbers,
-  age group, country and credit.
-- Don't copy a source's sentence. Reword it, or quote it with credit.
-- When one source supports several sentences in a row, name it once and keep
-  the citation numbers. Name it again when the source changes.
+  age group and country, and that its citation is right after it.
+- Don't copy a source's sentence. Reword it. Quote it, with the name, only
+  if the exact words matter.
 - Use the common word and at most one official term.
 - A term may be defined from a saved copy in `docs/sources/` if the sentence
   cites that source.
@@ -109,9 +113,9 @@ Start from the header, footer and section markup in `adhd.html`, then:
   legal advice. Families can check with their school or a disability rights
   organization." (`<p class="note">`), once, in the
   section about support or evaluation where families would act on it.
-- CDC is fine as it is. Write other organizations' names in full. Describe a
-  person or group in plain words using only facts.md and saved copies; if they
-  don't say enough, report it.
+- When a name stays, CDC is fine as it is. Write other organizations' names in
+  full. Describe a person or group in plain words using only facts.md and saved
+  copies; if they don't say enough, report it.
 - Give the year when a sentence reports a past role or opinion. Use US spelling
   and style ("Dr."), except in quotes and titles.
 - Apply every "Then" note for this page.
@@ -140,7 +144,8 @@ Start from the header, footer and section markup in `adhd.html`, then:
 ## 5. Myth cards
 - All three buttons (Myth, Fact, It's complicated) appear on every card, so the
   choices don't give away the answer.
-- Verdicts are "It's a myth.", "It's a fact." or "It's complicated."
+- The script writes the result ("Correct!" or "Incorrect.") from `data-answer`
+  on each `.flip`.
 - Each explanation cites its sources and stays under about 90 words. The
   longest one sets the height of every card.
 - Keep the current page's statements and answers unless a note changes them.

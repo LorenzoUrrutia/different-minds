@@ -13,6 +13,24 @@ or an unapproved quote does more damage than a missing feature.
 - Never call ADHD a learning disability.
 - Simulations are approximations. Every simulation page says so.
 
+## Stating facts and naming sources
+State the fact and let the numbered citation right after it show the source.
+Write "Kids can read slowly for many reasons. [115]", not "Understood says
+kids can read slowly for many reasons."
+- Keep every hedge and limit (may, often, some, "in one study", ages, years,
+  group sizes). Leaving out a name must never make a claim stronger.
+- Use our own words, no closer to the source than before. Don't swap the name
+  for "experts say" or "research shows" again and again.
+- Name a source only when it changes the meaning:
+  1. Treatment, medicine or testing recommendations: name the organization once
+     per section.
+  2. Direct quotes whose exact words matter. Prefer to paraphrase.
+  3. Points that are disputed, opinion or proposed: say so, and name a side
+     only if readers need it.
+  4. A single study: "a 2019 study of 55 children" is enough, without authors.
+- Laws, manuals such as the DSM-5-TR, and organizations families may need to
+  contact keep their names.
+
 ## Writing style (no AI-sounding text)
 - Get to the point. No openers like "In today's world" or "Let's dive in",
   and no closing summaries that repeat the section.

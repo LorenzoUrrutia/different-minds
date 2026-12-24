@@ -17,6 +17,7 @@ Researched: November 10, 2026 (ADHD, dyslexia, dyscalculia). Other learning diff
 
 - Every fact on the site must come from this file and keep its source number. If a page needs a fact that isn't here, stop and ask Lorenzo. Don't add it from memory.
 - Rewrite in plain language for the audience, but don't change the numbers or what they mean.
+- Page wording rule (Lorenzo, December 23, 2026): pages state the fact and let the numbered citation show the source. A source is named only where "Stating facts and naming sources" in CLAUDE.md allows it. This replaces older notes here that ask for a credit in the page's sentence. It changes page wording only: the facts below, their credits and their limits stay as they are.
 - Show each source as a numbered citation on the page, and list it on the Sources page.
 - Numbers describe groups, not individuals. Say "about," "roughly" or "an estimated" where the source does.
 - Facts listed as "Not confirmed" can't go on the site.

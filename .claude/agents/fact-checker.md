@@ -45,6 +45,15 @@ For each fact in the section you're given:
    choosing one. Still give the fact its result against its own source, and
    don't rewrite either fact to make them agree.
 
+When you check a page instead of facts.md:
+- The page states facts directly and the numbered citation shows the source
+  ("Stating facts and naming sources" in CLAUDE.md). A missing source name in
+  the sentence is not an error.
+- Do report: a claim that is stronger or wider than its source, a lost hedge,
+  age, year or group size, a missing or wrong citation, wording close to the
+  source's own, and a disputed point, opinion, or treatment or testing
+  recommendation that now reads as settled fact.
+
 When the whole section is checked, remove "(not yet verified)" from its title
 and add today's date with "checked against sources".
 
