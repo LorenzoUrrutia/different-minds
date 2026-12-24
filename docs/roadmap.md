@@ -88,6 +88,12 @@ For each page: list every factual claim, check whether it matches a checked fact
   - [ ] Easier wording on the hardest pages, starting with speech and language, then dysgraphia (10).
   - [ ] Decide whether docs/ stays public (3).
   - [ ] Find a better back button.
+- Later (Lorenzo, December 23, 2026):
+  - [ ] Real Voices stories, once people have approved their exact wording.
+  - [ ] A more illustrated and playful design.
+  - [ ] Teacher materials: a lesson plan, discussion questions and printouts.
+  - [ ] The 3D game test.
+- [x] Shorter pages, new home page hero, ADHD simulation results and rebalanced myth cards (December 23, 2026; docs/shorter-site-report.md).
 - [ ] Push to GitHub
 
 ## Phase 5: Keep it trustworthy
