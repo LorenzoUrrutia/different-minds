@@ -90,12 +90,12 @@ One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round e
 - ADHD causes: many small marks on a strand of DNA (genes), two matching winding paths, one above the other, with the marker further along on the top one (brain development: the same path at a different rate, never a chart), different shapes joined by dashed lines to one point (other possible risks).
 
 ### Heroes
-- Home hero: navy. The headline "Can you read this?", then one short sentence in the dyslexia simulation's symbols, white and as wide as the page (two lines on phones). "Show me" is a `<details>` button, so it works without JavaScript; it opens the answer on its own line. Then a "Try the simulation" button and one line saying the symbols are made up. The symbols are copied from `js/sim-dyslexia.js`, and a test compares them. Under the hero, one sentence says what the site is, with a button to the topics. Use only on the home page.
+- Home hero: navy, white headline, one white button ("Choose a learning difference"), one underlined text link ("Try a simulation"). No picture. Use only on the home page.
 - Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. So does an h2 or a card statement with a long word Chrome can't hyphenate, such as "Developmental" or "dysgraphia". No picture or strip. On a computer all six are the same height: the title on one line (a long one is smaller), an intro of at most two lines, and room for four rows of links. On phones the height follows the text.
 - Subpage hero (`hero--topic hero--sub`): the parent topic's strong color, the same shape as the topic hero but smaller. A link back to the parent page, the page name (`clamp(2.2rem, 4vw + 1rem, 3.5rem)`) and one plain sentence. No "On this page" and no picture. `other-learning-differences.html` has no topic, so it adds `hero--site`, which makes the hero navy, and links back to the home page.
 
 ### Topic tiles
-White card with a flat, straight 6px topic bar across the top (square top corners, 10px bottom corners), drawing, topic name in navy, and one specific, checked fact. On the home page the fact has its citation, which sits above the tile's own link. On `other-learning-differences.html` the summary says what the page covers. The whole tile is one link. Three per row on desktop, one on phones. No folder tabs. Use to choose a topic. On the home page the tiles come after the hero and the one-sentence introduction.
+White card with a flat, straight 6px topic bar across the top (square top corners, 10px bottom corners), drawing, topic name in navy, short summary that starts with "Learn" and says only what the page covers. The whole tile is one link. Three per row on desktop, one on phones. No folder tabs. Use to choose a topic. On the home page the tiles come directly under the hero.
 
 ### Buttons
 At least 44px tall, 6px corners, bold.
@@ -119,7 +119,7 @@ Put the figure in a `.split` with the paragraphs it belongs to: beside them on d
 ### Lists and columns
 - `ul.list`: plain bullets in the dark shade, `--s1` between items. Use for signs and for what helps, when each item is a short phrase or one sentence.
 - `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above. Use when the groups are about the same length.
-- `.rows`: groups of uneven length, one full-width row each, heading on the left and text on the right, with a thin line between them. On phones the heading goes above its text.
+- `.rows`: groups of uneven length, one full-width row each, heading on the left and text on the right, with a thin line between them. On phones the heading goes above its text. A row with a drawing puts the drawing and heading together in `.row-head`.
 
 ### Every simulation
 - Every new screen, round, question, Reset and the reflection opens at the very top of the page, with the menu and title in view. `SimSafety.newScreen` does this and moves focus to the new heading without scrolling. Never scroll to the task.

@@ -93,23 +93,14 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 .btn--white { background: var(--white); color: var(--navy); }
 .btn[aria-disabled="true"] { background: var(--white); color: var(--ink-2); box-shadow: inset 0 0 0 2px var(--navy-line); cursor: default; text-decoration: none; }
 
-/* ---------- Hero: home (navy). A sentence in the dyslexia simulation's symbols, the full width of the page. */
+/* ---------- Hero: home (navy, no picture) */
 .hero--home { background: var(--navy); color: var(--white); padding: var(--s6) 0; }
-/* the vw limit only acts on enlarged text on a phone: long words shrink to fit instead of splitting */
-.hero--home h1 { font-size: min(clamp(2.4rem, 4vw + 1.2rem, 4.25rem), 13vw); }
-/* sized by the window, so the sentence fills one line on a computer and two on a phone */
-.hero-code { max-width: none; margin: var(--s4) 0; font-size: min(5.6vw, 4rem); font-weight: 800; line-height: 1.5; }
-.hero-code .coded { color: var(--white); white-space: nowrap; }
-.hero-code .sym .fill { fill: color-mix(in srgb, var(--navy) 65%, var(--white)); }
-.hero-actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s2); }
-.reveal[open] { flex-basis: 100%; } /* the answer gets its own line, then the simulation button */
-.reveal summary { list-style: none; }
-.reveal summary::-webkit-details-marker { display: none; }
-.reveal p { margin: var(--s2) 0 0; font-size: 1.6rem; font-weight: 800; }
-.reveal summary:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; border-radius: 2px; }
-.hero-note { margin: var(--s3) 0 0; }
+.hero--home h1 { max-width: 18ch;
+  /* the vw limit only acts on enlarged text on a phone: long words shrink to fit instead of splitting */
+  font-size: min(clamp(2.4rem, 4vw + 1.2rem, 4.25rem), 13vw); }
+.hero--home .lede { font-size: 1.35rem; max-width: 44ch; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--s4); }
 .intro { font-size: 1.35rem; max-width: 52ch; }
-.intro-action { margin: 0; }
 .hero--home a:not(.btn) { color: var(--white); font-weight: 700; }
 .hero--home a:focus-visible { outline-color: var(--white); }
 
@@ -169,10 +160,9 @@ main[data-topic] .wrap { container-type: inline-size; }
 .tile h3 { font-size: min(1.5rem, 12vw); /* same limit as the home h1 */ margin-bottom: var(--s1); }
 .tile h3 a { color: var(--navy); text-decoration: none; }
 .tile h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-card); }
-.tile .cite { position: relative; } /* above the tile's own link */
 .tile:hover h3 a { text-decoration: underline; }
 .tile h3 a:focus-visible { outline: none; }
-.tile:has(h3 a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+.tile:has(a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
 .tile p { margin: 0; }
 
 /* ---------- Line illustrations (tiles, simulation cards, ADHD types and causes): dark shade lines, light fill */
@@ -186,7 +176,10 @@ main[data-topic] .wrap { container-type: inline-size; }
 .rows > div { display: grid; gap: var(--s1) var(--s4); padding: var(--s3) 0; border-top: 1px solid var(--navy-line); }
 .rows > div > div > :last-child { margin-bottom: 0; }
 .rows h3 { margin: 0; }
-@container (min-width: 40em) { .rows > div { grid-template-columns: 13rem minmax(0, 1fr); } }
+.row-head { display: flex; flex-wrap: wrap; align-items: center; align-self: start; gap: var(--s1) var(--s2); }
+.row-head .spot { flex: none; margin: 0; }
+.row-head h3 { flex: 1 1 8rem; min-width: 0; }
+@container (min-width: 40em) { .rows > div { grid-template-columns: 13rem minmax(0, 1fr); } .rows > div:has(> .row-head) { grid-template-columns: 17rem minmax(0, 1fr); } }
 /* Simulation cards: words on the left, buttons on the right, one below the other on phones */
 .sim-feature { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); background: var(--topic-tint); border-radius: var(--r-card);
   padding: var(--s4); margin-top: var(--s4); }
@@ -421,7 +414,6 @@ html:has(.sim-bar--stay:not([hidden])) { scroll-padding-bottom: 8rem; }
   .wrap { padding: 0 clamp(12px, 4vw, 24px); }
   .band { padding: var(--s5) 0; }
   .hero--home { padding: var(--s5) 0; }
-  .hero-code { margin: var(--s3) 0; font-size: 9.2vw; }
   .face, .sim-feature, .sim-task, .dyk, .link-card, .types li, .voice-card { padding: clamp(12px, 4vw, 24px); }
   .toast-layer { top: 10px; right: 10px; max-width: 280px; }
   .toast { padding: 10px 14px; font-size: 1rem; }

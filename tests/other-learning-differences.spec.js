@@ -69,15 +69,13 @@ test('the home page links to every topic with descriptive link text', async ({ p
     ['speech-language.html', 'Speech and language disorders'],
     ['processing-speed.html', 'Slow processing speed'],
   ];
-  await expect(main.locator('.tile h3 a')).toHaveCount(tiles.length);
-  // Every tile states a fact, so every tile cites a source.
-  await expect(main.locator('.tile:has(a.cite)')).toHaveCount(tiles.length);
+  await expect(main.locator('.tile a')).toHaveCount(tiles.length);
   for (const [file, name] of tiles) {
     await expect(main.locator('.tile').getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
   }
   // The simulations have their own page, so the home page only links to it.
   await expect(main.locator('.sim-feature')).toHaveCount(0);
-  await expect(main.getByRole('link', { name: 'Try the simulation', exact: true })).toHaveAttribute('href', 'sim-dyslexia.html');
+  await expect(main.getByRole('link', { name: 'Try a simulation', exact: true })).toHaveAttribute('href', 'simulations.html');
   await expect(main.getByRole('link', { name: 'Choose a learning difference', exact: true })).toHaveAttribute('href', '#topics');
   await expect(page.locator('nav.topnav').getByRole('link', { name: 'Simulations', exact: true })).toHaveAttribute('href', 'simulations.html');
   await expect(page.getByText(/click here/i)).toHaveCount(0);
