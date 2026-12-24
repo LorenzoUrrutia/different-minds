@@ -8,13 +8,20 @@ const rebuilt = ['adhd.html', 'dyslexia.html', 'dyscalculia.html', 'dysgraphia.h
 
 // The right answer to every card, in order. Change one only with Lorenzo's approval.
 const ANSWERS = {
-  'adhd.html': ['complicated', 'myth', 'fact', 'myth', 'myth'],
-  'dyslexia.html': ['myth', 'myth', 'myth', 'myth', 'fact'],
-  'dyscalculia.html': ['myth', 'fact', 'myth', 'myth', 'myth'],
-  'dysgraphia.html': ['myth', 'myth', 'myth', 'myth', 'myth'],
-  'speech-language.html': ['myth', 'myth', 'myth'],
-  'processing-speed.html': ['myth', 'myth', 'myth'],
+  'adhd.html': ['fact', 'myth', 'complicated', 'myth', 'fact'],
+  'dyslexia.html': ['myth', 'fact', 'fact', 'myth', 'myth'],
+  'dyscalculia.html': ['fact', 'myth', 'fact', 'fact', 'myth'],
+  'dysgraphia.html': ['myth', 'myth', 'fact', 'myth', 'fact'],
+  'speech-language.html': ['fact', 'fact', 'myth'],
+  'processing-speed.html': ['myth', 'fact', 'myth'],
 };
+
+test('myths and facts are about even in every deck, so always guessing Myth does not work', () => {
+  for (const [file, answers] of Object.entries(ANSWERS)) {
+    const count = (/** @type {string} */ a) => answers.filter((x) => x === a).length;
+    expect(Math.abs(count('myth') - count('fact')), file).toBeLessThanOrEqual(1);
+  }
+});
 
 /** @param {import('@playwright/test').Page} page */
 const shownCard = (page) => page.locator('.deck .flip:not([hidden])');

@@ -34,12 +34,13 @@ test('the hub links to each topic page with descriptive link text', async ({ pag
 });
 
 for (const [file] of topics) {
-  test(`${file}: every Myth/Fact card is a myth answered from cited facts`, async ({ page }) => {
+  test(`${file}: every Myth/Fact card is answered from cited facts, with both myths and facts in the deck`, async ({ page }) => {
     await page.goto(`/${file}`);
     const cards = page.locator('.deck .flip');
     expect(await cards.count()).toBeGreaterThan(0);
+    const answers = await cards.evaluateAll((els) => els.map((e) => e.getAttribute('data-answer')));
+    expect(new Set(answers)).toEqual(new Set(['myth', 'fact']));
     for (const card of await cards.all()) {
-      await expect(card).toHaveAttribute('data-answer', 'myth');
       expect(await card.locator('.face.back > p').textContent(), 'explanation cites a source').toMatch(/\[\d+[a-z]?\]/);
     }
   });
@@ -68,13 +69,16 @@ test('the home page links to every topic with descriptive link text', async ({ p
     ['speech-language.html', 'Speech and language disorders'],
     ['processing-speed.html', 'Slow processing speed'],
   ];
-  await expect(main.locator('.tile a')).toHaveCount(tiles.length);
+  await expect(main.locator('.tile h3 a')).toHaveCount(tiles.length);
+  // Every tile states a fact, so every tile cites a source.
+  await expect(main.locator('.tile:has(a.cite)')).toHaveCount(tiles.length);
   for (const [file, name] of tiles) {
     await expect(main.locator('.tile').getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
   }
   // The simulations have their own page, so the home page only links to it.
   await expect(main.locator('.sim-feature')).toHaveCount(0);
-  await expect(main.getByRole('link', { name: 'Try a simulation', exact: true })).toHaveAttribute('href', 'simulations.html');
+  await expect(main.getByRole('link', { name: 'Try the simulation', exact: true })).toHaveAttribute('href', 'sim-dyslexia.html');
+  await expect(main.getByRole('link', { name: 'Choose a learning difference', exact: true })).toHaveAttribute('href', '#topics');
   await expect(page.locator('nav.topnav').getByRole('link', { name: 'Simulations', exact: true })).toHaveAttribute('href', 'simulations.html');
   await expect(page.getByText(/click here/i)).toHaveCount(0);
 });

@@ -7,6 +7,8 @@ const AxeBuilder = require('@axe-core/playwright').default;
 test.describe('Myth/Fact cards with a third answer and citations', () => {
   test('a visitor answers "It\'s complicated" on the ADHD overdiagnosis card with the keyboard', async ({ page }) => {
     await page.goto('/adhd.html');
+    // It is the third card.
+    for (let i = 0; i < 2; i++) await page.getByRole('button', { name: 'Next card' }).click();
     const card = page.locator('.deck .flip:not([hidden])');
     await expect(card.locator('.statement')).toHaveText('ADHD is overdiagnosed');
     await expect(card.getByRole('group', { name: 'ADHD is overdiagnosed' })).toBeVisible();
@@ -50,6 +52,8 @@ test.describe('Myth/Fact cards with a third answer and citations', () => {
 
   test('a wrong answer on the overdiagnosis card names "It\'s complicated" as correct', async ({ page }) => {
     await page.goto('/adhd.html');
+    // It is the third card.
+    for (let i = 0; i < 2; i++) await page.getByRole('button', { name: 'Next card' }).click();
     const card = page.locator('.deck .flip:not([hidden])');
     await card.getByRole('button', { name: 'Myth' }).click();
     await expect(card.locator('.verdict')).toHaveText('Incorrect.');
@@ -66,18 +70,18 @@ test.describe('Myth/Fact cards with a third answer and citations', () => {
     }
   });
 
-  test('"Dyslexia only occurs in the English language" is a Myth', async ({ page }) => {
+  test('the card about dyslexia in Spanish is a Fact', async ({ page }) => {
     await page.goto('/dyslexia.html');
-    const card = page.locator('.deck .flip', { hasText: 'Dyslexia only occurs in the English language' });
+    const card = page.locator('.deck .flip', { hasText: 'In Spanish, dyslexia affects reading speed more often than accuracy' });
     await expect(card).toHaveCount(1);
 
-    // Walk to the card with Next, then answer Myth.
+    // Walk to the card with Next, then answer Fact.
     for (let i = await page.locator('.deck .flip').count(); i > 1 && (await card.getAttribute('hidden')) !== null; i--) {
       await page.getByRole('button', { name: 'Next card' }).click();
     }
-    await card.getByRole('button', { name: 'Myth' }).click();
+    await card.getByRole('button', { name: 'Fact' }).click();
     await expect(card.locator('.verdict')).toHaveText('Correct!');
-    await expect(card.locator('.picked p:not(.sizer)')).toHaveText('You chose: Myth.');
-    await expect(card.getByRole('link', { name: 'Source 14' })).toBeVisible();
+    await expect(card.locator('.picked p:not(.sizer)')).toHaveText('You chose: Fact.');
+    await expect(card.getByRole('link', { name: 'Source 1b' })).toBeVisible();
   });
 });
