@@ -47,7 +47,7 @@ for (const size of SIZES) {
         await expectTask(page, '#question-text', `question ${n}`);
       }
       await press(page, answer);
-      await expectTop(page, '#reflection-h', 'reflection');
+      await expectTop(page, '#results-h', 'results, above the reflection');
     });
 
     test('dyslexia: Start, every screen, and Skip to the reflection', async ({ page }) => {
