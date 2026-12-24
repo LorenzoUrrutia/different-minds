@@ -91,7 +91,7 @@ One line style on an 80 by 80 grid, shown at 76px: dark shade lines with round e
 
 ### Heroes
 - Home hero: navy, white headline, one white button ("Choose a learning difference"), one underlined text link ("Try a simulation"). No picture. Use only on the home page.
-- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. So does an h2 or a card statement with a long word Chrome can't hyphenate, such as "Developmental" or "dysgraphia". ADHD adds a strip of text lines with highlights (attention).
+- Topic hero: strong color, large topic name, one definition with its source, "On this page" as a plain two-column list (one column on phones). Use on every topic page, never navy. An h1 with a word too long for a phone at 200% text (every topic but ADHD) has `class="long-name"`, so it shrinks to fit instead of splitting. So does an h2 or a card statement with a long word Chrome can't hyphenate, such as "Developmental" or "dysgraphia". No picture or strip. On a computer all six are the same height: the title on one line (a long one is smaller), an intro of at most two lines, and room for four rows of links. On phones the height follows the text.
 - Subpage hero (`hero--topic hero--sub`): the parent topic's strong color, the same shape as the topic hero but smaller. A link back to the parent page, the page name (`clamp(2.2rem, 4vw + 1rem, 3.5rem)`) and one plain sentence. No "On this page" and no picture. `other-learning-differences.html` has no topic, so it adds `hero--site`, which makes the hero navy, and links back to the home page.
 
 ### Topic tiles
@@ -118,7 +118,8 @@ Put the figure in a `.split` with the paragraphs it belongs to: beside them on d
 
 ### Lists and columns
 - `ul.list`: plain bullets in the dark shade, `--s1` between items. Use for signs and for what helps, when each item is a short phrase or one sentence.
-- `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above.
+- `.two-col`: groups with h3 headings, side by side on desktop, `--s4` above. Use when the groups are about the same length.
+- `.rows`: groups of uneven length, one full-width row each, heading on the left and text on the right, with a thin line between them. On phones the heading goes above its text.
 
 ### Every simulation
 - Every new screen, round, question, Reset and the reflection opens at the very top of the page, with the menu and title in view. `SimSafety.newScreen` does this and moves focus to the new heading without scrolling. Never scroll to the task.

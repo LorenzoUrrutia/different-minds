@@ -84,7 +84,7 @@ Start from the header, footer and section markup in `adhd.html`, then:
 - Set `data-topic` on `<main>`, and `<title>` to "<Topic> | Different Minds".
 - Keep the page's description and its two sharing tags (`og:title`,
   `og:description`) in step with the page. Ask before changing a description.
-- The strip of text lines in the hero is ADHD only.
+- The hero has no picture. Its intro is at most two lines on a computer.
 - Images go in `img/`. If the topic has a simulation and no
   `img/sim-<topic>.png`, screenshot the simulation and add it.
 - Pick any "Did you know?" number by the Design system's rule, and name your
@@ -214,7 +214,7 @@ A subpage goes with a parent topic page, such as `dyslexia-eval.html` with
 `<topic>`. This section replaces section 2, except "Page shell".
 
 - **Hero:** the parent topic's color, smaller. Page name, one plain sentence,
-  and a clear link back to the parent. No "On this page" and no text strip.
+  and a clear link back to the parent. No "On this page".
   ```html
   <main id="main" data-topic="dyslexia">
   <section class="hero--topic hero--sub" aria-labelledby="page-h"><div class="wrap">

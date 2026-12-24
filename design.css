@@ -107,11 +107,21 @@ p { margin: 0 0 var(--s2); max-width: 65ch; }
 .hero--topic { background: var(--topic-strong); color: var(--topic-on); padding: var(--s5) 0; }
 main[data-topic] .hero--topic a, .hero--topic a { color: var(--topic-on); }
 .hero--topic a:focus-visible { outline-color: var(--topic-on); }
-.hero--topic h1 { font-size: clamp(3rem, 7vw + 1rem, 6rem); margin-bottom: var(--s1); }
+.hero--topic { --hero-h1: clamp(3rem, 7vw + 1rem, 6rem); }
+.hero--topic h1 { font-size: var(--hero-h1); margin-bottom: var(--s1); }
 .hero--topic .lede { font-size: 1.3rem; max-width: 46ch; }
 /* Enlarged text on a phone: a long word wider than the line breaks with a hyphen.
    The width is in em, so text at normal size never changes. */
 main[data-topic] .wrap { container-type: inline-size; }
+/* On a computer all six topic heroes are the same height: a title on one line, room for a
+   two-line intro and four rows of links. A long title shrinks to fit but keeps the line height. */
+@container (min-width: 40em) {
+  .hero--topic:not(.hero--sub) h1 { line-height: calc(1.15 * var(--hero-h1)); }
+  [data-topic="speech-language"] .hero--topic h1 { font-size: min(var(--hero-h1), 6.3cqi); }
+  [data-topic="processing-speed"] .hero--topic h1 { font-size: min(var(--hero-h1), 8.8cqi); }
+  .hero--topic:not(.hero--sub) .lede { min-height: 2lh; }
+  .on-page ul { min-height: 8.4rem; }
+}
 @container (max-width: 12em) {
   .hero--topic .lede, .read a { hyphens: auto; hyphenate-limit-chars: 12 5 8; }
   .hero--topic .on-page h2, .face .statement, .face .verdict, main[data-topic] :is(h2, h3) { hyphens: auto; hyphenate-limit-chars: 10 4 4; }
@@ -127,7 +137,6 @@ main[data-topic] .wrap { container-type: inline-size; }
 .on-page ul { list-style: none; margin: 0; padding: 0; columns: 2 12rem; column-gap: var(--s4); max-width: 34rem; }
 .on-page li { padding: 0.15rem 0; }
 .on-page a { font-weight: 700; }
-.hero-strip { display: block; width: 100%; height: auto; margin-top: var(--s4); }
 
 /* ---------- Hero: subpages. Same shade as the topic hero but smaller, with a link back to the
    parent page. hero--site is the navy version, for a page with no topic of its own. */
@@ -161,6 +170,12 @@ main[data-topic] .wrap { container-type: inline-size; }
 
 /* ---------- Home sections */
 .two-col { display: grid; gap: var(--s3) var(--s6); margin-top: var(--s4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+/* Full-width rows: heading on the left, text on the right, one above the other on phones */
+.rows { margin-top: var(--s4); }
+.rows > div { display: grid; gap: var(--s1) var(--s4); padding: var(--s3) 0; border-top: 1px solid var(--navy-line); }
+.rows > div > div > :last-child { margin-bottom: 0; }
+.rows h3 { margin: 0; }
+@container (min-width: 40em) { .rows > div { grid-template-columns: 13rem minmax(0, 1fr); } }
 /* Simulation cards: words on the left, buttons on the right, one below the other on phones */
 .sim-feature { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); background: var(--topic-tint); border-radius: var(--r-card);
   padding: var(--s4); margin-top: var(--s4); }
