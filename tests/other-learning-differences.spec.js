@@ -72,16 +72,9 @@ test('the home page links to every topic with descriptive link text', async ({ p
   for (const [file, name] of tiles) {
     await expect(main.locator('.tile').getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
   }
-  const sims = [
-    ['sim-adhd.html', 'Open the ADHD simulation'],
-    ['sim-dyslexia.html', 'Open the dyslexia simulation'],
-    ['sim-dyscalculia.html', 'Open the dyscalculia simulation'],
-  ];
-  await expect(main.locator('.sim-feature')).toHaveCount(sims.length);
-  await expect(main.locator('.sim-feature :is(img, svg)')).toHaveCount(0);
-  for (const [file, name] of sims) {
-    await expect(main.getByRole('link', { name, exact: true })).toHaveAttribute('href', file);
-  }
+  // The simulations have their own page, so the home page only links to it.
+  await expect(main.locator('.sim-feature')).toHaveCount(0);
+  await expect(main.getByRole('link', { name: 'Try a simulation', exact: true })).toHaveAttribute('href', 'simulations.html');
   await expect(page.locator('nav.topnav').getByRole('link', { name: 'Simulations', exact: true })).toHaveAttribute('href', 'simulations.html');
   await expect(page.getByText(/click here/i)).toHaveCount(0);
 });
