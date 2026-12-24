@@ -10,7 +10,7 @@ const rebuilt = ['adhd.html', 'dyslexia.html', 'dyscalculia.html', 'dysgraphia.h
 const ANSWERS = {
   'adhd.html': ['fact', 'myth', 'complicated', 'myth', 'fact'],
   'dyslexia.html': ['myth', 'fact', 'fact', 'myth', 'myth'],
-  'dyscalculia.html': ['fact', 'myth', 'fact', 'fact', 'myth'],
+  'dyscalculia.html': ['fact', 'myth', 'fact', 'myth', 'myth'],
   'dysgraphia.html': ['myth', 'myth', 'fact', 'myth', 'fact'],
   'speech-language.html': ['fact', 'fact', 'myth'],
   'processing-speed.html': ['myth', 'fact', 'myth'],

@@ -60,7 +60,7 @@ The home page went from 357 to 361 words. The other pages kept their length.
 
 ## Myth or fact cards
 
-There are 26 cards, as before: 13 Myth, 12 Fact and 1 It's complicated. Before, 22 of the 26 were Myth. Source numbers match docs/facts.md.
+There are 26 cards, as before: 14 Myth, 11 Fact and 1 It's complicated. Before, 22 of the 26 were Myth. Source numbers match docs/facts.md.
 
 | Page | Card | Answer | Sources | Status |
 |---|---|---|---|---|
@@ -77,13 +77,13 @@ There are 26 cards, as before: 13 Myth, 12 Fact and 1 It's complicated. Before, 
 | Dyscalculia 1 | Counting on your fingers is a normal part of learning math | Fact | [21] | New |
 | Dyscalculia 2 | Students with dyscalculia could do the math if they tried harder | Myth | [91] [21] | Reworded |
 | Dyscalculia 3 | Trouble judging distance is a common sign of dyscalculia | Fact | [91] [94] | New |
-| Dyscalculia 4 | In a study of 2,421 children, one had a dyscalculia diagnosis | Fact | [90] | New |
+| Dyscalculia 4 | Dyscalculia is another name for math anxiety | Myth | [94] [23] | Back, shortened |
 | Dyscalculia 5 | Dyscalculia is caused by low intelligence | Myth | [91] [88] | Reworded |
 | Dysgraphia 1 | Students with dysgraphia are lazy about writing | Myth | [48] | Reworded |
 | Dysgraphia 2 | Using a laptop gives a student with dysgraphia an unfair advantage | Myth | [27] [118] [117] | Reworded |
 | Dysgraphia 3 | Gifted students with dysgraphia are especially likely to go undiagnosed | Fact | [48] | New |
 | Dysgraphia 4 | Dysgraphia means writing letters backwards | Myth | [48] | Kept |
-| Dysgraphia 5 | The manual clinicians use no longer lists dysgraphia as its own diagnosis | Fact | [26] [48] | New |
+| Dysgraphia 5 | Dysgraphia can affect spelling, not just handwriting | Fact | [48] [26] | New |
 | Speech and language 1 | A child who pronounces words correctly can still have trouble with language | Fact | [36] | New |
 | Speech and language 2 | A child's language disorder can seem to go away and then show up again | Fact | [34] | New |
 | Speech and language 3 | A language disorder affects talking, not reading or writing | Myth | [34] | Reworded |
@@ -93,7 +93,7 @@ There are 26 cards, as before: 13 Myth, 12 Fact and 1 It's complicated. Before, 
 
 "New" means a new statement. "Reworded" means the same idea as an old card in new words.
 
-Cards that are gone: "Girls can have ADHD", "Everyone has a little ADHD", "Dyslexia only occurs in the English language", "Dyslexia only impacts reading", "Dyslexia is a lifelong condition", the math anxiety card, "can learn math", "just dyslexia with numbers", "just messy handwriting", "If they can explain it out loud, they can write it down", "Speech and language are the same thing", "Kids grow out of it" and "Timers help every child focus".
+Cards that are gone: "Girls can have ADHD", "Everyone has a little ADHD", "Dyslexia only occurs in the English language", "Dyslexia only impacts reading", "Dyslexia is a lifelong condition", "can learn math", "just dyslexia with numbers", "just messy handwriting", "If they can explain it out loud, they can write it down", "Speech and language are the same thing", "Kids grow out of it" and "Timers help every child focus".
 
 ## What I cut that you might miss
 
@@ -105,13 +105,11 @@ Cards that are gone: "Girls can have ADHD", "Everyone has a little ADHD", "Dysle
 - The 2020 review on parenting style, and some smaller risk factors.
 
 **Dyslexia**
-- The difference between screening and evaluation. No dyslexia page explains it now.
 - The DSM-5 paragraph. No dyslexia page has it now.
 - The number of linked genes, the 2014 analysis of brain imaging studies, and the point about dyslexia and talent.
-- Signs in tweens, teens and adults on the signs page.
 
 **Dyscalculia**
-- The 2009 recommendation to screen all students, and the study on math anxiety.
+- The 2009 recommendation to screen all students, and details of the math anxiety study.
 - Why dyslexia and dyscalculia need different teaching.
 - Preschool number sense and some of the longer examples of signs.
 
@@ -152,10 +150,14 @@ The phrases you listed are gone from every page. Each was handled in one of thre
 - **Screenshots:** the home page, the six topic pages and the ADHD results, at 1440px and 390px, are in screenshots/ (names ending in "shorter", and adhd-results).
 - **Not checked:** browsers other than Chromium, as you asked.
 
-## Decisions for you
+## Decided after this report (Lorenzo)
 
-1. Your name, why you made this, and a contact (or none for now).
-2. Are the topic pages short enough, or should I make the next cuts listed above?
-3. Should screening versus evaluation go back on a dyslexia page? I think it should, because families are likely to meet both words.
-4. Dysgraphia card 5 says the manual no longer lists dysgraphia as its own diagnosis. Someone who reads only the front could think dysgraphia isn't real. Keep it or swap it?
-5. The "ADHD is overdiagnosed" card still uses source 11b, which is marked ⚠ because it isn't on the preferred list.
+- No more cuts to the topic pages.
+- Screening versus evaluation is back on the dyslexia evaluation page, and the tween, teen and adult signs are back on the dyslexia signs page. Those two pages are a little longer than the counts above.
+- Two cards were swapped (dyscalculia 4 and dysgraphia 5). The table above shows the new ones.
+- "ADHD is overdiagnosed" stays as it is, with source 11b (⚠).
+- The home page's dyscalculia card is shorter, and the menu says "Home" instead of "About".
+
+## Still open
+
+- Your name, why you made this, and a contact (or none for now).

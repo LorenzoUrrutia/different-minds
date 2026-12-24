@@ -70,3 +70,10 @@ for (const width of [360, 1280]) {
     });
   }
 }
+
+test('the first menu link on every page says Home', async ({ page }) => {
+  for (const file of require('fs').readdirSync('.').filter((/** @type {string} */ f) => /^(?!reflection-).*\.html$/.test(f))) {
+    await page.goto(`/${file}`);
+    await expect(page.locator('.topnav a:not(.brand)').first(), file).toHaveText('Home');
+  }
+});
