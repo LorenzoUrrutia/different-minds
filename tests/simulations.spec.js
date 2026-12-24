@@ -241,7 +241,7 @@ test.describe('ADHD simulation details', () => {
       await page.keyboard.press('Enter');
       if (n < 4) await expect(question).toContainText(`Question ${n + 1} of 4`);
     }
-    await expect(page.locator('#reflection-h')).toBeFocused();
+    await expect(page.locator('#results-h')).toBeFocused();
   });
 
   test('the problem text shows no focus box after a keyboard answer, but keeps the highlight after an interruption', async ({ page }) => {
@@ -368,7 +368,7 @@ test.describe('ADHD simulation details', () => {
     await page.evaluate(() => eval('spawnToast()'));
     await finish(page);
     await expect(page).toHaveURL(/sim-adhd\.html$/);
-    await expect(page.locator('#reflection-h')).toBeFocused();
+    await expect(page.locator('#results-h')).toBeFocused();
     await expect(page.locator('#reflection')).toContainText('This simulation is an approximation');
     await expect(page.locator('#reflection')).toContainText("What the simulation can't show");
     await expect(page.getByRole('link', { name: /full.*reflection/i })).toHaveCount(0);
@@ -377,6 +377,71 @@ test.describe('ADHD simulation details', () => {
     expect(await soundIsOff(page)).toBe(true);
     await expectNoAxeViolations(page);
   });
+
+  // Chooses these answers, checking that no screen says right or wrong along the way.
+  /** @param {import('@playwright/test').Page} page @param {string[]} picks */
+  async function answerAll(page, picks) {
+    for (const [i, pick] of picks.entries()) {
+      await expect(page.locator('#question-text')).toContainText(`Question ${i + 1} of 4`);
+      await page.evaluate((text) => {
+        const b = [...document.querySelectorAll('#answer-buttons button')].find((x) => x.textContent === text);
+        /** @type {HTMLElement} */ (b).click();
+      }, pick);
+      expect(await page.locator('#screens').innerText()).not.toMatch(/\b(correct|incorrect|right answer|that is right|wrong)\b/i);
+    }
+    await expect(page.locator('#results')).toBeVisible();
+  }
+  const RIGHT = ['12', 'Playing video games', 'Cat', '4'];
+
+  test('the end shows the score, what was chosen and the right answers, above the reflection', async ({ page }) => {
+    await start(page, sim);
+    await expect(page.locator('#results')).toBeHidden();
+    await answerAll(page, ['12', 'Studying', 'Cat', '6']);
+    await expect(page.locator('#results-score')).toHaveText('You got 2 of 4 right.');
+    const rows = page.locator('#resultCols .result-col');
+    await expect(rows).toHaveCount(4);
+    await expect(rows.nth(0)).toContainText('You chose: 12. That is right.');
+    await expect(rows.nth(1)).toContainText('You chose: Studying. The right answer is: Playing video games.');
+    await expect(rows.nth(2)).toContainText('You chose: Cat. That is right.');
+    await expect(rows.nth(3)).toContainText('You chose: 6. The right answer is: 4.');
+    for (const row of await rows.all()) await expect(row.locator('p')).toHaveCount(2); // the answer, then why
+    await expect(page.locator('#results')).toContainText("doesn't measure attention, and it isn't a test for ADHD");
+    const order = await page.locator('#reflection h2').evaluateAll((els) => els.map((e) => e.id));
+    expect(order.slice(0, 2)).toEqual(['results-h', 'reflection-h']);
+    expect(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie])).toEqual([0, 0, '']);
+    await expectNoAxeViolations(page);
+  });
+
+  test('all four right answers score 4 of 4', async ({ page }) => {
+    await start(page, sim);
+    await answerAll(page, RIGHT);
+    await expect(page.locator('#results-score')).toHaveText('You got 4 of 4 right.');
+    await expect(page.locator('#resultCols')).not.toContainText('The right answer is');
+  });
+
+  test('Reset clears the answers, and the reflection on its own shows no results', async ({ page }) => {
+    await start(page, sim);
+    await page.evaluate(() => /** @type {HTMLElement} */ (document.querySelector('#answer-buttons button')).click());
+    await expect(page.locator('#question-text')).toContainText('Question 2 of 4');
+    await page.locator('#resetBtn').click();
+    expect(await page.evaluate(() => eval('chosen.length'))).toBe(0);
+    await answerAll(page, RIGHT);
+    await expect(page.locator('#results-score')).toHaveText('You got 4 of 4 right.');
+    await page.goto('/simulations.html');
+    await page.goto(`/${sim.file}#reflection`);
+    await expect(page.locator('#reflection-h')).toBeFocused();
+    await expect(page.locator('#results')).toBeHidden();
+  });
+
+  for (const size of ['100%', '200%']) {
+    test(`the results fit a 360px phone at ${size} text`, async ({ page }) => {
+      await page.setViewportSize({ width: 360, height: 740 });
+      await start(page, sim);
+      await answerAll(page, RIGHT);
+      await page.evaluate((s) => { document.documentElement.style.fontSize = s; }, size);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+    });
+  }
 
   test('nothing starts again after the end, even after Esc and Resume', async ({ page }) => {
     await page.clock.install();
@@ -408,7 +473,7 @@ test.describe('ADHD simulation details', () => {
     });
     await expect(page.locator('#reflection')).toBeVisible();
     await expect(page.locator('#interruptOverlay')).toBeHidden();
-    await expect(page.locator('#reflection-h')).toBeFocused();
+    await expect(page.locator('#results-h')).toBeFocused();
     expect(await page.locator('main').evaluate((m) => /** @type {HTMLElement} */ (m).inert)).toBe(false);
   });
 

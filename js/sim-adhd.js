@@ -7,7 +7,9 @@ let paused = false;
 let intensity = 'mild';
 let distractionEnabled = false;
 let isAdvancingQuestion = false;
+let endHeading = 'reflection-h'; // the heading that gets focus at the end
 let finished = false; // true once the reflection shows; nothing may start again after that
+let chosen = []; // the answer pressed for each question; kept only in this page, never saved
 let refocusQuestion = false; // the pressed answer disappeared while a dialog was open
 
 // DOM elements
@@ -71,19 +73,31 @@ const interruptMessages = [
 const questions = [
   {
     question: "Birk lives in an orange tractor on the coast of Chile. On Monday, Birk shovels sand in his tractor for 15 hours. That day, Birk has 2 eggs for breakfast, 4 tacos and 2 apples for lunch, and a salad for dinner. Birk works for the same number of hours on Tuesday, but eats a different set of meals. He has cereal for breakfast, 5 sandwiches and 3 bananas for lunch, and pasta for dinner. Birk works 15 hours each day for the rest of the week. The food Birk eats on Monday is the same food he eats on Wednesday and Friday, and the food Birk eats on Tuesday is the same food he eats on Thursday. From Monday through Friday, how many pieces of fruit does Birk eat?",
-    answers: ["10", "12", "11", "9"]
+    answers: ["10", "12", "11", "9"],
+    correct: "12",
+    ask: "How many pieces of fruit does Birk eat from Monday through Friday?",
+    why: "He eats 2 apples on each of three days and 3 bananas on each of two days. 6 + 6 = 12."
   },  
   {
   question: "Every day after school, Jordan does the same three activities, but the order can change. On Monday, Jordan studies, then plays video games, then eats dinner. On Tuesday, Jordan plays video games, then eats dinner, then studies. On Wednesday, Jordan follows the same order as on Monday. On Thursday, Jordan follows the same order as on Tuesday. On Friday, Jordan studies first and eats dinner last. Which activity does Jordan do right before eating dinner on Wednesday?",
-  answers: ["Studying", "Playing video games", "Going to bed", "Watching TV"]
+  answers: ["Studying", "Playing video games", "Going to bed", "Watching TV"],
+  correct: "Playing video games",
+  ask: "Which activity does Jordan do right before eating dinner on Wednesday?",
+  why: "Wednesday follows Monday's order: study, play video games, eat dinner."
   },
   {
   question: "Lena has three pets: a dog, a cat, and a fish. On Monday, she feeds the dog in the morning and the cat at night. On Tuesday, she feeds the cat in the morning and the fish at night. On Wednesday, she feeds the dog in the morning and the cat at night again. On Thursday, she feeds the cat in the morning and the fish at night again. On Friday, she feeds the dog in the morning and the cat at night. On Saturday, she feeds the same pets as on Monday. Which pet has been fed at night most often by the end of the week?",
-  answers: ["Dog", "Cat", "Fish", "All equally"]
+  answers: ["Dog", "Cat", "Fish", "All equally"],
+  correct: "Cat",
+  ask: "Which pet has been fed at night most often by the end of the week?",
+  why: "The cat is fed at night on Monday, Wednesday, Friday and Saturday. The fish is fed at night twice."
   },
   {
   question: "Jordan's routine can change from day to day. On Monday, Jordan writes notes, then reads a page. On Tuesday, Jordan reads a page, then solves one problem. On Wednesday, Jordan writes notes, then reads a page, and then watches a video. On Thursday, Jordan reads a page, then solves one problem again. On Friday, Jordan writes notes, then solves one problem, then reads a page. On Saturday and Sunday, Jordan follows the same routine as on Monday. On how many days is reading a page Jordan's last activity?",
-  answers: ["3", "4", "5", "6"]
+  answers: ["3", "4", "5", "6"],
+  correct: "4",
+  ask: "On how many days is reading a page Jordan's last activity?",
+  why: "It comes last on Monday, Friday, Saturday and Sunday."
   },
 ];
 
@@ -139,6 +153,7 @@ function setup() {
 function initState() {
   hasStarted = false;
   currentQuestionIndex = 0;
+  chosen = [];
   clearTimeout(advanceTimerId); // or an answer pressed just before Reset skips question 1
   paused = false;
   intensity = 'mild';
@@ -230,7 +245,7 @@ function showQuestion() {
       btn.type = 'button';
       btn.className = 'option answer-btn';
       btn.textContent = answer;
-      btn.addEventListener('click', () => handleAnswerClick());
+      btn.addEventListener('click', () => handleAnswerClick(answer));
       answerButtonsEl.appendChild(btn);
     });
   }
@@ -251,9 +266,10 @@ function showNewQuestion(moveFocus) {
   SimSafety.newScreen(moveFocus && !dialogOpen ? questionTextEl : null, true);
 }
 
-function handleAnswerClick() {
+function handleAnswerClick(answer) {
   if (isAdvancingQuestion) return;
   isAdvancingQuestion = true;
+  chosen[currentQuestionIndex] = answer; // nothing on screen says right or wrong until the end
 
   // Auto-advance to next question after brief delay
   advanceTimerId = setTimeout(() => {
@@ -274,6 +290,25 @@ function handleReset() {
   // Start again from question 1, the same way the simulation starts after Start.
   handleStart();
   SimSafety.newScreen(document.getElementById('task-h'), true);
+}
+
+// The four answers, shown above the reflection. Hidden when someone opens the reflection without finishing.
+function drawResults() {
+  const done = chosen.length === questions.length;
+  document.getElementById('results').hidden = !done;
+  if (!done) return false;
+  const right = questions.filter((q, i) => chosen[i] === q.correct).length;
+  document.getElementById('results-score').textContent = `You got ${right} of ${questions.length} right.`;
+  document.getElementById('resultCols').replaceChildren(...questions.map((q, i) => {
+    const col = document.createElement('div');
+    col.className = 'result-col';
+    const add = (tag, text) => { const el = document.createElement(tag); el.textContent = text; col.appendChild(el); };
+    add('h3', q.ask);
+    add('p', `You chose: ${chosen[i]}. ${chosen[i] === q.correct ? 'That is right.' : `The right answer is: ${q.correct}.`}`);
+    add('p', q.why);
+    return col;
+  }));
+  return true;
 }
 
 // The end, and also what the #reflection address shows without starting anything.
@@ -305,7 +340,8 @@ function showReflection() {
   }
   const dialogOpen = document.querySelector('main').inert; // the pause menu
   if (dialogOpen) refocusQuestion = true;
-  SimSafety.newScreen(dialogOpen ? null : document.getElementById('reflection-h'), false);
+  endHeading = drawResults() ? 'results-h' : 'reflection-h';
+  SimSafety.newScreen(dialogOpen ? null : document.getElementById(endHeading), false);
 }
 
 // Control handlers
@@ -580,7 +616,7 @@ new MutationObserver(() => {
 new MutationObserver(() => {
   if (document.querySelector('main').inert || !refocusQuestion) return;
   refocusQuestion = false;
-  if (focusIsLost()) document.getElementById(finished ? 'reflection-h' : 'question-text').focus({ preventScroll: true });
+  if (focusIsLost()) document.getElementById(finished ? endHeading : 'question-text').focus({ preventScroll: true });
 }).observe(document.querySelector('main'), { attributes: true, attributeFilter: ['inert'] });
 
 // Esc first closes the phone menu if it's open there, and pauses only on the next press.
